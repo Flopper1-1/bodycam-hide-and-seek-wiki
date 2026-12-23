@@ -13,7 +13,18 @@
 '''Metro PD — Precinct 09''' is the flagship urban '''Juggernaut''' map, pitting a '''750 HP AK-47 Juggernaut''' against an entire precinct of '''10 armed Hiders''' carrying [[HiderPistol|Service Pistols]] before external SWAT backup arrives at 1:00.
 
 == Connected Lore: Metro City Incident #02 ==
-Thirty minutes after the First National Bank breach ('''22:00'''), an armored intruder bypassed the metal detectors of '''Metro PD Precinct 09''', looted a confiscated 7.62mm [[AK47]] from the basement evidence cage, and sealed the sally port. Desk sergeants, detectives, and off-duty officers drew their 9mm service pistols across the Detective Bullpen and Holding Cell Block while calling in an emergency citywide SWAT response.
+Thirty minutes after the [[First National Bank]] breach ('''22:00'''), an armored intruder bypassed the metal detectors of '''Metro PD Precinct 09''', looted a confiscated 7.62mm [[AK47]] from the basement evidence cage, and sealed the sally port. Desk sergeants, detectives, and off-duty officers drew their 9mm service pistols across the Detective Bullpen and Holding Cell Block while calling in an emergency citywide SWAT response.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Precinct 09 housed the central investigative nerve center for '''Case #409'''—the corkboard in the Detective Bullpen linking Horizon Corp shell accounts to black-market arms shipments across Metro City. With First National Bank witnesses already en route to police custody, an armored '''750 HP Juggernaut''' struck the precinct directly to destroy physical Case #409 files, eliminate the detectives piecing the timeline together, and seize the confiscated [[AK47]] logged inside the East Evidence Room. Every officer on shift—ten personnel spread across the Bullpen, Armory, and Holding Cells—was forced into a desperate defense using only standard [[HiderPistol|Service Pistols]].
+
+=== Incident Timeline ===
+* '''21:59:35 — Pre-Breach Alert (25s Hiding Phase):''' Intake alarms sound across the brick stationhouse. Detectives barricade behind the Bullpen workstation PCs and the 65 HP bulletproof intake window, while patrol staff grab [[Bandage]]s or [[Flashbang]]s from the Armory lockers and take cover inside the four sliding Holding Cells (<code>CellDoor_1</code>–<code>4</code>).
+* '''22:00:00 — Sally Port & Evidence Raid (Juggernaut Entry):''' Clad in heavy ballistic plating and wielding a confiscated [[AK47]], the 750 HP Juggernaut breaches the stationhouse, shattering interior glass and pinning down the Detective Bullpen.
+* '''22:01:00 — External SWAT Breach (1:00 Escalation):''' Red and blue exterior beacons flash across the twin parked cruisers as four Metro PD SWAT officers push through the open East Garage roll-up bay and front brick facade, followed by five-officer reinforcement waves every minute.
+* '''Aftermath:''' Even under relentless SWAT pressure, surviving Precinct 09 detectives salvaged fragments of the '''Case #409''' board, while wounded officers and witnesses from both Day 1 attacks were evacuated to [[St. Mercy General Hospital]]—unwittingly drawing the next strike at 23:00.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (no Special Round mutators trigger here).

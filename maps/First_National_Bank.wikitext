@@ -13,7 +13,18 @@
 '''First National Bank''' is the opening battleground of '''Bodycam Hide & Seek''', pitting an armed Seeker against 10 Hiders—one of whom secretly carries a [[HiderPistol|Service Pistol]]—inside a neoclassical marble bank complex at night.
 
 == Connected Lore: Metro City Incident #01 ==
-At '''21:30''', silent vault alarms tripped across Metro City's Financial District. An armored transport truck sat idling by the east curb of First National Bank when an unidentified gunman breached the grand double-glass front doors. With Metro PD Precinct 09 stretched thin by simultaneous citywide alerts, dispatchers put a '''1:00 perimeter lockdown''' in motion while trapped civilians and an off-duty bank guard scrambled between the Vault, the CCTV Security suite, and the upper U-shaped mezzanine.
+At '''21:30''' on Day 1 of the crisis, silent vault alarms tripped across Metro City's Financial District. An armored transport truck sat idling by the east curb of First National Bank when an unidentified gunman breached the grand double-glass front doors. With [[Metro PD Precinct 09]] stretched thin by simultaneous citywide alerts, dispatchers put a '''1:00 perimeter lockdown''' in motion while trapped civilians and an off-duty bank guard scrambled between the Vault, the CCTV Security suite, and the upper U-shaped mezzanine.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Far more than ordinary cash reserves sat behind First National Bank's circular steel vault door. Financial forensics recovered later under '''Case #409''' revealed that Horizon Corp maintained blind-trust Safety Deposit Boxes inside the northwest Vault alongside physical offshore bearer ledgers locked inside the Manager's northeast floor safe. An outside strike team—or a rogue contractor hired to burn Horizon's paper trail before federal auditors arrived—staged the idling armored truck along the east curb (<code>X = 46, Z = 86</code>) as an extraction decoy. Ten late-shift clerks, tellers, and clients were trapped inside when the glass doors blew inward; unbeknownst to the breacher, one off-duty guard remained armed with a concealed 9mm [[HiderPistol|Service Pistol]].
+
+=== Incident Timeline ===
+* '''21:29:35 — Pre-Breach & Lockdown (25s Hiding Phase):''' The east-curb armored truck cuts its headlights as silent teller alarms trigger. Trapped staff scatter behind the 65 HP reinforced Teller Row, climb the dual marble staircases to the U-shaped Mezzanine, or duck into the Security CCTV room watching <code>CAM 01–04</code>.
+* '''21:30:00 — The Grand Lobby Breach (Seeking Begins):''' Equipped with an '''AXON BODY 4''' rig and heavy rifle or shotgun firepower, the Seeker crosses the neoclassical columns and smashes through the front storefront glass into the Grand Lobby.
+* '''21:31:00 — Metro SWAT Boulevard Breach (1:00 Escalation):''' Four Metro PD SWAT officers storm the south plaza and armored truck perimeter armed with [[M4A1]] and [[AK47]] carbines, reinforced by five-officer waves every minute thereafter as winter snow piles along the outer bollards.
+* '''21:36:00 / Aftermath:''' Regardless of whether the lone [[HiderPistol]] defender and SWAT neutralized the Seeker or the breacher cleared the vault rooms, surviving camera reels from the CCTV suite pointed investigators straight toward '''Case #409''' at [[Metro PD Precinct 09]]—triggering a second strike just thirty minutes later.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds).

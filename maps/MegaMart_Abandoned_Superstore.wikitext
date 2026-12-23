@@ -13,7 +13,18 @@
 '''MegaMart — Abandoned Superstore''' is an all-out '''Juggernaut Raid''' with '''zero hiding delay''': a '''3,500 HP Juggernaut''' armed with a belt-fed [[M249]] machine gun spawns simultaneously at the front parking lot against '''10 heavily armed SWAT Defenders''' wielding [[M4A1]]s and [[AK47]]s inside the store.
 
 == Connected Lore: Metro City Incident #05 ==
-Following the Horizon Tower sweep, intelligence traced the stolen heavy weapons cache to the shuttered '''MegaMart Superstore''' on Metro City's industrial outskirts. At '''20:30''', an armored SWAT strike team secured the interior aisles—only for a heavily plated Juggernaut carrying a vehicle-mounted [[M249]] to breach straight out of the rain-slicked parking lot before the outer cordon could lock down.
+Following the [[Horizon Tower High Rise]] sweep on Day 2, intelligence traced Horizon Corp's stolen heavy weapons cache to the shuttered '''MegaMart Superstore''' on Metro City's industrial outskirts. At '''20:30''', an armored SWAT strike team secured the interior aisles—only for a heavily plated '''3,500 HP Juggernaut''' carrying a belt-fed [[M249]] to breach straight out of the rain-slicked parking lot before the outer cordon could lock down.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Behind the boarded windows and rusted orange <code>MEGAMART // ABANDONED SUPERSTORE</code> fascia, Horizon Corp's logistics front had repurposed the North Warehouse Stockroom and three loading docks as an off-book munitions depot. Ten Metro PD SWAT riflemen equipped with [[M4A1]]s and [[AK47]]s entered the store to inventory and lock down the floor—never expecting Horizon's heavy armored contingency unit to arrive simultaneously to destroy the evidence and wipe out the task force. With zero hiding grace period (<code>simultaneousSpawn = true</code>), the superstore turned into an immediate pitched battle between heavy machine-gun suppression and coordinated police crossfire.
+
+=== Incident Timeline ===
+* '''20:30:00 — Simultaneous Parking-Lot Breach (0s Hiding Phase):''' The 3,500 HP Juggernaut steps out of the snow-dusted parking lot past the armored SWAT truck and patrol cruiser, opening up with 100-round [[M249]] belts across the twin double-glass entrances and six Checkout Lanes.
+* '''20:30:10 — Aisle & Catwalk Engagement:''' SWAT defenders scatter behind the four steel Warehouse Shelf Aisles, hold the Pharmacy and Electronics wings, and climb the <code>X = ±52</code> diamond-plate stairs to fire down from the Manager's Overlook catwalk.
+* '''20:31:00 — Perimeter Reinforcement Waves (1:00 Escalation):''' Additional SWAT squads arrive every 60 seconds along the south lot up to the 14-officer cap, sandwiching the Juggernaut between street reinforcements and catwalk riflemen.
+* '''Aftermath:''' Even as the superstore's aisles lay shattered by belt-fed gunfire, decrypted cargo manifests recovered from the North Stockroom revealed that two earlier street skirmishes—at [[Warehouse Shipping Depot|Harbor Freight]] and [[Oakridge Estates Neighborhood]]—had already spilled Horizon's remaining crates onto the black market, while an automated orbital ping had already fired skyward.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (<code>isSwatRaid = true</code>, <code>simultaneousSpawn = true</code>).

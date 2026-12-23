@@ -13,7 +13,18 @@
 '''Oakridge Estates — Neighborhood''' switches the formula entirely to '''Team War''': a symmetrical '''6v6''' suburban pistol firefight between '''Red Team''' and '''Blue Team'''—until '''Metro PD SWAT''' arrives at the '''1:00''' mark to wipe out '''both''' factions.
 
 == Connected Lore: Metro City Incident #06 ==
-As evening fell over Metro City at '''18:12''', armed street syndicates—Red Squad on the west block and Blue Squad on the east block—turned the quiet cul-de-sac of '''Oakridge Estates''' into an open warzone over intercepted contraband. With automatic rifles locked down across the city, both factions fought block-to-block with 9mm [[Glock19]]s under a strict deadline: finish the turf war in 60 seconds, or face Metro SWAT rolling up the street to eliminate everyone on both sides.
+As evening fell over Metro City at '''18:12''' on Day 2, armed street syndicates—'''Red Squad''' on the west block and '''Blue Squad''' on the east block—turned the quiet cul-de-sac of '''Oakridge Estates''' into an open warzone over intercepted contraband. With automatic rifles locked down across the city following the [[Warehouse Shipping Depot|Harbor Freight waterfront clash]], both factions fought block-to-block with 9mm [[Glock19]]s under a strict deadline: finish the turf war in 60 seconds, or face Metro SWAT rolling up the street to eliminate everyone on both sides.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Oakridge Estates was supposed to be neutral residential ground—four suburban houses flanking a brick-median avenue where both syndicates hid courier drops after fleeing the docks. When a disputed shipment from Horizon Corp's collapsing pipeline surfaced between the Red-held colonial houses (West) and Blue-held modern residences (East), neither crew trusted a truce. Six Red gunmen and six Blue gunmen locked onto the central street at dusk with uniform [[Glock19]] sidearms, racing to wipe out their rivals before Metro PD's zero-tolerance War Protocol sealed the south cross-street.
+
+=== Incident Timeline ===
+* '''18:11:57 — 3-Second Standoff Freeze (Prep Countdown):''' Six Red fighters stage at Houses 1 and 2 while six Blue fighters stage across the street at Houses 3 and 4, weapons raised under the <code>3 → 2 → 1 → GO!</code> standoff countdown.
+* '''18:12:00 — Cul-de-Sac Pistol War (Simultaneous Combat):''' Both crews exchange rapid 9mm fire across the brick <code>OAKRIDGE ESTATES</code> sign, hedged median planter, and living-room bay windows, flanking through side driveways and second-story lofts.
+* '''18:13:00 — Metro SWAT Zero-Tolerance Wipeout (1:00 Escalation):''' Twin patrol cruisers on the south cross-street flash red and blue as Metro SWAT officers armed with [[M4A1]]s and [[AK47]]s breach the neighborhood with orders to neutralize '''both''' Red and Blue teams.
+* '''Aftermath:''' Whether one syndicate cleared the block before sirens wailed or SWAT placed Oakridge Estates under total lockdown, the shootout left Metro PD free to pivot north toward [[MegaMart Abandoned Superstore]] later that night.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (<code>simultaneousSpawn = true</code>, no Special Round mutators).

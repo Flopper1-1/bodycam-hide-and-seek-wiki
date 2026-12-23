@@ -1,0 +1,94 @@
+{{DISPLAYTITLE:Lore & Metro City Timeline}}
+'''The Metro City Crisis''' is the overarching narrative connecting every playable district, special round, weapon cache, and forensic broadcast in '''Bodycam Hide & Seek'''. Framed through recovered '''AXON BODY 4''' law-enforcement footage, civilian smartphone livestreams, and emergency crime extras published by ''The Metro Chronicle'', the story traces a 43-hour escalation from a covert midnight vault breach in the Financial District to a high-altitude orbital standoff and an armed aviation lockdown at Terminal B.
+
+{{Note|'''Archival Verification:''' All facility layouts, security hardware, weapon serial classifications, and response timestamps documented in this dossier match verified telemetry from the current '''Bodycam Hide & Seek''' build and the open '''Case #409''' evidence board inside [[Metro PD Precinct 09]].}}
+
+== Overview of the Metro City Crisis ==
+What Metro City citizens first saw as a string of isolated winter emergencies was in fact a coordinated war over black-budget weapons, offshore ledgers, and orbital telemetry controlled by '''Horizon Corp'''. Over three consecutive days of an early-winter freeze:
+
+# '''The Financial District Breach (Day 1, 21:30):''' An unidentified operative breached [[First National Bank]] under cover of night, targeting Horizon Corp's offshore bearer keys and '''Case #409''' shell manifests stored inside the northwest Vault and Manager's floor safe. Only an off-duty guard carrying a [[HiderPistol|Service Pistol]] and trapped civilians stood in the lobby before Metro SWAT cordoned the boulevard at <code>+1:00</code>.
+# '''Precinct 09 Retaliation (Day 1, 22:00):''' Thirty minutes later, a heavily armored Juggernaut stormed [[Metro PD Precinct 09]] to purge the '''Case #409''' evidence board and raid the sally port's confiscated arms cage with a seized 7.62mm [[AK47]]. Desk sergeants and detectives held the Detective Bullpen and Holding Cell Block with [[HiderPistol]]s until external SWAT pushed through the open East Garage.
+# '''The St. Mercy Blackout (Day 1, 23:00):''' Wounded bank tellers and Precinct 09 witnesses carrying unredacted bodycam cards were rushed to [[St. Mercy General Hospital]]. Before police could secure the ambulance canopy, an infiltrator slipped past Emergency Triage into the dimmed MRI and Ward wings, hunting unarmed staff and patients through the Morgue and Operating Theater.
+# '''Horizon Tower Raid (Day 2, 14:12):''' Tracing the Bank ledgers and Precinct 09 arms manifests exposed '''Horizon Corp'''’s 88th-floor executive suite at [[Horizon Tower High Rise]]. As executives sealed the Central Elevator Core and summoned <code>METRO AIR-1</code> to the rooftop helipad, a lone breach specialist hit the Skydeck in broad daylight while a single concealed bodyguard fought back.
+# '''The Red vs. Blue Syndicate Turf War (Day 2, 16:48 – 18:12):''' With Horizon's terrestrial logistics collapsing, rival street factions—the '''Red Syndicate''' and '''Blue Syndicate'''—clashed over spilled contraband shipments. First they seized surplus [[M1Garand]] crates inside [[Warehouse Shipping Depot|Harbor Freight's waterfront warehouse]] (16:48), then carried the feud into the dusk cul-de-sac of [[Oakridge Estates Neighborhood]] (18:12) with [[Glock19]]s. On both battlefields, Metro PD SWAT imposed a ruthless <code>1:00</code> intervention directive: eliminate both warring crews without quarter.
+# '''The MegaMart SWAT Raid (Day 2, 20:30):''' Intelligence pulled from Horizon's 88F terminals pinpointed an illicit heavy-ordnance stockpile inside [[MegaMart Abandoned Superstore]]. Ten SWAT officers secured the aisles—only to be ambushed simultaneously by an armored 3,500 HP Juggernaut wielding a belt-fed [[M249]] out of the rain-slicked parking lot.
+# '''The ISS Orbital Uplink (Day 3, 00:00):''' Seizing Horizon Tower's ground servers triggered an automated fail-safe uplink to Horizon's partnered research modules aboard the [[ISS International Space Station]]. At orbital midnight, a 3,000 HP Juggernaut armed with a crimson [[LaserAK47]] breached the South EVA Docking Deck, forcing station researchers to defend the pressurized corridors with [[LaserAR15]] plasma carbines until the North Escape Pods unlocked at <code>+1:00</code>.
+# '''The Terminal B Samurai Lockdown (Day 3, 16:30):''' With Metro PD locking down all outbound airspace to prevent surviving Horizon directors and syndicate couriers from fleeing the city, customs crews at [[Metro International Airport Terminal B]] discovered a breached cargo crate in the airside bay. An unpushable 4,000 HP Juggernaut wielding a [[SamuraiBlade]] carved through the TSA checkpoint and Rotunda while stranded passengers, marshals, and SWAT fought across Gates B1–B4.
+
+== Major Factions & Figures ==
+
+=== Metro PD & Precinct 09 SWAT ===
+Metro City's primary law-enforcement apparatus, operating out of [[Metro PD Precinct 09]] and deploying tactical response teams from armored trucks, patrol cruisers, and the <code>METRO AIR-1</code> helicopter.
+* '''Precinct 09 Detectives & Desk Staff:''' Investigators maintaining '''Case #409''' in the central Detective Bullpen. Armed only with 9mm [[HiderPistol|Service Pistols]] during the 22:00 siege, they survived by using the Holding Cell Block's sliding steel gates and shattering the Interrogation one-way mirror for flanking fire.
+* '''Metro PD SWAT:''' Standard rapid-response teams arriving '''60 seconds (1:00)''' after active gunfights begin on Earth, fielding 4-officer vanguard squads followed by 5-officer reinforcement waves every minute (up to 14 active officers). Equipped with [[M4A1]] carbines, [[AK47]] rifles, tactical flashlights (<code>T</code>), and law-enforcement <code>AXON BODY 4 // SWAT</code> recorders.
+* '''Zero-Tolerance War Protocol:''' During the [[Warehouse Shipping Depot]] and [[Oakridge Estates Neighborhood]] syndicate wars—and during the [[MegaMart Abandoned Superstore]] depot raid—SWAT operated under unrestricted engagement orders, sweeping both Red and Blue combatants off the streets.
+
+=== Horizon Corp & Orbital Division ===
+An opaque defense-and-aerospace conglomerate headquartered atop the 88th floor of [[Horizon Tower High Rise]], publicly known for skyline engineering and orbital payload logistics while privately brokering off-book firearms and experimental plasma hardware.
+* '''Executive Staff & Private Security:''' Shielded behind Horizon Tower's sealed marble elevator core, Infinity Pool terrace, and Glass Meeting Pods. When the 88F penthouse fell, at least one bodyguard concealed a [[HiderPistol]] inside the Architecture Studio.
+* '''Horizon Orbital Division:''' Researchers stationed inside the Destiny, Columbus, and Kibo laboratory wings of the [[ISS International Space Station]]. Cut off from Metro PD jurisdiction 400 kilometers above Earth, they relied on [[LaserAR15]] security carbines and the three northern Escape Pods (<code>Pod_1</code>–<code>Pod_3</code>) when the midnight boarding began.
+
+=== The Red & Blue Syndicates ===
+Two rival Metro City street-and-smuggling crews that turned Horizon's collapsing supply chain into an open turf war during Day 2's winter storm.
+* '''Red Syndicate (West Block):''' Held the western corrugated container bay at Harbor Freight and commandeered the 2-story colonial residence (House 1) and brick ranch (House 2) on Oakridge's west curb.
+* '''Blue Syndicate (East Block):''' Controlled the eastern shipping containers at Harbor Freight and fortified the modern 2-story home (House 3) and slate ranch (House 4) across Oakridge's central median.
+* '''Equal Footing, Mutual Destruction:''' Neither syndicate trusted the other during the 3-second standoffs; both armed evenly with liberated [[M1Garand]] rifles at the docks and compact [[Glock19]] pistols in the suburbs, only to be caught between rival crossfire and Metro SWAT's 1:00 encirclement.
+
+=== The Seekers & Juggernauts ===
+The masked breachers, wetwork contractors, and heavy-armor shock troopers who drove the crisis from facility to facility.
+* '''Solo & Double-Trouble Seekers:''' Agile operatives (200 HP solo, or 150 HP pairs) deploying with [[M4A1]], [[AK47]], [[SPAS12]], [[Glock19]], [[Uzi]], or [[RPG]] hardware. Under the '''Double Trouble''' protocol, paired contractors frequently turned on one another the moment the last witness fell—fighting to erase any co-conspirator before SWAT arrived.
+* '''Heavy Juggernauts:''' Four distinct armored shock units identified in forensic logs:
+** '''Precinct 09 Breacher (750 HP):''' Used an evidence-room [[AK47]] to destroy Case #409 records.
+** '''Superstore Heavy Gunner (3,500 HP):''' Marched straight into 10 SWAT rifles with a 100-round [[M249]].
+** '''ISS Orbital Boarder (3,000 HP):''' Entered low Earth orbit via the South EVA apron wielding a crimson [[LaserAK47]].
+** '''Terminal B Samurai (4,000 HP):''' An unpushable, high-mobility close-quarters juggernaut immune to <code>G</code> tactical shoves, wielding a 9-stud [[SamuraiBlade]] katana capable of deflecting incoming gunfire (<code>RMB</code>) and cutting through Airport security.
+
+=== ''The Metro Chronicle'' & Axon Body 4 Archive ===
+Every confrontation in the crisis is preserved by two parallel recording layers:
+* '''Axon Body 4 Telemetry:''' Standard-issue law-enforcement bodycams worn by SWAT officers and hijacked/cloned onto Seeker rigs (<code>REC • AXON BODY 4 // SEEKER</code> or <code>// SWAT</code>, <code>1080P</code>, <code>BAT 92%</code>). Hiders and civilians record through unwatermarked personal optics or handheld [[Phone|Smartphones]].
+* ''The Metro Chronicle'': Metro City's paper of record, which prints rapid-response '''Special Crime Extra''' forensic editions—tallying casualties, headshots, total rounds fired, shattered glass panes, and primary suspects—immediately after each perimeter stabilizes.
+
+== Master Chronological Timeline ==
+''Note: In Metro PD's original Case #409 binder, investigators numbered the Horizon-linked MegaMart raid as Incident #05 before realizing the Harbor Freight (#06B) and Oakridge (#06) syndicate clashes earlier that same afternoon were fought over weapons spilled from Horizon's waterfront pipeline. The table below orders all nine incidents in true chronological sequence.''
+
+{| class="wikitable sortable" style="width:100%; font-size:92%;"
+! Day & Time !! Case ID !! Location !! Mode / Forces !! Key Narrative Turning Point
+|-
+| '''Day 1 • 21:30''' || Incident #01 || [[First National Bank]] || Hide & Seek • 1 Seeker vs 10 Hiders (1 [[HiderPistol]]) || Vault alarms trip in the Financial District; encrypted Horizon Corp bearer ledgers are targeted inside the Vault and Manager's safe before SWAT storms the columns at 21:31.
+|-
+| '''Day 1 • 22:00''' || Incident #02 || [[Metro PD Precinct 09]] || Juggernaut • 750 HP [[AK47]] vs 10 Armed Officers || A Juggernaut breaches the station to wipe '''Case #409''' and raids the Evidence Room; officers hold the Bullpen, Armory, and Holding Cells until SWAT enters the East Sally Port at 22:01.
+|-
+| '''Day 1 • 23:00''' || Incident #03 || [[St. Mercy General Hospital]] || Hide & Seek • 1 Seeker vs 10 Unarmed Hiders || Survivors carrying Bank and Precinct bodycam cards are hunted through the darkened MRI suite, Patient Wards, and Morgue until SWAT breaches the Ambulance Canopy at 23:01.
+|-
+| '''Day 2 • 14:12''' || Incident #04 || [[Horizon Tower High Rise]] || Hide & Seek • 1 Seeker vs 10 Hiders (1 [[HiderPistol]]) || Police and breachers trace the money trail to Horizon Corp's 88F Penthouse; executives lock the elevator core and call <code>METRO AIR-1</code> while fighting erupts across the Skydeck and Billiards Loft.
+|-
+| '''Day 2 • 16:48''' || Incident #06B || [[Warehouse Shipping Depot]] || Team War • 6 Red vs 6 Blue ([[M1Garand]]) || As winter snow blankets the docks, Red and Blue crews seize bonded WWII M1 Garand crates inside Harbor Freight; Metro SWAT breaches the south loading doors at 16:49 to eliminate both factions.
+|-
+| '''Day 2 • 18:12''' || Incident #06 || [[Oakridge Estates Neighborhood]] || Team War • 6 Red vs 6 Blue ([[Glock19]]) || Surviving syndicate squads carry their feud into the Oakridge cul-de-sac at dusk; pistol fire erupts between Houses 1–4 until SWAT cruisers seal the cross-street at 18:13.
+|-
+| '''Day 2 • 20:30''' || Incident #05 || [[MegaMart Abandoned Superstore]] || Juggernaut Raid • 3,500 HP [[M249]] vs 10 SWAT || A 10-officer SWAT strike team securing Horizon's shuttered superstore stash is hit simultaneously from the parking lot by a 3,500 HP machine-gun Juggernaut.
+|-
+| '''Day 3 • 00:00''' || Incident #07 || [[ISS International Space Station]] || Juggernaut • 3,000 HP [[LaserAK47]] vs 10 [[LaserAR15]] || Horizon's seized ground servers trigger an orbital fail-safe; a Juggernaut EVA-boards the station in orbit midnight, forcing defenders to survive 60 seconds until North Escape Pods unlock at 00:01.
+|-
+| '''Day 3 • 16:30''' || Incident #08 || [[Metro International Airport Terminal B]] || Juggernaut • 4,000 HP [[SamuraiBlade]] vs 10 Armed || Under an outbound flight lockdown, an unpushable katana Juggernaut emerges from airside cargo at Gates B1–B4, clashing with marshals and SWAT across the sunlit Rotunda and SkyClub Bridge.
+|}
+
+== Motives & Unanswered Mysteries ==
+
+=== Why Each Strike Happened ===
+The nine incidents were never random terrorism—they form a chain of '''asset recovery, witness erasure, and containment''':
+* '''Bank → Precinct 09 → Hospital (Cover-Up Phase):''' Day 1's triad aimed to steal Horizon's physical bearer keys ([[First National Bank]]), burn Metro PD's investigative link ('''Case #409''' at [[Metro PD Precinct 09]]), and silence surviving eyewitnesses evacuated to [[St. Mercy General Hospital]].
+* '''Horizon Tower → MegaMart (Retaliation & Seizure Phase):''' Once the surviving bodycam cards pointed back to Horizon's 88th floor ([[Horizon Tower High Rise]]), both SWAT and rival operators converged on Horizon's leadership and their hidden heavy-arms depot inside [[MegaMart Abandoned Superstore]].
+* '''Harbor Freight → Oakridge (The Spillover War):''' With Horizon's dockside brokers dead or scattered, the Red and Blue Syndicates fought tooth and nail over unclaimed customs crates at [[Warehouse Shipping Depot]] and safe-house stashes in [[Oakridge Estates Neighborhood]]—triggering Metro PD's zero-tolerance wipeout policy.
+* '''ISS → Terminal B (Exfiltration & Scorched Earth):''' Cornered on Earth, Horizon's orbital division triggered an automated purge aboard the [[ISS International Space Station]], while a final unpushable enforcer attempted to slice a path through [[Metro International Airport Terminal B]] during the citywide flight freeze.
+
+=== How the Axon Body 4 Footage Leaked ===
+Official Metro PD spokespersons never released the unredacted '''AXON BODY 4''' reels voluntarily. Forensic timestamps show that during '''Livestream''' crisis intervals—when city grid brownouts ('''Lights Out''') and civilian [[Phone]] relays bypassed police encryption—both civilian witnesses and rogue Seekers tapped into public relay towers (<code>● GO LIVE</code>). Viewers watching live channels like <code>xNova99</code>, <code>MetroWatcher</code>, and <code>GhostCam_4</code> archived raw bodycam feeds in real time before Horizon or City Hall could scrub the servers, handing ''The Metro Chronicle'' the exact casualty ledgers, headshot counts, and shattered-glass tallies printed in every Special Crime Extra.
+
+=== Unresolved Questions in Case #409 ===
+* '''Who Hired the Double-Trouble Contractors?''' Why paired Seekers consistently received kill-switch betrayal orders the moment all witnesses were eliminated remains unknown—suggesting a hidden broker inside City Hall or Horizon's boardroom who never intended any field operative to survive SWAT's arrival.
+* '''The St. Mercy Power Drop:''' Hospital backup generators normally isolate the ICU and MRI suite independently, yet during Incident #03 and citywide '''Lights Out''' blackouts, every ceiling fixture failed simultaneously while exterior emergency beacons kept pulsing.
+* '''Where Did the Terminal B Katana Come From?''' Gate B1's Departures Board listed outbound flights to Tokyo, London, NYC, and Dubai—and customs logs never identified who cleared an armored juggernaut rig and a military-grade [[SamuraiBlade]] through airside freight minutes before the 16:30 lockdown.
+
+[[Category:Lore]]
+[[Category:Game Overview]]

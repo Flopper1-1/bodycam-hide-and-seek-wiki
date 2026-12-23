@@ -13,7 +13,18 @@
 '''Horizon Tower — 88F Penthouse & Skydeck''' elevates the hunt 88 stories above Metro City in broad '''daylight (14:12)''', featuring a full 360-degree glass skyline, an open-air rooftop helipad with a perched SWAT helicopter, and a two-story luxury penthouse wrapped around a solid central elevator core.
 
 == Connected Lore: Metro City Incident #04 ==
-The following afternoon ('''14:12'''), the Metro City crisis reached the corporate crown jewel of '''Horizon Corp'''—the 88th-floor penthouse of Horizon Tower. Suspected of financing the black-market arms shipments behind the Bank and Precinct 09 raids, Horizon executives sealed the elevator shafts just as a lone operative infiltrated the Skydeck. With '''METRO AIR-1''' touching down on the rooftop helipad, one concealed bodyguard armed with a [[HiderPistol|Service Pistol]] stood between the executive staff and elimination.
+The following afternoon ('''14:12'''), the Metro City crisis reached the corporate crown jewel of '''Horizon Corp'''—the 88th-floor penthouse of Horizon Tower. Suspected of financing the black-market arms shipments behind the [[First National Bank]] and [[Metro PD Precinct 09]] raids, Horizon executives sealed the elevator shafts just as a lone operative infiltrated the Skydeck. With <code>METRO AIR-1</code> touching down on the rooftop helipad, one concealed bodyguard armed with a [[HiderPistol|Service Pistol]] stood between the executive staff and elimination.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Once '''Case #409''' investigators and rival underworld brokers decoded the ledgers pulled from First National Bank, every shell wire led to '''Horizon Tower's 88th-floor Penthouse & Skydeck'''. Horizon's board of directors locked the Central Elevator Core (<code>FLOOR 88 • SKYDECK</code>) and requested an emergency airlift aboard <code>METRO AIR-1</code> while shredding terrestrial server drives inside the Architecture Studio and Glass Meeting Pods. Whether sent by a rival syndicate to silence Horizon's leadership or by rogue Double-Trouble contractors hired to clean house, an armed Seeker breached the sunlit terrace in broad daylight—forcing nine executives and one [[HiderPistol]]-armed private bodyguard into a deadly cat-and-mouse chase around the Grand Piano Lounge and upper Billiards Sky-Loft.
+
+=== Incident Timeline ===
+* '''14:11:35 — Elevator Lockout (25s Hiding Phase):''' Marble elevator doors lock shut around the solid central shaft. Executives scramble behind the Infinity Pool loungers, duck inside Glass Meeting Pods A and B, or climb the twin staircases to the North Sky-Loft and Home Theater.
+* '''14:12:00 — Skydeck Daylight Breach (Seeking Begins):''' Stepping off the outer terrace near the helipad, the Seeker pushes past the Pergola Sky-Bar and twin double-glass entrances under blinding 14:12 sunlight.
+* '''14:13:00 — METRO AIR-1 SWAT Deployment (1:00 Escalation):''' Police SWAT reinforces the rooftop helipad with <code>METRO AIR-1</code> spinning overhead, deploying four-officer and five-officer waves onto the 88F terrace to secure Horizon's remaining servers.
+* '''Aftermath:''' Seizing the Architecture Studio servers exposed two critical secrets: Horizon's shuttered heavy-ordnance warehouse at [[MegaMart Abandoned Superstore]], and an automated dead-man's uplink that immediately alerted Horizon's Orbital Division aboard the [[ISS International Space Station]].
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds).

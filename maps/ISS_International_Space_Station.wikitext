@@ -13,7 +13,18 @@
 '''ISS — International Space Station''' launches the conflict into low Earth orbit: a '''3,000 HP Juggernaut''' boards from the EVA docking apron against '''10 orbital defenders''' wielding [[LaserAR15|Laser AR-15]] plasma carbines. With '''no Police SWAT reinforcements''' ever arriving in space, Hiders must hold out for '''1:00''' until the '''North Escape Pods''' unlock.
 
 == Connected Lore: Metro City Incident #07 (Orbital Extension) ==
-After Horizon Corp's terrestrial servers were seized during the 88F penthouse raid, an emergency encrypted uplink triggered aboard Horizon's partnered orbital laboratory on the '''International Space Station'''. At orbital midnight ('''00:00'''), an unauthorized armored operative EVA-walked onto the south docking deck outside the moored Crew Capsule. Cut off from Metro PD jurisdiction 400 kilometers above Earth, the station crew unlocked their [[LaserAR15]] plasma armory and initiated the 60-second spin-up sequence for the three northern Escape Pods.
+After Horizon Corp's terrestrial servers were seized during the [[Horizon Tower High Rise|88F penthouse raid]], an emergency encrypted uplink triggered aboard Horizon's partnered orbital laboratory on the '''International Space Station'''. At orbital midnight (Day 3, '''00:00'''), an unauthorized armored operative EVA-walked onto the south docking deck outside the moored Crew Capsule. Cut off from Metro PD jurisdiction 400 kilometers above Earth, the station crew unlocked their [[LaserAR15]] plasma armory and initiated the 60-second spin-up sequence for the three northern Escape Pods.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Horizon Corp's Orbital Division operated inside the Destiny, Columbus, and Kibo laboratory modules under cover of commercial microgravity research, safeguarding backup copies of the same weapons-telemetry and financial encryption keys sought on Earth. When the 88F penthouse fell, an automated purge directive dispatched an armored '''3,000 HP Juggernaut''' outfitted with an experimental crimson [[LaserAK47]] to board the station and ensure no researcher returned alive to testify. Because no police unit could ever reach low Earth orbit (<code>noPolice = true</code>), the ten surviving astronauts and Horizon technicians only had to stay alive long enough for the north airlock escape sequence to finish priming.
+
+=== Incident Timeline ===
+* '''23:59:35 — Orbital Containment Alert (25s Hiding Phase):''' Red warning beacons pulse along the South EVA Docking Deck and North Escape Tunnel (<code>▲ ESCAPE POD BAY — NORTH ▲</code>). Station defenders grab [[LaserAR15]] carbines and disperse through the eight padded NASA hull cores around Unity Hub.
+* '''00:00:00 — EVA Airlock Breach (Juggernaut Boards):''' Crossing the diamond-plate spacewalk apron past the moored Crew Capsule and twin golden Solar Array Wings, the 3,000 HP Juggernaut blasts through the three double-glass airlocks into the 13.4-stud pressurized corridors.
+* '''00:01:00 — North Escape Pods Online (1:00 Escalation):''' With no SWAT coming, <code>Pod_1</code> (West, <code>X = -78</code>), <code>Pod_2</code> (Center, <code>X = 0</code>), and <code>Pod_3</code> (East, <code>X = +78</code>) beneath the Cupola Earth Viewports switch from red to glowing green beacons and arm their <code>F</code> launch clamps.
+* '''Aftermath:''' If even a single defender triggers a green Escape Pod (<code>HIDERS ESCAPED ORBIT!</code>), survivors splash down with backup orbital logs intact—leaving one final Horizon loose end attempting to flee Metro City hours later through [[Metro International Airport Terminal B]].
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (<code>isISS = true</code>, <code>noPolice = true</code>).

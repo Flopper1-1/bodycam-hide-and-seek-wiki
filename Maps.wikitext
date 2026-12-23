@@ -2,10 +2,10 @@
 '''Bodycam Hide & Seek''' cycles through '''9 distinct maps''' spanning Metro City's financial district, emergency infrastructure, docks, suburbs, and low Earth orbit.
 
 == Loop Pool Rotation System ==
-Rather than pure random repeats, <code>RoundManager</code> maintains a shuffled '''Loop Pool''' containing all 8 maps in <code>GameConfig.MAP_ORDER</code>:
-# At startup (and whenever the pool empties), all 8 map keys are inserted and Fisher–Yates shuffled.
+Rather than pure random repeats, <code>RoundManager</code> maintains a shuffled '''Loop Pool''' containing all 9 maps in <code>GameConfig.MAP_ORDER</code>:
+# At startup (and whenever the pool empties), all 9 map keys are inserted and Fisher–Yates shuffled.
 # To guarantee back-to-back variety across pool boundaries, if the newly shuffled pool's first map matches <code>lastPickedMap</code>, it is swapped with the last map in the pool.
-# Each round pops the next map from the front of the pool until all 8 maps have been played.
+# Each round pops the next map from the front of the pool until all 9 maps have been played.
 # Moderators (via <code>F2</code>) can override the next map on demand without breaking the pool.
 
 == Master Map Comparison Table ==

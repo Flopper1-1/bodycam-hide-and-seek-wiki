@@ -19,6 +19,7 @@ GENERATOR = "BodycamHideAndSeekWikiExporter/1.0"
 # Ordered manifest: (wiki_title, relative_path, category_group, subtitle)
 PAGE_MANIFEST: List[Tuple[str, str, str, str]] = [
     ("Main_Page", "Main_Page.wikitext", "Overview", "Game Overview & Core Mechanics"),
+    ("Lore", "Lore.wikitext", "Lore", "Master Timeline, Factions & Metro City Conspiracy"),
     ("Game_Modes_and_Special_Rounds", "Game_Modes_and_Special_Rounds.wikitext", "Modes", "Hide & Seek, Juggernaut, Team War & Mutators"),
     ("Weapons", "Weapons.wikitext", "Weapons", "Master Arsenal & Comparison Table (21 Items)"),
     ("M4A1", "weapons/M4A1.wikitext", "Weapons", "5.56mm Full-Auto Carbine"),
@@ -668,7 +669,7 @@ def build_offline_html(articles: List[dict]) -> str:
     <div class="brand">
       <div class="brand-rec"><span class="rec-dot"></span> AXON BODY 4 // ARCHIVE</div>
       <h1>Bodycam Hide &amp; Seek</h1>
-      <div class="brand-sub">Offline Tactical Wiki • 29 Articles</div>
+      <div class="brand-sub">Offline Tactical Wiki • {len(articles)} Articles</div>
     </div>
     <div class="search-box">
       <input id="searchInput" type="search" placeholder="Search weapons, maps, stats..." autocomplete="off" />
@@ -676,6 +677,7 @@ def build_offline_html(articles: List[dict]) -> str:
     <div class="cat-filters" id="catFilters">
       <button class="cat-btn active" data-cat="All">All</button>
       <button class="cat-btn" data-cat="Overview">Overview</button>
+      <button class="cat-btn" data-cat="Lore">Lore</button>
       <button class="cat-btn" data-cat="Weapons">Weapons</button>
       <button class="cat-btn" data-cat="Maps">Maps</button>
       <button class="cat-btn" data-cat="Modes">Modes</button>
@@ -722,7 +724,7 @@ function renderNav() {{
   }});
 
   navList.innerHTML = "";
-  const groups = ["Overview", "Modes", "Weapons", "Maps"];
+  const groups = ["Overview", "Lore", "Modes", "Weapons", "Maps"];
   for (const g of groups) {{
     const items = filtered.filter(a => a.category === g);
     if (!items.length) continue;

@@ -13,7 +13,18 @@
 '''St. Mercy General Hospital''' is the purest survival-horror map in '''Bodycam Hide & Seek''': '''none of the 10 Hiders spawn with a firearm''', forcing civilians to rely on stealth, locked doors, [[Bandage|medical supplies]], [[SmokeCanister|smoke]], [[Flashbang|flashbangs]], and melee pickups until Metro SWAT arrives.
 
 == Connected Lore: Metro City Incident #03 ==
-By '''23:00''', wounded witnesses from the Bank and Precinct 09 chaos were rushed to '''St. Mercy General Hospital'''. Before Metro PD could secure the ambulance canopy, an armed infiltrator slipped past the Emergency Triage desk. With hospital security disarmed and the MRI wing running on cold cyan emergency lamps, patients and staff scattered through the darkened Patient Wards, the Operating Theater, and the chilling Morgue below.
+By '''23:00''', wounded witnesses from the [[First National Bank]] and [[Metro PD Precinct 09]] chaos were rushed to '''St. Mercy General Hospital'''. Before Metro PD could secure the ambulance canopy, an armed infiltrator slipped past the Emergency Triage desk. With hospital security disarmed and the MRI wing running on cold cyan emergency lamps, patients and staff scattered through the darkened Patient Wards, the Operating Theater, and the chilling Morgue below.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+St. Mercy General became a critical flashpoint because surviving bank tellers and Precinct 09 officers still carried unredacted '''AXON BODY 4''' memory cards and eyewitness testimony tying Horizon Corp to the night's attacks. Someone inside the conspiracy cut the hospital's primary lighting grid—mirroring the '''Lights Out''' blackouts that later plagued the city—and sent a wetwork Seeker to silence every witness before morning. Because hospital policy stripped firearms from all civilian patients and medical staff inside the ER, all ten defenders started completely unarmed ([[Fists]] and [[Phone]] only), relying on scavenged [[BoxCutter]]s, [[Crowbar]]s, [[Baton]]s, [[SmokeCanister]]s, and [[Flashbang]]s to stay alive.
+
+=== Incident Timeline ===
+* '''22:59:35 — Emergency Triage Collapse (25s Hiding Phase):''' Paramedics clear the curbside ambulance as internal doors slam shut across the cross-shaped corridor. Unarmed nurses and wounded witnesses sprint through the West Patient Ward (<code>PatientDoor_1</code>–<code>3</code>), duck into the Pharmacy behind its 35 HP pickup window, or hide among the steel drawers of the Morgue.
+* '''23:00:00 — Infiltration Through ER Canopy (Seeking Begins):''' The Seeker enters beneath the red <code>EMERGENCY // ST. MERCY</code> canopy, sweeping the Triage benches and Radiology MRI Scanner Ring under cold cyan lighting.
+* '''23:01:00 — SWAT Ambulance Perimeter Breach (1:00 Escalation):''' Four Metro PD SWAT officers storm the Emergency entrance—and any fallen officer's dropped [[M4A1]] or [[AK47]] becomes the first firearm unarmed survivors can scavenge to fight back.
+* '''Aftermath:''' Surviving bodycam telemetry leaked out of St. Mercy via civilian [[Phone]] relays, exposing Horizon Corp's financial trail and prompting the following afternoon's raid on [[Horizon Tower High Rise]].
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds, including terrifying '''Lights Out''' blackouts).

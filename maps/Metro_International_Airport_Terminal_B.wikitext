@@ -13,7 +13,18 @@
 '''Metro International Airport — Terminal B''' is the towering finale of the map rotation: a '''4,000 HP Unpushable Juggernaut''' locked to the lethal [[SamuraiBlade|Samurai Blade]] katana hunts down '''10 armed Hiders''' (all carrying [[HiderPistol|Service Pistols]]) across a sunlit international concourse before Metro SWAT storms the terminal.
 
 == Connected Lore: Metro City Incident #08 (The Terminal B Lockdown) ==
-At '''16:30''', as Metro PD locked down outbound flights to contain the citywide arms conspiracy, customs agents at '''Terminal B''' discovered an intercepted katana crate opened inside the airside cargo bay. Moments later, an unstoppable juggernaut clad in heavy ballistic plating—immune to crowd-control shoves and moving with terrifying speed—carved through the TSA checkpoint. Ground crews sealed Gates B1 through B4 behind twin parked jetliners while marshals and stranded passengers opened fire across the sunlit Rotunda.
+At '''16:30''' on Day 3, as Metro PD locked down outbound flights to contain the citywide arms conspiracy, customs agents at '''Terminal B''' discovered an intercepted katana crate opened inside the airside cargo bay. Moments later, an unstoppable '''4,000 HP Juggernaut''' clad in heavy ballistic plating—immune to crowd-control shoves and moving with terrifying speed—carved through the TSA checkpoint. Ground crews sealed Gates B1 through B4 behind twin parked jetliners while marshals and stranded passengers opened fire across the sunlit Rotunda.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+Following the orbital purge aboard the [[ISS International Space Station]], federal marshals and Metro PD froze every international departure listed on Terminal B's overhead board (<code>B1 TOKYO • B2 LONDON • B3 NYC • B4 DUBAI</code>) to stop remaining Horizon directors and syndicate couriers from escaping overseas. Inside airside cargo, an unidentifiable armored enforcer—wearing kinetic-damping plating that rendered them completely immune to tactical shoves (<code>unpushableJugg = true</code>)—unsealed a contraband [[SamuraiBlade]] shipment. Rather than fleeing, the 4,000 HP Samurai Juggernaut turned Terminal B into a brutal gauntlet against ten [[HiderPistol]]-armed marshals, customs officers, and armed travelers.
+
+=== Incident Timeline ===
+* '''16:29:35 — Concourse Lockdown (25s Hiding Phase):''' Twin Metro PD cruisers block the South Departure Curb while gates seal across Zones 1–3. Armed marshals and defenders take positions behind the twin Baggage Carousels, inside the Duty-Free Shop and Airport Café, or atop the suspended SkyClub Bridge (<code>Y = 12.6</code>).
+* '''16:30:00 — TSA Checkpoint Breach (Juggernaut Charge):''' Moving at 30.5 studs/s with the [[SamuraiBlade]] drawn and deflecting gunfire with <code>RMB</code>, the unpushable Juggernaut storms through the four TSA X-Ray lanes beneath the Rotunda's Hanging Jet Sculpture.
+* '''16:31:00 — Airport SWAT Assault (1:00 Escalation):''' Four Metro PD SWAT officers—followed by five-officer waves every minute—breach the three south double-glass terminal doors, pouring [[M4A1]] and [[AK47]] rifle fire across the Rotunda while defenders rain [[HiderPistol]] headshots from Gates B1–B4 and the SkyClub balconies.
+* '''Aftermath:''' Ending the 43-hour Metro City Crisis in a hail of shattered concourse glass, the Terminal B standoff sealed the '''Case #409''' street war—though ''The Metro Chronicle'' noted in its final Special Crime Extra that customs manifests still failed to identify who cleared the Samurai rig onto the tarmac.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (no Special Round mutators).

@@ -13,7 +13,18 @@
 '''Harbor Freight — Shipping Warehouse''' is the second '''Team War''' battleground, pitting '''6 Red Team''' against '''6 Blue Team''' across symmetrical steel shipping containers and an elevated crane catwalk—all armed with classic [[M1Garand|M1 Garand]] battle rifles. Just like [[Oakridge Estates Neighborhood]], '''Metro PD SWAT''' breaches at '''1:00''' to eliminate '''both''' teams.
 
 == Connected Lore: Metro City Incident #06B ==
-Two hours before the Oakridge Estates shootout spiraled out of control, rival crews broke into Harbor Freight's waterfront warehouse to intercept a bonded customs shipment of surplus WWII ordnance. Trapped beneath a hanging gantry crane as an early-winter snowstorm blanketed the loading yard outside, both factions cracked open the crates of [[M1Garand|M1 Garands]] and dug in behind opposite rows of shipping containers.
+Roughly ninety minutes before the [[Oakridge Estates Neighborhood]] shootout spiraled out of control (Day 2, '''16:48'''), rival crews broke into '''Harbor Freight's waterfront warehouse''' to intercept a bonded customs shipment of surplus WWII ordnance. Trapped beneath a hanging gantry crane as an early-winter snowstorm blanketed the loading yard outside, both factions cracked open the crates of [[M1Garand|M1 Garands]] and dug in behind opposite rows of shipping containers.
+
+''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
+
+=== Background & Motive ===
+When [[Horizon Tower High Rise]] fell at 14:12, customs brokers panicked and froze every Horizon-linked manifest sitting at Metro City's waterfront depot (<code>HARBOR FREIGHT • SHIPPING WAREHOUSE</code>). Word hit the street within hours: unclaimed military-surplus crates packed with .30-06 [[M1Garand]] rifles were sitting unguarded under the Central Crane Hall. Six operatives of the '''Red Syndicate''' seized the west container bay while six '''Blue Syndicate''' gunmen occupied the east bay—each side determined to claim the freight before Metro SWAT surrounded the docks.
+
+=== Incident Timeline ===
+* '''16:47:57 — Container Bay Standoff (3s Frozen Prep):''' Snowdrifts pile outside the south loading doors as Red (West) and Blue (East) fighters lock sights across the yellow forklifts and central wooden crates during the <code>3 → 2 → 1 → GO!</code> freeze.
+* '''16:48:00 — Gantry Hall Firefight (Combat Begins):''' Distinctive eight-round clips and metallic en-bloc pings echo off the corrugated containers as both teams race up the <code>X = ±52</code> staircases to contest the U-shaped North Steel Catwalk.
+* '''16:49:00 — Waterfront SWAT Encirclement (1:00 Escalation):''' Police cruisers and an armored truck at the south yard deploy Metro PD SWAT squads wielding [[M4A1]]s and [[AK47]]s straight through the bay doors, hunting both Red and Blue survivors without distinction.
+* '''Aftermath:''' Surviving syndicate members who slipped past the snowy waterfront fence carried the blood feud inland ninety minutes later at [[Oakridge Estates Neighborhood]], escalating the evening's street war.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (<code>isTeamWar = true</code>, <code>teamWarWeapon = "M1Garand"</code>).
