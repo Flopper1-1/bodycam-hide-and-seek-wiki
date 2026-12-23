@@ -27,7 +27,7 @@ The '''SPAS-12''' is a free 12-gauge combat pump shotgun available in slot '''[3
 
 == Tactical Tips ==
 * Hold tight corridors, stair landings, and vault doors rather than wide-open streets.
-* Pair with [[G]] Tactical Push when multiple defenders stack a doorway—shatter glass and finish targets during their 1.65s ragdoll.
+* Pair with <code>G</code> Tactical Push when multiple defenders stack a doorway—shatter glass and finish targets during their 1.65s ragdoll.
 * Against a SPAS-12 Seeker, Hider bots recognize the weapon as a close-range threat and try to stay past '''40 studs'''.
 
 == Lore ==

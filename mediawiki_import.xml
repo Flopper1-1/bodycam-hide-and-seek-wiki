@@ -801,7 +801,7 @@ Forged from salvaged docking-ring capacitor coils and a smuggled Kalashnikov rec
       <origin>2012</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="2138" sha1="1mjlrru0ehq1d1cshskhnagl4jxfu1i" xml:space="preserve">{{Infobox weapon
+      <text bytes="2147" sha1="a7xj71u5qgcfymmbvrm55jcdhepuqzu" xml:space="preserve">{{Infobox weapon
 | title = SPAS-12
 | subtitle = 12-Gauge Pump • 8 Pellets
 | internal_name = SPAS12
@@ -830,7 +830,7 @@ The '''SPAS-12''' is a free 12-gauge combat pump shotgun available in slot '''[3
 
 == Tactical Tips ==
 * Hold tight corridors, stair landings, and vault doors rather than wide-open streets.
-* Pair with [[G]] Tactical Push when multiple defenders stack a doorway—shatter glass and finish targets during their 1.65s ragdoll.
+* Pair with &lt;code&gt;G&lt;/code&gt; Tactical Push when multiple defenders stack a doorway—shatter glass and finish targets during their 1.65s ragdoll.
 * Against a SPAS-12 Seeker, Hider bots recognize the weapon as a close-range threat and try to stay past '''40 studs'''.
 
 == Lore ==
@@ -839,7 +839,7 @@ Confiscated from a private breach-contract cache outside Metro City's port autho
 [[Category:Weapons]]
 [[Category:Firearms]]
 </text>
-      <sha1>1mjlrru0ehq1d1cshskhnagl4jxfu1i</sha1>
+      <sha1>a7xj71u5qgcfymmbvrm55jcdhepuqzu</sha1>
     </revision>
   </page>
   <page>
