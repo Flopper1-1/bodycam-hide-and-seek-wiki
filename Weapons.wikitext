@@ -1,5 +1,5 @@
 {{DISPLAYTITLE:Weapons & Equipment}}
-'''Bodycam Hide & Seek''' features '''20 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in <code>WeaponConfig.luau</code>. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or cautiously loot firearms dropped by fallen players and AI bots with '''<code>F</code>'''.
+'''Bodycam Hide & Seek''' features '''21 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in <code>WeaponConfig.luau</code>. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or cautiously loot firearms dropped by fallen players and AI bots with '''<code>F</code>'''.
 
 == Master Comparison Table ==
 {| class="wikitable sortable" style="width:100%; font-size:92%;"
@@ -14,6 +14,8 @@
 | [[LaserAR15|Laser AR-15]] || Gun || Auto || 28 (53.2) || 0.095s (~632 RPM) || 32 || 2.0s || 340 || +0.4 || ISS orbital plasma rifle; 75% stamina cap; sprint-shoot OK
 |-
 | [[LaserAK47|Laser AK-47]] || Gun || Auto || 34 (68) || 0.105s (~571 RPM) || 40 || 2.3s || 340 || -1.8 || ISS Juggernaut exclusive; 65% stamina cap; sprint-shoot OK
+|-
+| [[M1Garand|M1 Garand]] || Gun || Semi || 46 (98.9) || 0.26s (~231 RPM) || 8 || 2.1s || 340 || -1.2 || Warehouse Team War rifle; 0.18° ADS; iconic 8th-round ping; 65% stam cap
 |-
 | [[SPAS12|SPAS-12]] || Gun || Semi || 19×8 (152) || 0.72s (~83 RPM) || 8 || 2.8s || 105 || -1.8 || Free Seeker shotgun; 8 pellets; 65% stamina cap; no sprint-shoot
 |-
@@ -52,7 +54,7 @@
 Firearms trace ballistic raycasts up to 7 penetration steps, punching through breakable glass (retaining '''85% damage''' per pane) and passing cleanly through friendly teammates so squads never block each other's shots. Reloads freeze mid-progress if you holster the gun (<code>PauseReload</code>) and resume cleanly when redrawn (<code>ResumeReload</code>)—no pocket reloading.
 
 * '''Seeker Loadout Guns:''' [[M4A1]] (default), [[AK47]], [[SPAS12]] (free), [[Glock19]], [[Uzi]] (R$100 Game Pass), and [[RPG]] (R$250 Game Pass).
-* '''Map-Specific & Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAK47]] (ISS Juggernaut), [[LaserAR15]] (ISS Hiders), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
+* '''Map-Specific & Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAK47]] (ISS Juggernaut), [[LaserAR15]] (ISS Hiders), [[M1Garand]] (Warehouse Team War), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
 
 === Melee Weapons ===
 All melee swings trace from the player's head out to their weapon range and can smash glass, break props, or knock targets back. Weapons with <code>canBlock = true</code> ([[Fists]] and [[SamuraiBlade]]) reduce incoming damage by '''60%''' (multiplying damage by <code>0.4</code>) while holding '''RMB'''.

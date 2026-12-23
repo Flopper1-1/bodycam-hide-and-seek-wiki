@@ -52,9 +52,9 @@ Four maps transform the Seeker into an armored '''Juggernaut''' boss (wearing he
 *(Note: If a Juggernaut round is forced on another map via Studio/Mod tools, Juggernaut HP defaults to <code>JUGGERNAUT_HP = 750</code>.)*
 
 === 3. Team War ===
-* '''Map:''' [[Oakridge Estates Neighborhood]].
-* '''Roster:''' '''6 Red Team vs 6 Blue Team''' (<code>TEAM_WAR_PER_TEAM = 6</code>, '''100 HP''' each), all armed with [[Glock19]] pistols. Human players are balanced evenly across Red and Blue.
-* '''Simultaneous Spawn:''' No hiding phase—both factions spawn immediately in their respective suburban houses and clash across the street.
+* '''Maps:''' [[Oakridge Estates Neighborhood]] ([[Glock19]] pistols) and [[Warehouse Shipping Depot]] ([[M1Garand|M1 Garand]] battle rifles).
+* '''Roster:''' '''6 Red Team vs 6 Blue Team''' (<code>TEAM_WAR_PER_TEAM = 6</code>, '''100 HP''' each). Human players are balanced evenly across Red and Blue.
+* '''3-Second Frozen Prep Countdown:''' After spawning simultaneously, every player and bot is frozen in place (<code>MovementFrozen = true</code>) for a 3-second audible countdown ('''3 → 2 → 1 → GO!''') before movement and weapons unlock.
 * '''1:00 Police Intervention:''' At '''1:00''' (and every 1:00 thereafter), Metro PD SWAT arrives to '''eliminate BOTH Red and Blue teams'''.
 * '''Win Conditions:'''
 ** '''Red / Blue Victory (Pre-Police):''' Wipe out the opposing team before Police arrive at 1:00.

@@ -1,5 +1,5 @@
 {{DISPLAYTITLE:Maps & Rotation}}
-'''Bodycam Hide & Seek''' cycles through '''8 distinct maps''' spanning Metro City's financial district, emergency infrastructure, suburbs, and low Earth orbit.
+'''Bodycam Hide & Seek''' cycles through '''9 distinct maps''' spanning Metro City's financial district, emergency infrastructure, docks, suburbs, and low Earth orbit.
 
 == Loop Pool Rotation System ==
 Rather than pure random repeats, <code>RoundManager</code> maintains a shuffled '''Loop Pool''' containing all 8 maps in <code>GameConfig.MAP_ORDER</code>:
@@ -22,7 +22,9 @@ Rather than pure random repeats, <code>RoundManager</code> maintains a shuffled 
 |-
 | [[MegaMart Abandoned Superstore]] || Juggernaut Raid || '''3,500''' || '''[[M249]]''' || '''10 SWAT''' ([[M4A1]]/[[AK47]]) || '''Simultaneous''' (0s) || SWAT Reinforcements at 1:00 || Night (20:30)
 |-
-| [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''Simultaneous''' (0s) || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
+| [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''3s Frozen Prep''' || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
+|-
+| [[Warehouse Shipping Depot]] || Team War || — (6v6) || [[M1Garand]] (All) || 6 Red vs 6 Blue || '''3s Frozen Prep''' || '''Police Wipe Both''' at 1:00 || '''Daytime''' Overcast (16:48)
 |-
 | [[ISS International Space Station]] || Juggernaut || '''3,000''' || '''[[LaserAK47]]''' || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
 |-

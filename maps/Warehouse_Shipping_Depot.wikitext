@@ -1,0 +1,35 @@
+{{Infobox map
+| title = Harbor Freight — Shipping Warehouse
+| internal_name = Warehouse
+| game_mode = Team War (6v6 M1 Garands)
+| seeker_hp = — (6 Red vs 6 Blue)
+| forced_weapon = [[M1Garand|M1 Garand]] (All)
+| armed_hiders = 6 Red vs 6 Blue
+| hiding_phase = 3s Frozen Prep Countdown
+| police_arrival = Police Wipe Both at 1:00
+| time_of_day = Daytime Overcast (16:48)
+| bounds = X: -110..110, Z: -78..112
+}}
+'''Harbor Freight — Shipping Warehouse''' is the second '''Team War''' battleground, pitting '''6 Red Team''' against '''6 Blue Team''' across symmetrical steel shipping containers and an elevated crane catwalk—all armed with classic [[M1Garand|M1 Garand]] battle rifles. Just like [[Oakridge Estates Neighborhood]], '''Metro PD SWAT''' breaches at '''1:00''' to eliminate '''both''' teams.
+
+== Connected Lore: Metro City Incident #06B ==
+Two hours before the Oakridge Estates shootout spiraled out of control, rival crews broke into Harbor Freight's waterfront warehouse to intercept a bonded customs shipment of surplus WWII ordnance. Trapped beneath a hanging gantry crane as an early-winter snowstorm blanketed the loading yard outside, both factions cracked open the crates of [[M1Garand|M1 Garands]] and dug in behind opposite rows of shipping containers.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (<code>isTeamWar = true</code>, <code>teamWarWeapon = "M1Garand"</code>).
+* '''3-Second Frozen Prep Countdown:''' Right after both squads spawn, everyone is frozen in place (<code>MovementFrozen = true</code>) for a 3-second audible countdown ('''3 → 2 → 1 → GO!''') so both teams start symmetrically before shots fly.
+* '''Police Wipeout at 1:00:''' Every minute starting at 1:00, Metro PD SWAT breaches through the south bay doors armed with [[M4A1]]/[[AK47]] rifles to eliminate '''both Red and Blue'''.
+* '''Exterior Snowfall:''' Heavy snow falls across the exterior loading yard and progressively piles up into snowdrifts outside the south doors and loading strips.
+
+== Architecture & Key Landmarks ==
+* '''Symmetrical Shipping Bays (West Red / East Blue):''' Floor bays painted red (West) and blue (East), lined with heavy corrugated steel containers (<code>ContainerRedW</code>/<code>2</code>, <code>ContainerBlueE</code>/<code>2</code>) and yellow forklifts (<code>ForkliftW</code>/<code>E</code>).
+* '''Central Crane Hall:''' Open poured-concrete floor crowned by a bright yellow overhead '''Gantry Crane Beam''' (<code>GantryBeam</code>) and central wooden crate stacks for mid-range M1 Garand peeks.
+* '''North Freight Offices & Steel Catwalk:''' Height-12.2 office bulkhead with jumpable interior windows and double doors leading under the elevated U-shaped steel '''North Catwalk''' (Y = 12.6), accessible via two unobstructed staircases at '''X = ±52.0'''.
+
+== Tactical Strategies ==
+* '''Count Shots & Push the Ping:''' With 8-round clips, track rival volleys and push during their <code>2.1s</code> reload.
+* '''Contest the Catwalk Early:''' As soon as the 3-second prep freeze drops, sprint up the <code>±52</code> stairs to control the high-ground glass balustrades overlooking both container bays.
+* '''Watch the South Bay Doors at 1:00:''' Once SWAT sirens trigger, rotate north behind the freight office wall so Red and Blue don't get caught in a crossfire from the south loading yard.
+
+[[Category:Maps]]
+[[Category:Team War Maps]]

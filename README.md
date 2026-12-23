@@ -5,8 +5,8 @@ Live site: **https://flopper1-1.github.io/bodycam-hide-and-seek-wiki/**
 Complete knowledge base and atmospheric lore wiki for **Bodycam Hide & Seek [EARLY ACCESS]** (Roblox), generated directly from the game's source configuration.
 
 ## Contents
-- **32 Wiki Articles** (`.wikitext` + interactive dark-mode web viewer in `index.html`):
+- **34 Wiki Articles** (`.wikitext` + interactive dark-mode web viewer in `index.html`):
   - **Overview & Game Modes**: `Main_Page`, `Game_Modes_and_Special_Rounds`
-  - **20 Weapons & Items** (`weapons/`): Firearms (`M4A1`, `AK47`, `M249`, `LaserAR15`, `LaserAK47`, `SPAS12`, `RPG`, `Glock19`, `Uzi`, `HiderPistol`), Melee (`Fists`, `BoxCutter`, `Crowbar`, `Baton`, `SamuraiBlade`), Utilities & Gear (`Bandage`, `Adrenaline`, `SmokeCanister`, `Flashbang`, `Phone`)
-  - **8 Maps & Lore** (`maps/`): `First_National_Bank`, `Metro_PD_Precinct_09`, `St_Mercy_General_Hospital`, `Horizon_Tower_High_Rise`, `MegaMart_Abandoned_Superstore`, `Oakridge_Estates_Neighborhood`, `ISS_International_Space_Station`, `Metro_International_Airport_Terminal_B`
-- **MediaWiki Export**: `mediawiki_import.xml` — validated MediaWiki 0.11 XML export (`35` pages including infobox templates) ready for one-click import on Miraheze, Telepedia, or wiki.gg via `Special:Import`.
+  - **21 Weapons & Items** (`weapons/`): Firearms (`M4A1`, `AK47`, `M249`, `LaserAR15`, `LaserAK47`, `M1Garand`, `SPAS12`, `RPG`, `Glock19`, `Uzi`, `HiderPistol`), Melee (`Fists`, `BoxCutter`, `Crowbar`, `Baton`, `SamuraiBlade`), Utilities & Gear (`Bandage`, `Adrenaline`, `SmokeCanister`, `Flashbang`, `Phone`)
+  - **9 Maps & Lore** (`maps/`): `First_National_Bank`, `Metro_PD_Precinct_09`, `St_Mercy_General_Hospital`, `Horizon_Tower_High_Rise`, `MegaMart_Abandoned_Superstore`, `Oakridge_Estates_Neighborhood`, `Warehouse_Shipping_Depot`, `ISS_International_Space_Station`, `Metro_International_Airport_Terminal_B`
+- **MediaWiki Export**: `mediawiki_import.xml` — validated MediaWiki 0.11 XML export (`37` pages including infobox templates) ready for one-click import on Miraheze, Telepedia, or wiki.gg via `Special:Import`.

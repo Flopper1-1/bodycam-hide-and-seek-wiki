@@ -166,7 +166,7 @@
       <origin>2004</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="10890" sha1="0zkieurnvauk20davairp8agbs30zzl" xml:space="preserve">{{DISPLAYTITLE:Bodycam Hide &amp; Seek Wiki}}
+      <text bytes="11986" sha1="63ptmujo1wzgufc3ctuzohcn82d3dqo" xml:space="preserve">{{DISPLAYTITLE:Bodycam Hide &amp; Seek Wiki}}
 '''Bodycam Hide &amp; Seek [EARLY ACCESS]''' is a tactical, first-person bodycam survival and CQB shooter set across the fractured districts of '''Metro City''' and its orbital research outpost. Up to '''11 participants''' (human players plus intelligent AI fill bots) clash in tense asymmetrical standoffs: a heavily armed '''Seeker''' (or armored '''Juggernaut''') hunts down hidden or armed '''Hiders''' until either side falls—or '''Metro PD SWAT''' breaches the perimeter one minute into the firefight.
 
 {{Note|'''Early Access Notice:''' Features, weapon balancing, and map layouts are in active development. All statistics on this wiki are verified directly against the current game build.}}
@@ -176,12 +176,12 @@
 ! Category !! Primary Hub !! Key Subpages
 |-
 | '''Arsenal &amp; Gear'''
-| [[Weapons|Weapons &amp; Equipment (20)]]
-| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[LaserAK47]], [[SPAS12]], [[RPG]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
+| [[Weapons|Weapons &amp; Equipment (21)]]
+| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[LaserAK47]], [[M1Garand]], [[SPAS12]], [[RPG]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
 |-
 | '''Locations'''
-| [[Maps|Map Rotation (8 Maps)]]
-| [[First National Bank]] • [[Metro PD Precinct 09]] • [[St. Mercy General Hospital]] • [[Horizon Tower High Rise]] • [[MegaMart Abandoned Superstore]] • [[Oakridge Estates Neighborhood]] • [[ISS International Space Station]] • [[Metro International Airport Terminal B]]
+| [[Maps|Map Rotation (9 Maps)]]
+| [[First National Bank]] • [[Metro PD Precinct 09]] • [[St. Mercy General Hospital]] • [[Horizon Tower High Rise]] • [[MegaMart Abandoned Superstore]] • [[Oakridge Estates Neighborhood]] • [[Warehouse Shipping Depot]] • [[ISS International Space Station]] • [[Metro International Airport Terminal B]]
 |-
 | '''Rules &amp; Mutators'''
 | [[Game Modes and Special Rounds]]
@@ -261,6 +261,12 @@ Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click ''
 ** '''Spectating:''' Hiders and non-Seekers can tap any active streamer in the roster to watch their live bodycam feed with &lt;code&gt;◄ PREV&lt;/code&gt; / &lt;code&gt;NEXT ►&lt;/code&gt; switching and reactive simulated viewer chat (reacting when enemies close within 40 studs, on headshots, or when police arrive).
 ** '''Seeker Restriction &amp; Bonus:''' Seekers '''cannot view''' other players' livestreams (preventing free wallhacks), but gain '''2X XP''' while broadcasting!
 
+=== Hit Indicators, Damage Counts &amp; Exterior Snow ===
+* '''Crosshair &amp; Directional Hit Indicators:''' Outgoing hits snap a 4-tick diagonal crosshair marker (white body, red headshot, gold elimination). Incoming hits display a live-rotating red directional arc pointing toward the attacker's angle (even when blood is disabled).
+* '''Juggernaut-Only Damage &amp; Boss HP Bar:''' Floating damage numbers appear '''only in Juggernaut mode'''. Every Juggernaut also displays an overhead health bar (&lt;code&gt;JuggHealthTag&lt;/code&gt;) above their head showing live remaining HP.
+* '''Pre-Round &amp; Team War Countdowns:''' An audible beep plays during the final '''5 seconds''' of Intermission and during the '''3-second frozen prep phase''' of Team War, followed by a start chime when combat begins.
+* '''Exterior Snowfall &amp; Accumulation:''' All 8 Earth maps feature exterior-only snowfall outside building roofs, with ground snow blankets and snowdrifts piling up progressively outside over ~120 seconds (never inside space on [[ISS International Space Station]]).
+
 === Tactical AI Behavior ===
 * '''Seeker Armed-Target Priority:''' AI Seekers prioritize anyone carrying a firearm (&lt;code&gt;+260&lt;/code&gt; target score) over unarmed civilians.
 * '''Cautious Civilian Scavenging:''' Unarmed Hiders in Hide &amp; Seek sprint for safe dropped guns within 105 studs—but abort if wounded, recently hit, or if a Seeker is near or blocking the path.
@@ -269,7 +275,7 @@ Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click ''
 [[Category:Game Overview]]
 [[Category:Mechanics]]
 </text>
-      <sha1>0zkieurnvauk20davairp8agbs30zzl</sha1>
+      <sha1>63ptmujo1wzgufc3ctuzohcn82d3dqo</sha1>
     </revision>
   </page>
   <page>
@@ -287,7 +293,7 @@ Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click ''
       <origin>2005</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="8107" sha1="htsyq1f6t5s0zmllfxpn9f81uvmer7l" xml:space="preserve">{{DISPLAYTITLE:Game Modes &amp; Special Rounds}}
+      <text bytes="8270" sha1="57oodh4db6a090m5vc67v70n9xjlao1" xml:space="preserve">{{DISPLAYTITLE:Game Modes &amp; Special Rounds}}
 '''Bodycam Hide &amp; Seek''' features '''three core game modes''' dictated by the active map (or forced by Studio/Moderator overrides) and '''four Special Round mutators''' that trigger automatically every 5th round on eligible maps.
 
 == Round Structure &amp; Timings ==
@@ -341,9 +347,9 @@ Four maps transform the Seeker into an armored '''Juggernaut''' boss (wearing he
 *(Note: If a Juggernaut round is forced on another map via Studio/Mod tools, Juggernaut HP defaults to &lt;code&gt;JUGGERNAUT_HP = 750&lt;/code&gt;.)*
 
 === 3. Team War ===
-* '''Map:''' [[Oakridge Estates Neighborhood]].
-* '''Roster:''' '''6 Red Team vs 6 Blue Team''' (&lt;code&gt;TEAM_WAR_PER_TEAM = 6&lt;/code&gt;, '''100 HP''' each), all armed with [[Glock19]] pistols. Human players are balanced evenly across Red and Blue.
-* '''Simultaneous Spawn:''' No hiding phase—both factions spawn immediately in their respective suburban houses and clash across the street.
+* '''Maps:''' [[Oakridge Estates Neighborhood]] ([[Glock19]] pistols) and [[Warehouse Shipping Depot]] ([[M1Garand|M1 Garand]] battle rifles).
+* '''Roster:''' '''6 Red Team vs 6 Blue Team''' (&lt;code&gt;TEAM_WAR_PER_TEAM = 6&lt;/code&gt;, '''100 HP''' each). Human players are balanced evenly across Red and Blue.
+* '''3-Second Frozen Prep Countdown:''' After spawning simultaneously, every player and bot is frozen in place (&lt;code&gt;MovementFrozen = true&lt;/code&gt;) for a 3-second audible countdown ('''3 → 2 → 1 → GO!''') before movement and weapons unlock.
 * '''1:00 Police Intervention:''' At '''1:00''' (and every 1:00 thereafter), Metro PD SWAT arrives to '''eliminate BOTH Red and Blue teams'''.
 * '''Win Conditions:'''
 ** '''Red / Blue Victory (Pre-Police):''' Wipe out the opposing team before Police arrive at 1:00.
@@ -382,7 +388,7 @@ Exclusive to [[ISS International Space Station]]:
 [[Category:Game Modes]]
 [[Category:Special Rounds]]
 </text>
-      <sha1>htsyq1f6t5s0zmllfxpn9f81uvmer7l</sha1>
+      <sha1>57oodh4db6a090m5vc67v70n9xjlao1</sha1>
     </revision>
   </page>
   <page>
@@ -400,8 +406,8 @@ Exclusive to [[ISS International Space Station]]:
       <origin>2006</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="6315" sha1="dcg5ea9g8xj3yhgept0kgt0u6q1vl3d" xml:space="preserve">{{DISPLAYTITLE:Weapons &amp; Equipment}}
-'''Bodycam Hide &amp; Seek''' features '''20 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in &lt;code&gt;WeaponConfig.luau&lt;/code&gt;. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or cautiously loot firearms dropped by fallen players and AI bots with '''&lt;code&gt;F&lt;/code&gt;'''.
+      <text bytes="6531" sha1="jjb5gxqinhnfbb8ry11e8i4lvcnrzwj" xml:space="preserve">{{DISPLAYTITLE:Weapons &amp; Equipment}}
+'''Bodycam Hide &amp; Seek''' features '''21 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in &lt;code&gt;WeaponConfig.luau&lt;/code&gt;. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or cautiously loot firearms dropped by fallen players and AI bots with '''&lt;code&gt;F&lt;/code&gt;'''.
 
 == Master Comparison Table ==
 {| class="wikitable sortable" style="width:100%; font-size:92%;"
@@ -416,6 +422,8 @@ Exclusive to [[ISS International Space Station]]:
 | [[LaserAR15|Laser AR-15]] || Gun || Auto || 28 (53.2) || 0.095s (~632 RPM) || 32 || 2.0s || 340 || +0.4 || ISS orbital plasma rifle; 75% stamina cap; sprint-shoot OK
 |-
 | [[LaserAK47|Laser AK-47]] || Gun || Auto || 34 (68) || 0.105s (~571 RPM) || 40 || 2.3s || 340 || -1.8 || ISS Juggernaut exclusive; 65% stamina cap; sprint-shoot OK
+|-
+| [[M1Garand|M1 Garand]] || Gun || Semi || 46 (98.9) || 0.26s (~231 RPM) || 8 || 2.1s || 340 || -1.2 || Warehouse Team War rifle; 0.18° ADS; iconic 8th-round ping; 65% stam cap
 |-
 | [[SPAS12|SPAS-12]] || Gun || Semi || 19×8 (152) || 0.72s (~83 RPM) || 8 || 2.8s || 105 || -1.8 || Free Seeker shotgun; 8 pellets; 65% stamina cap; no sprint-shoot
 |-
@@ -454,7 +462,7 @@ Exclusive to [[ISS International Space Station]]:
 Firearms trace ballistic raycasts up to 7 penetration steps, punching through breakable glass (retaining '''85% damage''' per pane) and passing cleanly through friendly teammates so squads never block each other's shots. Reloads freeze mid-progress if you holster the gun (&lt;code&gt;PauseReload&lt;/code&gt;) and resume cleanly when redrawn (&lt;code&gt;ResumeReload&lt;/code&gt;)—no pocket reloading.
 
 * '''Seeker Loadout Guns:''' [[M4A1]] (default), [[AK47]], [[SPAS12]] (free), [[Glock19]], [[Uzi]] (R$100 Game Pass), and [[RPG]] (R$250 Game Pass).
-* '''Map-Specific &amp; Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAK47]] (ISS Juggernaut), [[LaserAR15]] (ISS Hiders), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
+* '''Map-Specific &amp; Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAK47]] (ISS Juggernaut), [[LaserAR15]] (ISS Hiders), [[M1Garand]] (Warehouse Team War), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
 
 === Melee Weapons ===
 All melee swings trace from the player's head out to their weapon range and can smash glass, break props, or knock targets back. Weapons with &lt;code&gt;canBlock = true&lt;/code&gt; ([[Fists]] and [[SamuraiBlade]]) reduce incoming damage by '''60%''' (multiplying damage by &lt;code&gt;0.4&lt;/code&gt;) while holding '''RMB'''.
@@ -479,7 +487,7 @@ Single-use tactical grenades thrown along your aim vector up to 32 studs (detona
 [[Category:Weapons]]
 [[Category:Arsenal]]
 </text>
-      <sha1>dcg5ea9g8xj3yhgept0kgt0u6q1vl3d</sha1>
+      <sha1>jjb5gxqinhnfbb8ry11e8i4lvcnrzwj</sha1>
     </revision>
   </page>
   <page>
@@ -787,7 +795,7 @@ Forged from salvaged docking-ring capacitor coils and a smuggled Kalashnikov rec
     </revision>
   </page>
   <page>
-    <title>SPAS12</title>
+    <title>M1Garand</title>
     <ns>0</ns>
     <id>1012</id>
     <revision>
@@ -799,6 +807,61 @@ Forged from salvaged docking-ring capacitor coils and a smuggled Kalashnikov rec
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
       <origin>2012</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2202" sha1="9gdlqy96tb5tgadh939uoss7lb008u8" xml:space="preserve">{{Infobox weapon
+| title = M1 Garand
+| subtitle = .30-06 Semi-Auto • En-Bloc Ping
+| internal_name = M1Garand
+| kind = Gun (Battle Rifle)
+| mode = Semi-Automatic
+| damage = 46
+| headshot_mult = 2.15× (98.9)
+| fire_rate = 0.26s (~231 RPM)
+| mag_size = 8 rounds (en-bloc clip)
+| reload_time = 2.1s
+| equip_time = 0.68s
+| range = 340 studs
+| hip_spread = 1.45°
+| ads_spread = 0.18°
+| walk_speed = -1.2
+| stamina_cap = 65% (65 max)
+| availability = Warehouse Team War (All Players) &amp; Mod Menu
+}}
+The '''M1 Garand''' is the iconic .30-06 semi-automatic battle rifle issued to both '''Red Team''' and '''Blue Team''' on [[Warehouse Shipping Depot]]. Featuring crisp iron sights, devastating per-shot damage, and a signature metallic '''en-bloc clip ping''' on the 8th round, it rewards calm mid-to-long-range marksmanship.
+
+== Performance &amp; Handling ==
+* '''High Precision Punch:''' Deals '''46 body damage''' (a 3-shot kill on 100 HP opponents) and '''98.9 headshot damage''' (&lt;code&gt;2.15×&lt;/code&gt; multiplier), leaving enemies one graze from death.
+* '''Laser-Tight ADS:''' Aiming down sights shrinks spread down to '''0.18°'''—the tightest ballistic accuracy in the game.
+* '''Iconic 8th-Round Ping:''' Firing the final round in the 8-round en-bloc clip triggers the &lt;code&gt;GarandPing&lt;/code&gt; metallic ring across the warehouse, signaling an exposed &lt;code&gt;2.1s&lt;/code&gt; reload.
+* '''Stamina &amp; Recoil:''' Caps max stamina at '''65%''' (65) with a &lt;code&gt;-1.2&lt;/code&gt; speed penalty and enforces &lt;code&gt;noSprintShoot&lt;/code&gt;, encouraging disciplined cover-to-cover peeks down shipping lanes.
+
+== Tactical Tips ==
+* Hold the upper '''North Catwalk''' overlooking the shipping containers—at &lt;code&gt;0.18°&lt;/code&gt; ADS spread you can pick off cross-bay runners effortlessly.
+* Listen for the enemy's clip ping! When a rival team member empties their 8th round, push aggressively during their 2.1s reload window.
+
+== Lore ==
+Crate #407 inside Harbor Freight's bonded dockyard was supposed to hold surplus historical museum pieces bound for a downtown exhibit. When Red and Blue crews seized opposite wings of the warehouse at dusk, the packing grease came off in minutes.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>9gdlqy96tb5tgadh939uoss7lb008u8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>SPAS12</title>
+    <ns>0</ns>
+    <id>1013</id>
+    <revision>
+      <id>2013</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2013</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2147" sha1="a7xj71u5qgcfymmbvrm55jcdhepuqzu" xml:space="preserve">{{Infobox weapon
@@ -845,16 +908,16 @@ Confiscated from a private breach-contract cache outside Metro City's port autho
   <page>
     <title>RPG</title>
     <ns>0</ns>
-    <id>1013</id>
+    <id>1014</id>
     <revision>
-      <id>2013</id>
+      <id>2014</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2013</origin>
+      <origin>2014</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2612" sha1="3d0o0fjy1pvuky7094b3vidgiu9tszt" xml:space="preserve">{{Infobox weapon
@@ -903,16 +966,16 @@ Nobody in Metro PD has confirmed how an anti-armor tube crossed the quarantine b
   <page>
     <title>Glock19</title>
     <ns>0</ns>
-    <id>1014</id>
+    <id>1015</id>
     <revision>
-      <id>2014</id>
+      <id>2015</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2014</origin>
+      <origin>2015</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2438" sha1="0ebfsj4pd210ftzjs2kihv7w7jf1ro8" xml:space="preserve">{{Infobox weapon
@@ -965,16 +1028,16 @@ Metro City's ubiquitous 9mm sidearm—issued to off-duty officers, private secur
   <page>
     <title>Uzi</title>
     <ns>0</ns>
-    <id>1015</id>
+    <id>1016</id>
     <revision>
-      <id>2015</id>
+      <id>2016</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2015</origin>
+      <origin>2016</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2354" sha1="88zmwtjtl390geg0bh0ec8s33hwek1h" xml:space="preserve">{{Infobox weapon
@@ -1027,16 +1090,16 @@ Compact enough to conceal under a tactical windbreaker, black-market Uzis surfac
   <page>
     <title>HiderPistol</title>
     <ns>0</ns>
-    <id>1016</id>
+    <id>1017</id>
     <revision>
-      <id>2016</id>
+      <id>2017</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2016</origin>
+      <origin>2017</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2320" sha1="9zojg897xtpl2zvw5wmsqjs00q1jmua" xml:space="preserve">{{Infobox weapon
@@ -1088,16 +1151,16 @@ Issued to off-duty Metro bank guards, Horizon Tower penthouse security, Precinct
   <page>
     <title>Fists</title>
     <ns>0</ns>
-    <id>1017</id>
+    <id>1018</id>
     <revision>
-      <id>2017</id>
+      <id>2018</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2017</origin>
+      <origin>2018</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2331" sha1="rbsnqkgib70j3sfmsbu7t5edt8ylzs5" xml:space="preserve">{{Infobox weapon
@@ -1147,16 +1210,16 @@ When alarms trip and magazines run dry across Metro City, bare knuckles and shee
   <page>
     <title>BoxCutter</title>
     <ns>0</ns>
-    <id>1018</id>
+    <id>1019</id>
     <revision>
-      <id>2018</id>
+      <id>2019</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2018</origin>
+      <origin>2019</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2051" sha1="foa0q54smv8lcj5creo8mzq0s6l46bh" xml:space="preserve">{{Infobox weapon
@@ -1205,16 +1268,16 @@ Left behind on warehouse pallets, mega-store stockrooms, and hospital supply car
   <page>
     <title>Crowbar</title>
     <ns>0</ns>
-    <id>1019</id>
+    <id>1020</id>
     <revision>
-      <id>2019</id>
+      <id>2020</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2019</origin>
+      <origin>2020</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2036" sha1="p3ut1j9la75pokh1kk7c31my7eoi6a3" xml:space="preserve">{{Infobox weapon
@@ -1264,16 +1327,16 @@ Standard emergency gear carried by Metro City maintenance crews and SWAT entry t
   <page>
     <title>Baton</title>
     <ns>0</ns>
-    <id>1020</id>
+    <id>1021</id>
     <revision>
-      <id>2020</id>
+      <id>2021</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2020</origin>
+      <origin>2021</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1823" sha1="t9jpmuijcxnes21hbtkukh87lyw4nhp" xml:space="preserve">{{Infobox weapon
@@ -1322,16 +1385,16 @@ Collapsible polymer-core batons issued to Metro PD patrol units and private secu
   <page>
     <title>SamuraiBlade</title>
     <ns>0</ns>
-    <id>1021</id>
+    <id>1022</id>
     <revision>
-      <id>2021</id>
+      <id>2022</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2021</origin>
+      <origin>2022</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2815" sha1="4bvploo7qm62p47k1zcod478tzj3bnj" xml:space="preserve">{{Infobox weapon
@@ -1383,16 +1446,16 @@ Confiscated from a diplomatic VIP crate at Terminal B's international customs ba
   <page>
     <title>Bandage</title>
     <ns>0</ns>
-    <id>1022</id>
+    <id>1023</id>
     <revision>
-      <id>2022</id>
+      <id>2023</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2022</origin>
+      <origin>2023</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1727" sha1="rrh1ebcnwp4hiveme4wruj2zvyk8fip" xml:space="preserve">{{Infobox weapon
@@ -1435,16 +1498,16 @@ Standard trauma gauze packed inside Metro EMS first-aid kits, hospital supply ca
   <page>
     <title>Adrenaline</title>
     <ns>0</ns>
-    <id>1023</id>
+    <id>1024</id>
     <revision>
-      <id>2023</id>
+      <id>2024</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2023</origin>
+      <origin>2024</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1989" sha1="lkv4wvstzknmcr6fqgknaly58llfbas" xml:space="preserve">{{Infobox weapon
@@ -1489,16 +1552,16 @@ Field-grade epinephrine auto-injectors stocked inside St. Mercy General trauma c
   <page>
     <title>SmokeCanister</title>
     <ns>0</ns>
-    <id>1024</id>
+    <id>1025</id>
     <revision>
-      <id>2024</id>
+      <id>2025</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2024</origin>
+      <origin>2025</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1919" sha1="srggycbnkc930bycb4fndi0wfsgfsxd" xml:space="preserve">{{Infobox weapon
@@ -1543,16 +1606,16 @@ Standard HC-type screening smoke canisters recovered from Metro PD crowd-control
   <page>
     <title>Flashbang</title>
     <ns>0</ns>
-    <id>1025</id>
+    <id>1026</id>
     <revision>
-      <id>2025</id>
+      <id>2026</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2025</origin>
+      <origin>2026</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1867" sha1="trvj9zdhnm5u789l8nfwls4oe63vdo1" xml:space="preserve">{{Infobox weapon
@@ -1597,16 +1660,16 @@ M84-pattern distraction devices carried by Metro SWAT entry teams—often droppe
   <page>
     <title>Phone</title>
     <ns>0</ns>
-    <id>1026</id>
+    <id>1027</id>
     <revision>
-      <id>2026</id>
+      <id>2027</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2026</origin>
+      <origin>2027</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2489" sha1="h59rhyq7svnhksxlzlybzk1x7udxh82" xml:space="preserve">{{Infobox weapon
@@ -1650,20 +1713,20 @@ When Metro City's cellular towers throttled under emergency traffic, only short-
   <page>
     <title>Maps</title>
     <ns>0</ns>
-    <id>1027</id>
+    <id>1028</id>
     <revision>
-      <id>2027</id>
+      <id>2028</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2027</origin>
+      <origin>2028</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="3694" sha1="giwz1sisltb0j5odxcta79r6izsu5qh" xml:space="preserve">{{DISPLAYTITLE:Maps &amp; Rotation}}
-'''Bodycam Hide &amp; Seek''' cycles through '''8 distinct maps''' spanning Metro City's financial district, emergency infrastructure, suburbs, and low Earth orbit.
+      <text bytes="3890" sha1="29aw9h5fck4kf3sadwvec6k1lvhna6i" xml:space="preserve">{{DISPLAYTITLE:Maps &amp; Rotation}}
+'''Bodycam Hide &amp; Seek''' cycles through '''9 distinct maps''' spanning Metro City's financial district, emergency infrastructure, docks, suburbs, and low Earth orbit.
 
 == Loop Pool Rotation System ==
 Rather than pure random repeats, &lt;code&gt;RoundManager&lt;/code&gt; maintains a shuffled '''Loop Pool''' containing all 8 maps in &lt;code&gt;GameConfig.MAP_ORDER&lt;/code&gt;:
@@ -1686,7 +1749,9 @@ Rather than pure random repeats, &lt;code&gt;RoundManager&lt;/code&gt; maintains
 |-
 | [[MegaMart Abandoned Superstore]] || Juggernaut Raid || '''3,500''' || '''[[M249]]''' || '''10 SWAT''' ([[M4A1]]/[[AK47]]) || '''Simultaneous''' (0s) || SWAT Reinforcements at 1:00 || Night (20:30)
 |-
-| [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''Simultaneous''' (0s) || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
+| [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''3s Frozen Prep''' || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
+|-
+| [[Warehouse Shipping Depot]] || Team War || — (6v6) || [[M1Garand]] (All) || 6 Red vs 6 Blue || '''3s Frozen Prep''' || '''Police Wipe Both''' at 1:00 || '''Daytime''' Overcast (16:48)
 |-
 | [[ISS International Space Station]] || Juggernaut || '''3,000''' || '''[[LaserAK47]]''' || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
 |-
@@ -1702,22 +1767,22 @@ Rather than pure random repeats, &lt;code&gt;RoundManager&lt;/code&gt; maintains
 [[Category:Maps]]
 [[Category:Locations]]
 </text>
-      <sha1>giwz1sisltb0j5odxcta79r6izsu5qh</sha1>
+      <sha1>29aw9h5fck4kf3sadwvec6k1lvhna6i</sha1>
     </revision>
   </page>
   <page>
     <title>First National Bank</title>
     <ns>0</ns>
-    <id>1028</id>
+    <id>1029</id>
     <revision>
-      <id>2028</id>
+      <id>2029</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2028</origin>
+      <origin>2029</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="5079" sha1="4nev4s3ghyr61q9a3n9kkaniauxu2rm" xml:space="preserve">{{Infobox map
@@ -1774,16 +1839,16 @@ Built across a 174×118-stud marble floorplan with a 24-stud vaulted ceiling and
   <page>
     <title>Metro PD Precinct 09</title>
     <ns>0</ns>
-    <id>1029</id>
+    <id>1030</id>
     <revision>
-      <id>2029</id>
+      <id>2030</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2029</origin>
+      <origin>2030</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4241" sha1="e20lmhhixa3esi9ez0f612xquowskou" xml:space="preserve">{{Infobox map
@@ -1839,16 +1904,16 @@ A sprawling 178×122-stud single-story brick stationhouse flanked by an open pat
   <page>
     <title>St. Mercy General Hospital</title>
     <ns>0</ns>
-    <id>1030</id>
+    <id>1031</id>
     <revision>
-      <id>2030</id>
+      <id>2031</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2030</origin>
+      <origin>2031</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4471" sha1="3bejkthwqkhtb9687485ress2illq1d" xml:space="preserve">{{Infobox map
@@ -1903,16 +1968,16 @@ A 186×126-stud clinical complex organized around a bright cross-shaped main cor
   <page>
     <title>Horizon Tower High Rise</title>
     <ns>0</ns>
-    <id>1031</id>
+    <id>1032</id>
     <revision>
-      <id>2031</id>
+      <id>2032</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2031</origin>
+      <origin>2032</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4300" sha1="pptvv8q23dwzddo5ucaky2dj1u4qpb1" xml:space="preserve">{{Infobox map
@@ -1966,16 +2031,16 @@ A bright, multi-level 178×116-stud penthouse overlooking a 360-degree procedura
   <page>
     <title>MegaMart Abandoned Superstore</title>
     <ns>0</ns>
-    <id>1032</id>
+    <id>1033</id>
     <revision>
-      <id>2032</id>
+      <id>2033</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2032</origin>
+      <origin>2033</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4483" sha1="idro6m8i7jymlfv6t7w8n0b6jxys8d4" xml:space="preserve">{{Infobox map
@@ -2031,16 +2096,16 @@ A massive 190×122-stud abandoned warehouse-retail store with an elevated steel 
   <page>
     <title>Oakridge Estates Neighborhood</title>
     <ns>0</ns>
-    <id>1033</id>
+    <id>1034</id>
     <revision>
-      <id>2033</id>
+      <id>2034</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2033</origin>
+      <origin>2034</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4126" sha1="d8qrctpjd740w1u6o13jlxg6lm7x5o4" xml:space="preserve">{{Infobox map
@@ -2093,18 +2158,72 @@ A symmetrical suburban neighborhood split down the middle by an asphalt resident
     </revision>
   </page>
   <page>
-    <title>ISS International Space Station</title>
+    <title>Warehouse Shipping Depot</title>
     <ns>0</ns>
-    <id>1034</id>
+    <id>1035</id>
     <revision>
-      <id>2034</id>
+      <id>2035</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2034</origin>
+      <origin>2035</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3440" sha1="2als0lwaxuf3v2pr1m3z0a6339i9tut" xml:space="preserve">{{Infobox map
+| title = Harbor Freight — Shipping Warehouse
+| internal_name = Warehouse
+| game_mode = Team War (6v6 M1 Garands)
+| seeker_hp = — (6 Red vs 6 Blue)
+| forced_weapon = [[M1Garand|M1 Garand]] (All)
+| armed_hiders = 6 Red vs 6 Blue
+| hiding_phase = 3s Frozen Prep Countdown
+| police_arrival = Police Wipe Both at 1:00
+| time_of_day = Daytime Overcast (16:48)
+| bounds = X: -110..110, Z: -78..112
+}}
+'''Harbor Freight — Shipping Warehouse''' is the second '''Team War''' battleground, pitting '''6 Red Team''' against '''6 Blue Team''' across symmetrical steel shipping containers and an elevated crane catwalk—all armed with classic [[M1Garand|M1 Garand]] battle rifles. Just like [[Oakridge Estates Neighborhood]], '''Metro PD SWAT''' breaches at '''1:00''' to eliminate '''both''' teams.
+
+== Connected Lore: Metro City Incident #06B ==
+Two hours before the Oakridge Estates shootout spiraled out of control, rival crews broke into Harbor Freight's waterfront warehouse to intercept a bonded customs shipment of surplus WWII ordnance. Trapped beneath a hanging gantry crane as an early-winter snowstorm blanketed the loading yard outside, both factions cracked open the crates of [[M1Garand|M1 Garands]] and dug in behind opposite rows of shipping containers.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (&lt;code&gt;isTeamWar = true&lt;/code&gt;, &lt;code&gt;teamWarWeapon = "M1Garand"&lt;/code&gt;).
+* '''3-Second Frozen Prep Countdown:''' Right after both squads spawn, everyone is frozen in place (&lt;code&gt;MovementFrozen = true&lt;/code&gt;) for a 3-second audible countdown ('''3 → 2 → 1 → GO!''') so both teams start symmetrically before shots fly.
+* '''Police Wipeout at 1:00:''' Every minute starting at 1:00, Metro PD SWAT breaches through the south bay doors armed with [[M4A1]]/[[AK47]] rifles to eliminate '''both Red and Blue'''.
+* '''Exterior Snowfall:''' Heavy snow falls across the exterior loading yard and progressively piles up into snowdrifts outside the south doors and loading strips.
+
+== Architecture &amp; Key Landmarks ==
+* '''Symmetrical Shipping Bays (West Red / East Blue):''' Floor bays painted red (West) and blue (East), lined with heavy corrugated steel containers (&lt;code&gt;ContainerRedW&lt;/code&gt;/&lt;code&gt;2&lt;/code&gt;, &lt;code&gt;ContainerBlueE&lt;/code&gt;/&lt;code&gt;2&lt;/code&gt;) and yellow forklifts (&lt;code&gt;ForkliftW&lt;/code&gt;/&lt;code&gt;E&lt;/code&gt;).
+* '''Central Crane Hall:''' Open poured-concrete floor crowned by a bright yellow overhead '''Gantry Crane Beam''' (&lt;code&gt;GantryBeam&lt;/code&gt;) and central wooden crate stacks for mid-range M1 Garand peeks.
+* '''North Freight Offices &amp; Steel Catwalk:''' Height-12.2 office bulkhead with jumpable interior windows and double doors leading under the elevated U-shaped steel '''North Catwalk''' (Y = 12.6), accessible via two unobstructed staircases at '''X = ±52.0'''.
+
+== Tactical Strategies ==
+* '''Count Shots &amp; Push the Ping:''' With 8-round clips, track rival volleys and push during their &lt;code&gt;2.1s&lt;/code&gt; reload.
+* '''Contest the Catwalk Early:''' As soon as the 3-second prep freeze drops, sprint up the &lt;code&gt;±52&lt;/code&gt; stairs to control the high-ground glass balustrades overlooking both container bays.
+* '''Watch the South Bay Doors at 1:00:''' Once SWAT sirens trigger, rotate north behind the freight office wall so Red and Blue don't get caught in a crossfire from the south loading yard.
+
+[[Category:Maps]]
+[[Category:Team War Maps]]
+</text>
+      <sha1>2als0lwaxuf3v2pr1m3z0a6339i9tut</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>ISS International Space Station</title>
+    <ns>0</ns>
+    <id>1036</id>
+    <revision>
+      <id>2036</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2036</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="5127" sha1="02r46nglh64lf8irbp2y9ueecl64mko" xml:space="preserve">{{Infobox map
@@ -2159,16 +2278,16 @@ A single-level (Y = 0.4), claustrophobic network of pressurized modular orbital 
   <page>
     <title>Metro International Airport Terminal B</title>
     <ns>0</ns>
-    <id>1035</id>
+    <id>1037</id>
     <revision>
-      <id>2035</id>
+      <id>2037</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2035</origin>
+      <origin>2037</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="5093" sha1="oimoxw8zzcbbsea4ldv7mlxn0a7ygps" xml:space="preserve">{{Infobox map

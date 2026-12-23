@@ -8,12 +8,12 @@
 ! Category !! Primary Hub !! Key Subpages
 |-
 | '''Arsenal & Gear'''
-| [[Weapons|Weapons & Equipment (20)]]
-| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[LaserAK47]], [[SPAS12]], [[RPG]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
+| [[Weapons|Weapons & Equipment (21)]]
+| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[LaserAK47]], [[M1Garand]], [[SPAS12]], [[RPG]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
 |-
 | '''Locations'''
-| [[Maps|Map Rotation (8 Maps)]]
-| [[First National Bank]] • [[Metro PD Precinct 09]] • [[St. Mercy General Hospital]] • [[Horizon Tower High Rise]] • [[MegaMart Abandoned Superstore]] • [[Oakridge Estates Neighborhood]] • [[ISS International Space Station]] • [[Metro International Airport Terminal B]]
+| [[Maps|Map Rotation (9 Maps)]]
+| [[First National Bank]] • [[Metro PD Precinct 09]] • [[St. Mercy General Hospital]] • [[Horizon Tower High Rise]] • [[MegaMart Abandoned Superstore]] • [[Oakridge Estates Neighborhood]] • [[Warehouse Shipping Depot]] • [[ISS International Space Station]] • [[Metro International Airport Terminal B]]
 |-
 | '''Rules & Mutators'''
 | [[Game Modes and Special Rounds]]
@@ -92,6 +92,12 @@ Press '''<code>P</code>''' (or equip the [[Phone]] tool and click '''LMB''') to 
 ** '''Broadcasting:''' Any living player can tap '''● GO LIVE''' to broadcast their POV. Up to 2 Hider bots and 1 Seeker bot automatically go live during Livestream rounds.
 ** '''Spectating:''' Hiders and non-Seekers can tap any active streamer in the roster to watch their live bodycam feed with <code>◄ PREV</code> / <code>NEXT ►</code> switching and reactive simulated viewer chat (reacting when enemies close within 40 studs, on headshots, or when police arrive).
 ** '''Seeker Restriction & Bonus:''' Seekers '''cannot view''' other players' livestreams (preventing free wallhacks), but gain '''2X XP''' while broadcasting!
+
+=== Hit Indicators, Damage Counts & Exterior Snow ===
+* '''Crosshair & Directional Hit Indicators:''' Outgoing hits snap a 4-tick diagonal crosshair marker (white body, red headshot, gold elimination). Incoming hits display a live-rotating red directional arc pointing toward the attacker's angle (even when blood is disabled).
+* '''Juggernaut-Only Damage & Boss HP Bar:''' Floating damage numbers appear '''only in Juggernaut mode'''. Every Juggernaut also displays an overhead health bar (<code>JuggHealthTag</code>) above their head showing live remaining HP.
+* '''Pre-Round & Team War Countdowns:''' An audible beep plays during the final '''5 seconds''' of Intermission and during the '''3-second frozen prep phase''' of Team War, followed by a start chime when combat begins.
+* '''Exterior Snowfall & Accumulation:''' All 8 Earth maps feature exterior-only snowfall outside building roofs, with ground snow blankets and snowdrifts piling up progressively outside over ~120 seconds (never inside space on [[ISS International Space Station]]).
 
 === Tactical AI Behavior ===
 * '''Seeker Armed-Target Priority:''' AI Seekers prioritize anyone carrying a firearm (<code>+260</code> target score) over unarmed civilians.

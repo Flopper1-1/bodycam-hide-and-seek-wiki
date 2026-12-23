@@ -1,0 +1,36 @@
+{{Infobox weapon
+| title = M1 Garand
+| subtitle = .30-06 Semi-Auto • En-Bloc Ping
+| internal_name = M1Garand
+| kind = Gun (Battle Rifle)
+| mode = Semi-Automatic
+| damage = 46
+| headshot_mult = 2.15× (98.9)
+| fire_rate = 0.26s (~231 RPM)
+| mag_size = 8 rounds (en-bloc clip)
+| reload_time = 2.1s
+| equip_time = 0.68s
+| range = 340 studs
+| hip_spread = 1.45°
+| ads_spread = 0.18°
+| walk_speed = -1.2
+| stamina_cap = 65% (65 max)
+| availability = Warehouse Team War (All Players) & Mod Menu
+}}
+The '''M1 Garand''' is the iconic .30-06 semi-automatic battle rifle issued to both '''Red Team''' and '''Blue Team''' on [[Warehouse Shipping Depot]]. Featuring crisp iron sights, devastating per-shot damage, and a signature metallic '''en-bloc clip ping''' on the 8th round, it rewards calm mid-to-long-range marksmanship.
+
+== Performance & Handling ==
+* '''High Precision Punch:''' Deals '''46 body damage''' (a 3-shot kill on 100 HP opponents) and '''98.9 headshot damage''' (<code>2.15×</code> multiplier), leaving enemies one graze from death.
+* '''Laser-Tight ADS:''' Aiming down sights shrinks spread down to '''0.18°'''—the tightest ballistic accuracy in the game.
+* '''Iconic 8th-Round Ping:''' Firing the final round in the 8-round en-bloc clip triggers the <code>GarandPing</code> metallic ring across the warehouse, signaling an exposed <code>2.1s</code> reload.
+* '''Stamina & Recoil:''' Caps max stamina at '''65%''' (65) with a <code>-1.2</code> speed penalty and enforces <code>noSprintShoot</code>, encouraging disciplined cover-to-cover peeks down shipping lanes.
+
+== Tactical Tips ==
+* Hold the upper '''North Catwalk''' overlooking the shipping containers—at <code>0.18°</code> ADS spread you can pick off cross-bay runners effortlessly.
+* Listen for the enemy's clip ping! When a rival team member empties their 8th round, push aggressively during their 2.1s reload window.
+
+== Lore ==
+Crate #407 inside Harbor Freight's bonded dockyard was supposed to hold surplus historical museum pieces bound for a downtown exhibit. When Red and Blue crews seized opposite wings of the warehouse at dusk, the packing grease came off in minutes.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
