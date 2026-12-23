@@ -1,0 +1,43 @@
+{{Infobox weapon
+| title = Glock 19
+| internal_name = Glock19
+| subtitle = 9mm Semi-Auto • Agile
+| kind = Firearm (Pistol)
+| mode = Semi-Auto
+| damage = 28
+| headshot_mult = 2.0× (56 HS)
+| fire_rate = 0.15s (400 RPM max)
+| mag_size = 15
+| reload_time = 1.35s
+| equip_time = 0.32s
+| range = 260 studs
+| hip_spread = 1.25°
+| ads_spread = 0.4°
+| recoil_pitch = 1.6
+| recoil_yaw = 0.38
+| walk_speed = +3.2
+| stamina_cap = 100% (Sprint-Shoot Allowed)
+| stat_damage = 62
+| stat_rate = 60
+| stat_mobility = 100
+| availability = Free Seeker Loadout; Standard Weapon in Team War (Oakridge Estates)
+}}
+The '''Glock 19''' is a 9mm semi-automatic pistol available in the free Seeker loadout menu and issued universally to both Red Team and Blue Team during '''Team War''' on [[Oakridge Estates Neighborhood]].
+
+== Overview ==
+Trading full-auto spray for unmatched agility, the Glock 19 offers '''100 stat mobility''', a '''+3.2 walk speed bonus''', full '''100% stamina''', and the ability to '''fire while sprinting'''. Each shot hits for '''28 damage''' ('''56 headshot damage''')—identical base damage to the [[M249]] and [[LaserAR15]]—with a blistering '''1.35s reload''' and '''0.32s draw speed'''.
+
+== Handling & Mechanics ==
+* '''High-Speed Pursuit:''' On a Seeker (base sprint 25), holding the Glock 19 pushes sprinting speed to '''28.2 studs/s''', easily outrunning unarmed Hiders (24 studs/s).
+* '''Crisp Hip-Fire:''' With '''1.25° hip spread''' and '''0.4° ADS spread''', you can sprint around corners and land rapid 2-tap headshots (112 damage).
+* '''Small Magazine:''' Only '''15 rounds''' per magazine requires disciplined trigger control in multi-target fights.
+
+== Tactical Tips ==
+* '''Team War Mastery:''' On [[Oakridge Estates Neighborhood]], everyone has 100 HP and a Glock 19. Aim strictly for the upper chest/head—two headshots end a duel in 0.15s—and reload behind porch brick or house doorways before Police SWAT arrives at 1:00.
+* '''Seeker Rushdown:''' Pair the Glock 19 with aggressive door-bashing (<code>G</code>) on [[St. Mercy General Hospital]] to chase down unarmed Hiders before they can loop back through Patient Wards.
+
+== Lore ==
+Metro City's ubiquitous 9mm sidearm—issued to off-duty officers, private security contractors, and, during the Oakridge Estates turf war, both rival neighborhood militias before Metro SWAT moved in to shut the block down.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

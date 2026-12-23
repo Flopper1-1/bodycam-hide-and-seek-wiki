@@ -1,0 +1,43 @@
+{{Infobox weapon
+| title = Uzi SMG
+| internal_name = Uzi
+| subtitle = 9mm Machine Pistol • Fast & Light • R$100 Pass
+| kind = Firearm (SMG)
+| mode = Full-Auto
+| damage = 14
+| headshot_mult = 1.8× (25.2 HS)
+| fire_rate = 0.055s (~1,091 RPM)
+| mag_size = 32
+| reload_time = 1.65s
+| equip_time = 0.42s
+| range = 200 studs
+| hip_spread = 2.6°
+| ads_spread = 0.9°
+| recoil_pitch = 0.85
+| recoil_yaw = 0.55
+| walk_speed = +2.2
+| stamina_cap = 100% (Sprint-Shoot Allowed)
+| stat_damage = 38
+| stat_rate = 98
+| stat_mobility = 94
+| availability = Seeker Loadout Slot [4] (100 Robux Game Pass)
+}}
+The '''Uzi SMG''' is a compact 9mm machine pistol unlocked via the '''R$ 100 Game Pass''' (slot <code>[4]</code> in the Seeker loadout menu; in Studio playtests, it unlocks immediately as a test purchase).
+
+== Overview ==
+Built for relentless close-quarters pressure, the Uzi fires at an unmatched '''~1,091 RPM''' (<code>0.055s</code> fire interval)—the fastest rate of fire in the entire arsenal. Although each bullet deals only '''14 damage''' ('''25.2 headshot damage'''), its sheer fire rate and '''32-round magazine''' shred targets inside tight rooms while letting the Seeker sprint-shoot at '''+2.2 walk speed bonus'''.
+
+== Handling & Mechanics ==
+* '''Full Sprint-Shoot & 100% Stamina:''' Unlike rifles, the Uzi never caps your stamina and lets you fire mid-sprint.
+* '''Close-Range Profile:''' Its effective range caps at '''200 studs''', and its wide spread ('''2.6° hip''', '''0.9° ADS''') punishes long-range duels across open halls.
+* '''Fast Handling:''' Draws in '''0.42s''' and reloads in '''1.65s'''.
+
+== Tactical Tips ==
+* '''Close the Distance:''' Avoid trading shots down long sightlines like [[First National Bank]]'s main hall against an armed Hider or SWAT rifles. Sprint through side rooms (Security, Restrooms, Patient Wards) where your 1,091 RPM melts targets before they can react.
+* '''Body-to-Head Spray:''' Low per-shot recoil (<code>0.85</code> pitch) makes it easy to walk a burst straight up onto a target's head.
+
+== Lore ==
+Compact enough to conceal under a tactical windbreaker, black-market Uzis surfaced in Metro City shortly after Precinct 09's evidence locker audit. Seekers who favor speed over rifle bulk rely on its blistering cyclic rate to overwhelm crowded rooms.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

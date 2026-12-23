@@ -1,0 +1,2042 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="en">
+  <siteinfo>
+    <sitename>Bodycam Hide &amp; Seek Wiki</sitename>
+    <dbname>bodycam_hide_and_seek_wiki</dbname>
+    <base>https://wiki.example.org/wiki/Main_Page</base>
+    <generator>BodycamHideAndSeekWikiExporter/1.0</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="4" case="first-letter">Project</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Template:Infobox weapon</title>
+    <ns>10</ns>
+    <id>1001</id>
+    <revision>
+      <id>2001</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2001</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3596" sha1="2zxox9bvbkf6634qbm61dz9810vz094" xml:space="preserve">&lt;includeonly&gt;{| class="infobox" style="float:right; clear:right; width:280px; margin:0 0 1em 1.2em; border:1px solid #3a4659; background:#141923; color:#e6edf7; font-size:90%; border-collapse:collapse;"
+|-
+! colspan="2" style="background:#1f2a3d; color:#f4f7fc; padding:8px; font-size:115%; text-align:center;" | {{{title|{{PAGENAME}}}}}
+{{#if:{{{subtitle|}}}|{{!}}-
+{{!}} colspan="2" style="background:#192231; color:#9db4d4; padding:4px 8px; text-align:center; font-size:88%;" {{!}} {{{subtitle}}} }}
+{{#if:{{{internal_name|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Internal ID
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} &lt;code&gt;{{{internal_name}}}&lt;/code&gt; }}
+{{#if:{{{kind|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Type
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{kind}}} }}
+{{#if:{{{mode|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Fire Mode
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{mode}}} }}
+{{#if:{{{damage|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Damage
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{damage}}} }}
+{{#if:{{{headshot_mult|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Headshot
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{headshot_mult}}} }}
+{{#if:{{{fire_rate|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Fire Rate
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{fire_rate}}} }}
+{{#if:{{{mag_size|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Magazine
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{mag_size}}} }}
+{{#if:{{{reload_time|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Reload Time
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{reload_time}}} }}
+{{#if:{{{equip_time|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Equip Time
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{equip_time}}} }}
+{{#if:{{{range|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Range
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{range}}} }}
+{{#if:{{{hip_spread|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Hip / ADS Spread
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{hip_spread}}} / {{{ads_spread|—}}} }}
+{{#if:{{{walk_speed|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Speed Bonus
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{walk_speed}}} }}
+{{#if:{{{stamina_cap|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Stamina Cap
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{stamina_cap}}} }}
+{{#if:{{{availability|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Availability
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{availability}}} }}
+|}&lt;/includeonly&gt;&lt;noinclude&gt;Infobox template for Bodycam Hide &amp; Seek weapons and items.&lt;/noinclude&gt;</text>
+      <sha1>2zxox9bvbkf6634qbm61dz9810vz094</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Infobox map</title>
+    <ns>10</ns>
+    <id>1002</id>
+    <revision>
+      <id>2002</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2002</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2394" sha1="h2iv27k6j93gt6vedqo082b6ltiawit" xml:space="preserve">&lt;includeonly&gt;{| class="infobox" style="float:right; clear:right; width:290px; margin:0 0 1em 1.2em; border:1px solid #3a4659; background:#141923; color:#e6edf7; font-size:90%; border-collapse:collapse;"
+|-
+! colspan="2" style="background:#1f2a3d; color:#f4f7fc; padding:8px; font-size:115%; text-align:center;" | {{{title|{{PAGENAME}}}}}
+{{#if:{{{internal_name|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Map Key
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} &lt;code&gt;{{{internal_name}}}&lt;/code&gt; }}
+{{#if:{{{game_mode|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Game Mode
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{game_mode}}} }}
+{{#if:{{{seeker_hp|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Seeker HP
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{seeker_hp}}} }}
+{{#if:{{{forced_weapon|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Forced Weapon
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{forced_weapon}}} }}
+{{#if:{{{armed_hiders|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Armed Hiders
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{armed_hiders}}} }}
+{{#if:{{{hiding_phase|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Hiding Delay
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{hiding_phase}}} }}
+{{#if:{{{police_arrival|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Police / Escape
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{police_arrival}}} }}
+{{#if:{{{time_of_day|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Lighting
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} {{{time_of_day}}} }}
+{{#if:{{{bounds|}}}|{{!}}-
+{{!}} style="padding:4px 8px; font-weight:bold; border-top:1px solid #2b3545;" {{!}} Bounds
+{{!}} style="padding:4px 8px; border-top:1px solid #2b3545;" {{!}} &lt;code&gt;{{{bounds}}}&lt;/code&gt; }}
+|}&lt;/includeonly&gt;&lt;noinclude&gt;Infobox template for Bodycam Hide &amp; Seek maps.&lt;/noinclude&gt;</text>
+      <sha1>h2iv27k6j93gt6vedqo082b6ltiawit</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Template:Note</title>
+    <ns>10</ns>
+    <id>1003</id>
+    <revision>
+      <id>2003</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2003</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="196" sha1="61svpr7twbg76p4mq8kyjbyhs2o211z" xml:space="preserve">&lt;includeonly&gt;&lt;div style="background:#1c2433; border-left:4px solid #f0b44c; padding:10px 14px; margin:10px 0; color:#e6edf7;"&gt;{{{1}}}&lt;/div&gt;&lt;/includeonly&gt;&lt;noinclude&gt;Callout note banner.&lt;/noinclude&gt;</text>
+      <sha1>61svpr7twbg76p4mq8kyjbyhs2o211z</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Main_Page</title>
+    <ns>0</ns>
+    <id>1004</id>
+    <revision>
+      <id>2004</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2004</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10085" sha1="3ig4r7zbf4v45dze5ghmn3kyckcqszh" xml:space="preserve">{{DISPLAYTITLE:Bodycam Hide &amp; Seek Wiki}}
+'''Bodycam Hide &amp; Seek [EARLY ACCESS]''' is a tactical, first-person bodycam survival and CQB shooter set across the fractured districts of '''Metro City''' and its orbital research outpost. Up to '''11 participants''' (human players plus intelligent AI fill bots) clash in tense asymmetrical standoffs: a heavily armed '''Seeker''' (or armored '''Juggernaut''') hunts down hidden or armed '''Hiders''' until either side falls—or '''Metro PD SWAT''' breaches the perimeter one minute into the firefight.
+
+{{Note|'''Early Access Notice:''' Features, weapon balancing, and map layouts are in active development. All statistics on this wiki are verified directly against the current game build.}}
+
+== Navigation Hub ==
+{| class="wikitable" style="width:100%;"
+! Category !! Primary Hub !! Key Subpages
+|-
+| '''Arsenal &amp; Gear'''
+| [[Weapons|Weapons &amp; Equipment (17)]]
+| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
+|-
+| '''Locations'''
+| [[Maps|Map Rotation (8 Maps)]]
+| [[First National Bank]] • [[Metro PD Precinct 09]] • [[St. Mercy General Hospital]] • [[Horizon Tower High Rise]] • [[MegaMart Abandoned Superstore]] • [[Oakridge Estates Neighborhood]] • [[ISS International Space Station]] • [[Metro International Airport Terminal B]]
+|-
+| '''Rules &amp; Mutators'''
+| [[Game Modes and Special Rounds]]
+| Hide &amp; Seek • Juggernaut • Team War • Double Trouble (Betrayal) • Lights Out • Livestream • Friendly Fire • ISS Escape Pods
+|}
+
+== Core Gameplay Loop ==
+Every match cycles through four structured phases managed by the server:
+# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), inspect the four Seeker loadout pedestals (&lt;code&gt;M4A1&lt;/code&gt;, &lt;code&gt;AK47&lt;/code&gt;, &lt;code&gt;Glock19&lt;/code&gt;, and the &lt;code&gt;Uzi&lt;/code&gt; Game Pass), and preview the next map.
+# '''Hiding Phase (25s):''' Hiders spawn inside the active map to break sightlines, close doors, and scavenge up to '''15''' random world pickups (melee weapons, medical supplies, and throwables). Seekers remain in the Lobby during this warm-up—'''except''' on &lt;code&gt;simultaneousSpawn&lt;/code&gt; maps ([[MegaMart Abandoned Superstore]] and [[Oakridge Estates Neighborhood]]), where combat starts immediately.
+# '''Seeking / Combat Phase (up to 6:00 / 360s):''' Seekers deploy into the map. Unless a map disables police ([[ISS International Space Station]]), '''Metro PD SWAT''' breaches at '''1:00''' (4 officers initially) with additional '''5-officer reinforcement waves every 1:00''' thereafter, capped at '''14 live officers'''. Waiting or eliminated human Hiders are prioritized to deploy as Police officers!
+# '''Round End (11s):''' A forensic '''Metro City Newspaper''' summary broadcasts total casualties, headshots, shots fired, broken glass panes, top weapon, and primary suspect before resetting players to the Lobby.
+
+== Core Mechanics &amp; Controls ==
+
+=== Bodycam Camera &amp; Optics ===
+* '''Forced First-Person Bodycam:''' Combat plays strictly through a spring-stabilized bodycam perspective (default FOV '''92°''', sprinting '''96°''', aiming down sights '''74°''', third-person ragdoll '''75°''').
+* '''AXON BODY 4 Overlay:''' '''Seekers''' and '''Police SWAT''' display the full tactical HUD stamp (&lt;code&gt;REC • AXON BODY 4 // SEEKER&lt;/code&gt; or &lt;code&gt;// SWAT&lt;/code&gt;, &lt;code&gt;1080P&lt;/code&gt;, &lt;code&gt;BAT 92%&lt;/code&gt;, live timestamp, scanlines, vignette, ColorCorrection, Bloom, and DepthOfField). '''Hiders''' share the bodycam lens effects without the Axon law-enforcement watermark.
+* '''Tactical Flashlight (&lt;code&gt;T&lt;/code&gt;):''' Available at all times to Seekers, Police, Red Team, and Blue Team—and unlocked for '''all players''' during the '''Lights Out''' special round.
+* '''Free Cursor (&lt;code&gt;Left Alt&lt;/code&gt; / &lt;code&gt;Right Alt&lt;/code&gt; / &lt;code&gt;M&lt;/code&gt;):''' Temporarily unlocks the mouse cursor to click UI buttons without pausing.
+
+=== Movement, Stamina &amp; Rifle Cap ===
+{| class="wikitable"
+! Role / State !! Walk Speed !! Sprint Speed !! Notes
+|-
+| '''Hider / Team War''' || 14 || 24 || Quietest footing; carries no rifle stamina penalty by default
+|-
+| '''Seeker / Juggernaut''' || 15 || 25 || Modified by weapon &lt;code&gt;walkSpeedBonus&lt;/code&gt; (e.g. Samurai Blade +5.5, M249 -3.8)
+|-
+| '''Police SWAT''' || 15 || 24 || Spawns with M4A1 or AK-47 (100 HP)
+|-
+| '''Crouching (&lt;code&gt;C&lt;/code&gt; / &lt;code&gt;LeftCtrl&lt;/code&gt;)''' || 8 || — || Dramatically lowers footstep audio volume (&lt;code&gt;0.08&lt;/code&gt; vs &lt;code&gt;0.34&lt;/code&gt; sprinting)
+|}
+* '''Stamina Pool:''' Base maximum stamina is '''100'''. Sprinting drains '''22/sec''', and regenerates at '''18/sec''' after a '''1.2s''' delay.
+* '''Exhaustion Threshold:''' Draining stamina to zero triggers &lt;code&gt;IsExhausted&lt;/code&gt;; you cannot sprint again until stamina recovers to '''20''' (or 50% of capped max stamina).
+* '''Rifle &amp; LMG Stamina Cap:''' Holding heavy rifles ([[M4A1]], [[AK47]], [[M249]]) cuts maximum stamina by '''50%''' (to '''50''') and enforces &lt;code&gt;noSprintShoot&lt;/code&gt;—you cannot sprint while firing or aiming down sights. The orbital [[LaserAR15]] imposes a milder '''25%''' stamina cap ('''75''' max stamina) and allows sprinting while shooting.
+* '''Sprint Noise:''' Sprinting emits AI-detectable footsteps within '''38 studs''' every 0.6s.
+
+=== Tactical Leaning (&lt;code&gt;Q&lt;/code&gt; / &lt;code&gt;E&lt;/code&gt;) ===
+* Hold (or toggle via Settings) '''&lt;code&gt;Q&lt;/code&gt;''' to lean left or '''&lt;code&gt;E&lt;/code&gt;''' to lean right up to '''1.65 studs''' horizontally.
+* A horizontal wall-clamp raycast prevents clipping your camera inside solid walls.
+* Leaning tilts the bodycam roll by '''13°''' ('''11°''' in non-Axon view) and replicates an '''18°''' neck tilt to other players so corner peeks are visible to opponents.
+
+=== Interact (&lt;code&gt;F&lt;/code&gt;) &amp; Tactical Push (&lt;code&gt;G&lt;/code&gt;) ===
+* '''Interact (&lt;code&gt;F&lt;/code&gt;):''' Opens or closes swinging doors and sliding prison/vault gates, picks up world supply items (melee tools, Bandages, Adrenaline, Smoke, Flashbangs) or dropped firearms, and launches activated [[ISS International Space Station|ISS Escape Pods]].
+* '''Tactical Push / Shove (&lt;code&gt;G&lt;/code&gt; or &lt;code&gt;F&lt;/code&gt; with no prompt):''' Performs a close-range breach shove on a '''1.25s cooldown''':
+** Bashes open any closed door within '''6.5 studs'''.
+** Deals '''25 damage''' to breakable glass and '''35 damage''' to destructible props (crates, vending machines, monitors).
+** Launches and '''temporarily ragdolls enemy targets for 1.65s''' within an '''8.0-stud''' forward cone while dealing '''12 damage'''. Never ragdolls teammates, and has no physics effect on &lt;code&gt;Unpushable&lt;/code&gt; bosses (such as the Airport's 4,000 HP Samurai Juggernaut).
+
+=== Breakable Glass &amp; Destructible Cover ===
+* Standard glass panes have '''15 HP''' ('''18 HP''' on Horizon Tower, '''35–65 HP''' on reinforced bank teller and precinct intake glass) and crack visually before shattering.
+* Players sprinting faster than '''15.5 studs/s''' crash straight through standard ≤20 HP glass panes on contact!
+* Slicing glass with a [[Crowbar]] (&lt;code&gt;3.0x&lt;/code&gt;) or [[SamuraiBlade]] (&lt;code&gt;4.0x&lt;/code&gt;) shatters panes almost instantaneously.
+
+=== Self-Ragdoll (&lt;code&gt;Z&lt;/code&gt;) ===
+* Pressing '''&lt;code&gt;Z&lt;/code&gt;''' toggles physical '''Self-Ragdoll''' ('''0.45s''' toggle cooldown). Your character goes completely limp using &lt;code&gt;BallSocketConstraint&lt;/code&gt; joints and switches the camera to third-person (zoom 5.5–12 studs).
+* Useful for playing dead among permanent round corpses, dropping below window lines, or tumbling down stairwells. Press &lt;code&gt;Z&lt;/code&gt; again to stand back up.
+
+=== Seeker Pity System (&lt;code&gt;PITY_GUARANTEE&lt;/code&gt;) ===
+* Because matches support up to 11 slots and only 1–2 Seekers, a weighted pity system ensures human players regularly take the Seeker/Juggernaut role.
+* Each round you play as a Hider (or SWAT Defender), your &lt;code&gt;SeekerPity&lt;/code&gt; counter increases by '''+1''' (shown on your bottom-left HUD as &lt;code&gt;PITY X/4&lt;/code&gt;).
+* Seeker selection weight scales as &lt;code&gt;1.0 + (SeekerPity × 2.5)&lt;/code&gt;.
+* Reaching '''&lt;code&gt;PITY_GUARANTEE = 4&lt;/code&gt;''' prioritizes you for the next available Seeker/Juggernaut slot. Once selected, your pity counter resets to '''0'''.
+
+=== XP System ===
+* '''Eliminations:''' '''+50 XP''' per kill, or '''+75 XP''' for a confirmed headshot.
+* '''ISS Orbital Escape:''' '''+150 XP''' for launching an Escape Pod as a Hider.
+* '''Live Stream 2X Multiplier:''' Seekers who broadcast live during a '''Livestream''' special round earn '''2X XP''' ('''+100 XP''' per kill, '''+150 XP''' per headshot).
+* Your total XP displays on the stamina bar and floats above your head in the Lobby (&lt;code&gt;★ XP&lt;/code&gt;).
+
+=== Smartphone Apps &amp; Live Stream Rules (&lt;code&gt;P&lt;/code&gt; / [[Phone]]) ===
+Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click '''LMB''') to open the Smartphone UI:
+* '''Flappy Bird:''' A 60 FPS playable arcade mini-game with persistent session high-score tracking (&lt;code&gt;TAP / SPACE TO FLAP!&lt;/code&gt;). Playable '''anytime''', even while hiding.
+* '''Live Stream App:''' Strictly locked offline during normal rounds and unlocked '''only during the Livestream Special Round'''.
+** '''Broadcasting:''' Any living player can tap '''● GO LIVE''' to broadcast their POV. Up to 2 Hider bots and 1 Seeker bot automatically go live during Livestream rounds.
+** '''Spectating:''' Hiders and non-Seekers can tap any active streamer in the roster to watch their live bodycam feed with &lt;code&gt;◄ PREV&lt;/code&gt; / &lt;code&gt;NEXT ►&lt;/code&gt; switching and reactive simulated viewer chat (reacting when enemies close within 40 studs, on headshots, or when police arrive).
+** '''Seeker Restriction &amp; Bonus:''' Seekers '''cannot view''' other players' livestreams (preventing free wallhacks), but gain '''2X XP''' while broadcasting!
+
+[[Category:Game Overview]]
+[[Category:Mechanics]]
+</text>
+      <sha1>3ig4r7zbf4v45dze5ghmn3kyckcqszh</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Game_Modes_and_Special_Rounds</title>
+    <ns>0</ns>
+    <id>1005</id>
+    <revision>
+      <id>2005</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2005</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="8001" sha1="karjjnbzbctvjdoqri3bqrrry54livg" xml:space="preserve">{{DISPLAYTITLE:Game Modes &amp; Special Rounds}}
+'''Bodycam Hide &amp; Seek''' features '''three core game modes''' dictated by the active map (or forced by Studio/Moderator overrides) and '''four Special Round mutators''' that trigger automatically every 5th round on eligible maps.
+
+== Round Structure &amp; Timings ==
+{| class="wikitable"
+! Parameter !! Value !! Description
+|-
+| &lt;code&gt;TOTAL_PARTICIPANTS&lt;/code&gt; || '''11''' || Total roster slots per standard round (human players + AI fill bots).
+|-
+| &lt;code&gt;INTERMISSION_TIME&lt;/code&gt; || '''12s''' || Lobby warm-up and map preview before loading.
+|-
+| &lt;code&gt;HIDING_TIME&lt;/code&gt; || '''25s''' || Hider head start (skipped on &lt;code&gt;simultaneousSpawn&lt;/code&gt; maps: Superstore &amp; Neighborhood).
+|-
+| &lt;code&gt;POLICE_ARRIVAL_TIME&lt;/code&gt; || '''60s''' (1:00) || Time into Seeking phase when first Metro PD SWAT wave arrives (disabled on ISS).
+|-
+| &lt;code&gt;REINFORCEMENT_INTERVAL&lt;/code&gt; || '''60s''' (1:00) || Cadence of subsequent SWAT reinforcement waves.
+|-
+| &lt;code&gt;MAX_SEEK_TIME&lt;/code&gt; || '''360s''' (6:00) || Hard round timer; surviving to 6:00 awards Hiders (or Police on Team War) the win.
+|-
+| &lt;code&gt;ROUND_END_TIME&lt;/code&gt; || '''11s''' || Duration of the end-of-round '''Metro City Newspaper''' forensic summary.
+|}
+
+=== Metro PD Police &amp; Reinforcements ===
+* '''Wave Sizes:''' Initial wave deploys '''4 officers''' (&lt;code&gt;POLICE_WAVE_INITIAL = 4&lt;/code&gt;); every subsequent wave deploys '''5 officers''' (&lt;code&gt;POLICE_WAVE_REINFORCEMENT = 5&lt;/code&gt;), up to a server cap of '''14 living Police''' (&lt;code&gt;MAX_POLICE_ALIVE = 14&lt;/code&gt;).
+* '''Human Priority:''' Dead or lobby-waiting human players (who are not Seekers) are deployed as Police '''first''' before remaining slots are filled with AI SWAT bots.
+* '''Officer Loadout:''' '''100 HP''', walk speed '''15''', sprint speed '''24''', equipped with either an [[M4A1]] or [[AK47]], and full &lt;code&gt;AXON BODY 4 // SWAT&lt;/code&gt; HUD.
+* '''Beacons &amp; Sirens:''' When Police arrive, exterior red/blue &lt;code&gt;PoliceBeacons&lt;/code&gt; begin flashing at 0.28s intervals and sirens sound across the map.
+
+== Core Game Modes ==
+
+=== 1. Hide &amp; Seek ===
+* '''Maps:''' [[First National Bank]], [[St. Mercy General Hospital]], [[Horizon Tower High Rise]].
+* '''Roster:''' '''1 Seeker''' ('''200 HP''', or '''150 HP''' during Special Rounds) vs '''10 Hiders''' ('''100 HP''').
+* '''Armament:''' Seekers choose from [[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]] (R$100 pass). Hiders start unarmed ([[Fists]] + [[Phone]]) except on Bank and High-Rise, where '''1 random Hider''' receives a [[HiderPistol]].
+* '''Win Conditions:'''
+** '''Hiders &amp; Police Win:''' Eliminate all Seekers, OR survive until the 6:00 timer expires.
+** '''Seekers Win:''' Eliminate all Hiders and all active Police officers.
+
+=== 2. Juggernaut ===
+Four maps transform the Seeker into an armored '''Juggernaut''' boss (wearing heavy Juggernaut armor via &lt;code&gt;BotFactory.ApplyJuggernautArmor&lt;/code&gt;) against heavily armed defenders. Every living Hider is armed.
+{| class="wikitable"
+! Map Variant !! Juggernaut HP !! Forced Weapon !! Defender Force !! Unique Rules
+|-
+| [[Metro PD Precinct 09]] || '''750 HP''' || [[AK47]] || 10 Armed Officers ([[HiderPistol]]) || 25s Hiding delay; Police breach at 1:00
+|-
+| [[MegaMart Abandoned Superstore]] || '''3,500 HP''' || [[M249]] || 10 SWAT Defenders ([[M4A1]]/[[AK47]]) || '''Simultaneous spawn''' (0s hiding); SWAT reinforcements every 1:00
+|-
+| [[ISS International Space Station]] || '''3,000 HP''' || Choice (M4A1/AK47/Glock/Uzi) || 10 Astronauts ([[LaserAR15]]) || '''No Police'''; '''Escape Pods''' unlock at '''1:00'''
+|-
+| [[Metro International Airport Terminal B]] || '''4,000 HP''' || [[SamuraiBlade]] || 10 Armed Defenders ([[HiderPistol]]) || '''Unpushable''' (immune to Push &lt;code&gt;[G]&lt;/code&gt; &amp; knockback); Police at 1:00
+|}
+*(Note: If a Juggernaut round is forced on another map via Studio/Mod tools, Juggernaut HP defaults to &lt;code&gt;JUGGERNAUT_HP = 750&lt;/code&gt;.)*
+
+=== 3. Team War ===
+* '''Map:''' [[Oakridge Estates Neighborhood]].
+* '''Roster:''' '''6 Red Team vs 6 Blue Team''' (&lt;code&gt;TEAM_WAR_PER_TEAM = 6&lt;/code&gt;, '''100 HP''' each), all armed with [[Glock19]] pistols. Human players are balanced evenly across Red and Blue.
+* '''Simultaneous Spawn:''' No hiding phase—both factions spawn immediately in their respective suburban houses and clash across the street.
+* '''1:00 Police Intervention:''' At '''1:00''' (and every 1:00 thereafter), Metro PD SWAT arrives to '''eliminate BOTH Red and Blue teams'''.
+* '''Win Conditions:'''
+** '''Red / Blue Victory (Pre-Police):''' Wipe out the opposing team before Police arrive at 1:00.
+** '''Red / Blue Victory (Post-Police):''' Wipe out the opposing team '''and''' all deployed Police officers.
+** '''Police Victory:''' Police eliminate every remaining Red and Blue fighter.
+** '''Police Lockdown:''' If time expires at 6:00, Neighborhood is placed under SWAT lockdown (Police win).
+
+== Special Rounds ==
+Every '''5th round''' (&lt;code&gt;SPECIAL_ROUND_INTERVAL = 5&lt;/code&gt;) on non-Juggernaut, non-TeamWar maps (i.e., Bank, Hospital, or High-Rise), one of '''four Special Round mutators''' is randomly triggered. Seekers spawn with '''150 HP''' (&lt;code&gt;SEEKER_HP_SPECIAL&lt;/code&gt;) when 2 Seekers are active or on Special Rounds.
+
+=== Double Trouble ===
+* '''Roster Shift:''' Spawns '''2 Seekers''' ('''150 HP''' each) vs '''9 Hiders'''.
+* '''The Betrayal Rule:''' Cooperation is temporary. The instant '''all Hiders are dead''' while '''2 or more Seekers remain alive''', &lt;code&gt;SeekerBetrayal&lt;/code&gt; activates automatically:
+** A server banner announces: ''"ALL HIDERS DOWN — BETRAYAL! Eliminate the other Seeker BEFORE Police arrive!"'' (or &lt;i&gt;"AND all Police to win!"&lt;/i&gt; if SWAT has already breached).
+** Friendly-fire protection between Seekers turns off—the two Seekers must duel to the death, and only the '''last surviving Seeker''' (with all Police eliminated) wins the round.
+
+=== Lights Out ===
+* '''Blackout Environment:''' Lighting switches to midnight (&lt;code&gt;ClockTime = 0.0&lt;/code&gt;, &lt;code&gt;Brightness = 0.12&lt;/code&gt;, near-black ambient). Every interior &lt;code&gt;PointLight&lt;/code&gt;, &lt;code&gt;SpotLight&lt;/code&gt;, and &lt;code&gt;SurfaceLight&lt;/code&gt; on the map is disabled (except exterior &lt;code&gt;PoliceBeacons&lt;/code&gt;), and glowing &lt;code&gt;LightPanel&lt;/code&gt; ceiling fixtures turn dark.
+* '''Flashlight Access:''' Pressing '''&lt;code&gt;T&lt;/code&gt;''' toggles the tactical flashlight for '''everyone''', including Hiders!
+
+=== Livestream ===
+* '''Unlocks Smartphone Streaming:''' Sets &lt;code&gt;LiveStreamRound = true&lt;/code&gt;, enabling the '''Live Stream App''' on the [[Phone|Smartphone]] (&lt;code&gt;P&lt;/code&gt;).
+* '''Auto-Streamers:''' Up to '''2 Hider bots''' and '''1 Seeker bot''' automatically start broadcasting at round start so the feed always has active POVs and live viewer chat.
+* '''Seeker Rules &amp; 2X XP:''' Seekers who tap '''● GO LIVE''' earn '''2X XP''' on all kills ('''+100 XP''' body, '''+150 XP''' headshot), but are strictly barred from spectating other players' streams.
+
+=== Friendly Fire ===
+* '''No Safe Fire:''' Sets &lt;code&gt;FriendlyFire = true&lt;/code&gt; across the entire match.
+* Every role (except Lobby) can damage and kill '''anyone''', including their own teammates, via gunfire, melee swings, and &lt;code&gt;[G]&lt;/code&gt; Tactical Push. Watch your angles and muzzle discipline!
+
+== ISS Escape Pods Mechanic ==
+Exclusive to [[ISS International Space Station]]:
+* No Metro PD Police ever arrive in orbit (&lt;code&gt;noPolice = true&lt;/code&gt;).
+* At '''1:00''' into the Seeking phase (&lt;code&gt;ISS_ESCAPE_POD_TIME = 60&lt;/code&gt;), the three '''Escape Pod Airlocks''' (&lt;code&gt;Pod_1&lt;/code&gt;, &lt;code&gt;Pod_2&lt;/code&gt;, &lt;code&gt;Pod_3&lt;/code&gt;) along the North Escape Tunnel switch from red to glowing '''green beacons''' and enable their &lt;code&gt;[F]&lt;/code&gt; launch prompts.
+* The first living Hider (human or AI bot) to reach an active pod and trigger it immediately launches to safety—awarding '''+150 XP''' and an instant '''HIDERS ESCAPED ORBIT!''' victory.
+
+[[Category:Game Modes]]
+[[Category:Special Rounds]]
+</text>
+      <sha1>karjjnbzbctvjdoqri3bqrrry54livg</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Weapons</title>
+    <ns>0</ns>
+    <id>1006</id>
+    <revision>
+      <id>2006</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2006</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5725" sha1="7q9ohj5crqpy8egcuwh4nl8mese1lg8" xml:space="preserve">{{DISPLAYTITLE:Weapons &amp; Equipment}}
+'''Bodycam Hide &amp; Seek''' features '''17 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in &lt;code&gt;WeaponConfig.luau&lt;/code&gt;. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or loot firearms dropped by fallen players and AI bots with '''&lt;code&gt;F&lt;/code&gt;'''.
+
+== Master Comparison Table ==
+{| class="wikitable sortable" style="width:100%; font-size:92%;"
+! Weapon / Item !! Category !! Mode !! Damage (HS) !! Fire Rate / Cooldown !! Mag !! Reload !! Range !! Speed Bonus !! Key Trait / Special
+|-
+| [[M4A1|M4A1 Carbine]] || Gun || Auto || 26 (52) || 0.085s (~706 RPM) || 30 || 2.2s || 340 || -2.2 || Balanced 5.56mm rifle; 50% stamina cap; no sprint-shoot
+|-
+| [[AK47|AK-47 Rifle]] || Gun || Auto || 34 (68) || 0.105s (~571 RPM) || 30 || 2.5s || 330 || -3.4 || Hard-hitting 7.62mm; Precinct 09 Juggernaut gun; 50% stamina cap
+|-
+| [[M249|M249 Machine Gun]] || Gun || Auto || 28 (51.8) || 0.072s (~833 RPM) || 100 || 3.4s || 320 || -3.8 || Belt-fed LMG; Superstore Juggernaut gun; 50% stamina cap
+|-
+| [[LaserAR15|Laser AR-15]] || Gun || Auto || 28 (53.2) || 0.095s (~632 RPM) || 32 || 2.0s || 340 || +0.4 || ISS orbital plasma rifle; 75% stamina cap; sprint-shoot OK
+|-
+| [[Glock19|Glock 19]] || Gun || Semi || 28 (56) || 0.15s (400 RPM) || 15 || 1.35s || 260 || +3.2 || Free Seeker sidearm &amp; Team War pistol; max mobility (100)
+|-
+| [[Uzi|Uzi SMG]] || Gun || Auto || 14 (25.2) || 0.055s (~1,091 RPM) || 32 || 1.65s || 200 || +2.2 || Fastest fire rate; R$100 Game Pass; high hip spread (2.6)
+|-
+| [[HiderPistol|Service Pistol]] || Gun || Semi || 24 (48) || 0.18s (~333 RPM) || 15 || 1.6s || 240 || +1.5 || Issued to armed Hiders on Bank, High-Rise, Precinct, Airport
+|-
+| [[Fists]] || Melee || Semi || 16 (24) || 0.42s || — || — || 5.8 || +1.0 || Always equipped; Block [RMB] (60% dmg reduction); Knockback 18
+|-
+| [[BoxCutter|Box Cutter]] || Melee || Semi || 28 (44.8) || 0.34s || — || — || 6.2 || +0.8 || World pickup; fastest melee; inflicts 4 DPS bleed for 4.0s (+16 dmg)
+|-
+| [[Crowbar]] || Melee || Semi || 42 (63) || 0.68s || — || — || 6.8 || -0.3 || World pickup; 3.0× glass breach multiplier (126); Knockback 26
+|-
+| [[Baton|Tactical Baton]] || Melee || Semi || 32 (48) || 0.48s || — || — || 6.4 || +0.3 || World pickup; slows target to 55% speed for 1.6s; Knockback 22
+|-
+| [[SamuraiBlade|Samurai Blade]] || Melee || Semi || 75 (120) || 0.42s || — || — || 9.0 || +5.5 || Airport Juggernaut katana; Block [RMB]; Bleed 6×3s; 4.0× glass; KB 28
+|-
+| [[Bandage]] || Utility || Semi || — || 1.4s use || 1 || — || — || +0.5 || World pickup; restores +50 HP (consumed after 0.9s)
+|-
+| [[Adrenaline|Adrenaline Shot]] || Utility || Semi || — || 1.0s use || 1 || — || — || +0.5 || World pickup; +4.0 WalkSpeed &amp; infinite stamina for 6.0s
+|-
+| [[SmokeCanister|Smoke Canister]] || Throwable || Semi || — || 0.8s || 1 || — || 60 || +0.4 || World pickup; 16-stud smoke cloud for 9.0s; blocks AI line of sight
+|-
+| [[Flashbang]] || Throwable || Semi || — || 0.8s || 1 || — || 60 || +0.4 || World pickup; 24-stud whiteout &amp; 2.8s AI Seeker stun
+|-
+| [[Phone|Smartphone]] || Phone || Semi || — || 0.3s || — || — || — || +0.5 || Issued to players; Flappy Bird anytime + Live Stream during special round
+|}
+
+== Weapon &amp; Item Categories ==
+
+=== Firearms ===
+Firearms trace ballistic raycasts up to 7 penetration steps, punching through breakable glass (retaining '''85% damage''' per pane) and passing cleanly through friendly teammates so squads never block each other's shots. Reloads freeze mid-progress if you holster the gun (&lt;code&gt;PauseReload&lt;/code&gt;) and resume cleanly when redrawn (&lt;code&gt;ResumeReload&lt;/code&gt;)—no pocket reloading.
+
+* '''Seeker Loadout Guns:''' [[M4A1]] (default), [[AK47]], [[Glock19]], and [[Uzi]] (R$100 Game Pass).
+* '''Map-Specific &amp; Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAR15]] (ISS Hiders), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
+
+=== Melee Weapons ===
+All melee swings trace from the player's head out to their weapon range and can smash glass, break props, or knock targets back. Weapons with &lt;code&gt;canBlock = true&lt;/code&gt; ([[Fists]] and [[SamuraiBlade]]) reduce incoming damage by '''60%''' (multiplying damage by &lt;code&gt;0.4&lt;/code&gt;) while holding '''RMB'''.
+
+* '''Spawn Gear:''' [[Fists]] (universal).
+* '''World Pickups:''' [[BoxCutter]], [[Crowbar]], [[Baton]].
+* '''Boss Exclusive:''' [[SamuraiBlade]] (Airport Terminal B Juggernaut).
+
+=== Medical &amp; Stimulant Utilities ===
+Consumed on use (single charge &lt;code&gt;magSize = 1&lt;/code&gt;) after a brief server-side animation delay so you cannot cancel mid-animation for instant healing:
+* [[Bandage]] — Restores '''+50 HP''' (up to &lt;code&gt;MaxHealth&lt;/code&gt;).
+* [[Adrenaline]] — Grants '''6.0s''' of infinite stamina, clears exhaustion, and adds '''+4.0''' bonus movement speed.
+
+=== Throwables ===
+Single-use tactical grenades thrown along your aim vector up to 32 studs (detonating off walls/surfaces):
+* [[SmokeCanister]] — Deploys a '''16-stud''' radius opaque smoke screen for '''9.0s''' that blocks AI Seeker and Police vision rays.
+* [[Flashbang]] — Detonates in a '''24-stud''' radius, blinding players with a whiteout flash and stunning AI bots for '''2.8s'''.
+
+=== Gadgets ===
+* [[Phone]] — Opens the tactical Smartphone interface (also bound to &lt;code&gt;P&lt;/code&gt;) for '''Flappy Bird''' and the '''Live Stream''' hub.
+
+[[Category:Weapons]]
+[[Category:Arsenal]]
+</text>
+      <sha1>7q9ohj5crqpy8egcuwh4nl8mese1lg8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>M4A1</title>
+    <ns>0</ns>
+    <id>1007</id>
+    <revision>
+      <id>2007</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2007</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2831" sha1="s5x007fpsdzrlnubbs35tveowflxson" xml:space="preserve">{{Infobox weapon
+| title = M4A1 Carbine
+| internal_name = M4A1
+| subtitle = 5.56mm Full-Auto • Balanced
+| kind = Firearm (Carbine)
+| mode = Full-Auto
+| damage = 26
+| headshot_mult = 2.0× (52 HS)
+| fire_rate = 0.085s (~706 RPM)
+| mag_size = 30
+| reload_time = 2.2s
+| equip_time = 0.78s
+| range = 340 studs
+| hip_spread = 1.6°
+| ads_spread = 0.35°
+| recoil_pitch = 1.4
+| recoil_yaw = 0.55
+| walk_speed = -2.2
+| stamina_cap = 50% (No Sprint-Shoot)
+| stat_damage = 68
+| stat_rate = 86
+| stat_mobility = 72
+| availability = Default Seeker Loadout; Police SWAT (M4A1/AK-47)
+}}
+The '''M4A1 Carbine''' is the standard-issue automatic rifle of Metro City's tactical response units and the default primary weapon for Seekers in [[Main_Page|Bodycam Hide &amp; Seek]].
+
+== Overview ==
+Balanced across range, controllability, and magazine endurance, the M4A1 delivers '''26 body damage''' ('''52 headshot damage''') at '''~706 RPM''' (&lt;code&gt;0.085s&lt;/code&gt; fire interval). Its tight '''0.35° ADS spread''' and '''340-stud maximum range''' make it reliable in long sightlines like [[First National Bank]]'s grand marble atrium or [[Horizon Tower High Rise]]'s open skydeck, while still competitive inside tight rooms.
+
+== Handling &amp; Mechanics ==
+* '''Stamina Penalty &amp; Rifle Lock:''' Equipping the M4A1 caps maximum stamina at '''50%''' (50 max stamina) and activates &lt;code&gt;noSprintShoot = true&lt;/code&gt;—you cannot sprint while aiming down sights or for 0.28s after firing.
+* '''Mobility:''' Imposes a &lt;code&gt;-2.2&lt;/code&gt; walk speed penalty, lighter than the [[AK47]] (&lt;code&gt;-3.4&lt;/code&gt;) and [[M249]] (&lt;code&gt;-3.8&lt;/code&gt;).
+* '''Reload &amp; Draw Timing:''' Drawing takes '''0.78s'''; a full reload takes '''2.2s''' (mag out at 24%, mag in at 62%, bolt rack at 84%). Holstering mid-reload freezes progress at the exact fraction until redrawn.
+* '''Glass Penetration:''' Punches cleanly through breakable glass panes (shattering standard 15 HP panes in one shot and retaining 85% damage through the pane).
+
+== Tactical Tips ==
+* '''Seeker / SWAT Usage:''' Always release sprint before peeking a corner with &lt;code&gt;Q&lt;/code&gt;/&lt;code&gt;E&lt;/code&gt; and pre-aim at head height—two headshots (104 damage) drop any 100 HP Hider or rival officer instantly.
+* '''Ammo Discipline:''' With a 30-round box and 706 RPM fire rate, you can dump an entire magazine in 2.55 seconds. Fire controlled 4–6 round bursts when checking shadowed corners during [[Game_Modes_and_Special_Rounds#Lights_Out|Lights Out]].
+
+== Lore ==
+Standardized under Metro PD Directorate Order 14 after the Horizon Tower cartel sweep, the M4A1 Carbine became the unmistakable silhouette on AXON Body 4 feeds across Metro City. Every SWAT breach team arriving at the 1:00 perimeter mark carries either an M4A1 or a seized [[AK47]] from the precinct armory.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>s5x007fpsdzrlnubbs35tveowflxson</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>AK47</title>
+    <ns>0</ns>
+    <id>1008</id>
+    <revision>
+      <id>2008</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2008</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2570" sha1="9qfvewkx02k08nw29809iobc5of8sca" xml:space="preserve">{{Infobox weapon
+| title = AK-47 Rifle
+| internal_name = AK47
+| subtitle = 7.62mm Full-Auto • Heavy Hit
+| kind = Firearm (Assault Rifle)
+| mode = Full-Auto
+| damage = 34
+| headshot_mult = 2.0× (68 HS)
+| fire_rate = 0.105s (~571 RPM)
+| mag_size = 30
+| reload_time = 2.5s
+| equip_time = 0.85s
+| range = 330 studs
+| hip_spread = 2.1°
+| ads_spread = 0.55°
+| recoil_pitch = 2.1
+| recoil_yaw = 0.8
+| walk_speed = -3.4
+| stamina_cap = 50% (No Sprint-Shoot)
+| stat_damage = 90
+| stat_rate = 70
+| stat_mobility = 64
+| availability = Free Seeker Loadout; Forced on Precinct 09 Juggernaut; Police SWAT
+}}
+The '''AK-47 Rifle''' is a hard-hitting 7.62mm assault rifle available as a free Seeker primary, a Metro SWAT rifle option, and the locked signature weapon of the '''750 HP Juggernaut''' on [[Metro PD Precinct 09]].
+
+== Overview ==
+Boasting the highest per-bullet damage of any automatic firearm ('''34 body damage''', '''68 headshot damage'''), the AK-47 kills 100 HP targets in just '''3 body shots''' or '''2 hits with a single headshot''' (102 damage). It trades fire rate (&lt;code&gt;0.105s&lt;/code&gt;, '''~571 RPM''') and higher recoil (&lt;code&gt;2.1&lt;/code&gt; pitch / &lt;code&gt;0.8&lt;/code&gt; yaw) for raw stopping power.
+
+== Handling &amp; Mechanics ==
+* '''Stamina &amp; Weight:''' Cuts maximum stamina to '''50%''', enforces &lt;code&gt;noSprintShoot = true&lt;/code&gt;, and slows movement by &lt;code&gt;-3.4&lt;/code&gt; studs/s.
+* '''Spread Profile:''' Hip-fire spread is noticeably wider ('''2.1°''') than the [[M4A1]] ('''1.6°'''), making aiming down sights ('''0.55°''') essential beyond close quarters.
+* '''Reload &amp; Draw Timing:''' Equip time is '''0.85s'''; reload time is '''2.5s''' (mag out at 25%, mag in at 62%, bolt rack at 84%).
+
+== Tactical Tips ==
+* '''Precinct 09 Juggernaut:''' Because your weapon is locked to the AK-47 against 10 armed Hiders carrying [[HiderPistol|Service Pistols]], use &lt;code&gt;Q&lt;/code&gt;/&lt;code&gt;E&lt;/code&gt; corner leans in the Detective Bullpen and reload behind solid brick pillars—2.5s is long enough for an aggressive squad to push you.
+* '''Door &amp; Glass Breaching:''' A single 34-damage round shatters 15 HP glass and chips reinforced 65 HP intake glass in two shots, allowing immediate wall-to-window angles.
+
+== Lore ==
+Recovered in crates from the Metro Port seizures and stored in Precinct 09's basement evidence vault, these 7.62mm rifles became infamous during the Precinct 09 Juggernaut Incident—when a heavily armored intruder breached the armory and turned the department's own confiscated rifles against its officers.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>9qfvewkx02k08nw29809iobc5of8sca</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>M249</title>
+    <ns>0</ns>
+    <id>1009</id>
+    <revision>
+      <id>2009</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2009</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2710" sha1="le5yvhpsuluij2tv0va3ti6d6hzoxaw" xml:space="preserve">{{Infobox weapon
+| title = M249 Machine Gun
+| internal_name = M249
+| subtitle = 5.56mm Belt-Fed LMG • 100-Rnd Box
+| kind = Firearm (Light Machine Gun)
+| mode = Full-Auto
+| damage = 28
+| headshot_mult = 1.85× (51.8 HS)
+| fire_rate = 0.072s (~833 RPM)
+| mag_size = 100
+| reload_time = 3.4s
+| equip_time = 1.15s
+| range = 320 studs
+| hip_spread = 2.3°
+| ads_spread = 0.72°
+| recoil_pitch = 1.3
+| recoil_yaw = 0.65
+| walk_speed = -3.8
+| stamina_cap = 50% (No Sprint-Shoot)
+| stat_damage = 84
+| stat_rate = 94
+| stat_mobility = 46
+| availability = Locked to MegaMart Superstore Juggernaut (3,500 HP)
+}}
+The '''M249 Machine Gun''' is a belt-fed 5.56mm light machine gun reserved exclusively for the '''3,500 HP Juggernaut''' during the raid on [[MegaMart Abandoned Superstore]].
+
+== Overview ==
+Built to fight an entire 10-man SWAT garrison simultaneously, the M249 pairs a massive '''100-round box magazine''' with an '''~833 RPM''' fire rate (&lt;code&gt;0.072s&lt;/code&gt;) and '''28 damage''' per shot ('''51.8 headshot damage'''). Its raw sustained DPS allows the Juggernaut to shred warehouse aisles, shatter checkout glass, and suppress reinforcements without pausing to reload.
+
+== Handling &amp; Mechanics ==
+* '''Heaviest Mobility Penalty:''' Reduces speed by &lt;code&gt;-3.8&lt;/code&gt; studs/s, caps stamina at '''50%''', disables sprint-shooting (&lt;code&gt;noSprintShoot = true&lt;/code&gt;), and takes '''1.15s''' to draw.
+* '''Marathon Reload:''' Reloading the 100-round belt takes '''3.4 seconds''' (mag out at 24%, mag in at 64%, bolt rack at 86%). Note that because the M249 is a Juggernaut-exclusive weapon, you also keep [[Fists]] on your hotbar—holstering mid-reload freezes your reload progress safely behind cover.
+* '''Suppression Spread:''' Hip-fire spread is '''2.3°''' and ADS spread is '''0.72°''', favoring sustained corridor fire over sniper precision.
+
+== Tactical Tips ==
+* '''Sweep the Aisles:''' On [[MegaMart Abandoned Superstore]], you spawn simultaneously with 10 SWAT Defenders wielding [[M4A1]]s and [[AK47]]s. Do not reload in the open checkout lanes—use the full 100-round box to clear two aisles before falling back behind the concrete Stockroom wall.
+* '''Don't Chase Fast Flankers Forever:''' With &lt;code&gt;-3.8&lt;/code&gt; walk speed, switch briefly to [[Fists]] (&lt;code&gt;+1.0&lt;/code&gt; walk speed bonus) when rotating between the Pharmacy and Electronics wings.
+
+== Lore ==
+Originally bolted onto Metro SWAT armored response vehicles, this squad automatic weapon was stripped from its mount by the rogue Superstore Juggernaut before the MegaMart siege began. Surveillance audio captured uninterrupted 8-second bursts echoing across the abandoned checkout aisles.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>le5yvhpsuluij2tv0va3ti6d6hzoxaw</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>LaserAR15</title>
+    <ns>0</ns>
+    <id>1010</id>
+    <revision>
+      <id>2010</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2010</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2441" sha1="sfbn2qppfvfakg89h15dj3n7wnaa89l" xml:space="preserve">{{Infobox weapon
+| title = Laser AR-15
+| internal_name = LaserAR15
+| subtitle = Orbital Plasma Carbine • Full-Auto
+| kind = Firearm (Energy Rifle)
+| mode = Full-Auto
+| damage = 28
+| headshot_mult = 1.9× (53.2 HS)
+| fire_rate = 0.095s (~632 RPM)
+| mag_size = 32
+| reload_time = 2.0s
+| equip_time = 0.72s
+| range = 340 studs
+| hip_spread = 1.3°
+| ads_spread = 0.25°
+| recoil_pitch = 1.0
+| recoil_yaw = 0.35
+| walk_speed = +0.4
+| stamina_cap = 75% (Sprint-Shoot Allowed)
+| stat_damage = 76
+| stat_rate = 84
+| stat_mobility = 78
+| availability = Issued to ALL Hiders on ISS International Space Station
+}}
+The '''Laser AR-15''' is an experimental orbital plasma carbine issued to every Hider (station defender) aboard the [[ISS International Space Station]].
+
+== Overview ==
+Engineered for pressurized zero-hull-breach combat, the Laser AR-15 fires glowing cyan plasma bolts (&lt;code&gt;Color3(72, 238, 255)&lt;/code&gt;) at '''~632 RPM''' (&lt;code&gt;0.095s&lt;/code&gt;) for '''28 damage''' ('''53.2 headshot damage'''). It boasts the '''tightest ADS spread in the game (0.25°)''', minimal recoil (&lt;code&gt;1.0&lt;/code&gt; pitch, &lt;code&gt;0.35&lt;/code&gt; yaw), and a '''32-round''' power cell.
+
+== Handling &amp; Mechanics ==
+* '''Orbital Ergonomics:''' Unlike conventional rifles ([[M4A1]], [[AK47]], [[M249]]), the Laser AR-15 grants a '''+0.4 walk speed bonus''', has a milder '''75% stamina cap''' (75 max stamina), and '''allows sprint-shooting''' (&lt;code&gt;noSprintShoot = false&lt;/code&gt;).
+* '''Fast Cycling:''' Equips in '''0.72s''' and reloads in '''2.0s'''.
+
+== Tactical Tips ==
+* '''Kite the 3,000 HP Juggernaut:''' Because you can sprint-shoot and hold '''75 max stamina''' while the Juggernaut carries heavier ballistic weapons (or only 50% stamina if using M4A1/AK47), constantly strafe through the modular pressurized tunnels around the Unity Hub while landing 53.2-damage headshots.
+* '''Cover the Escape Tunnel:''' Once the 1:00 Escape Pods unlock, suppress the North Escape Tunnel crossfire from the Columbus or Kibo intersections so teammates can hit &lt;code&gt;[F]&lt;/code&gt; on an active pod.
+
+== Lore ==
+Developed jointly by Horizon Corp's Orbital Division and international station engineers after conventional gunpowder weapons risked catastrophic decompression aboard orbital habitats, the Laser AR-15 sat locked in Destiny Module payload lockers—until an unauthorized docking breach turned the crew into combat defenders.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>sfbn2qppfvfakg89h15dj3n7wnaa89l</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Glock19</title>
+    <ns>0</ns>
+    <id>1011</id>
+    <revision>
+      <id>2011</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2011</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2438" sha1="0ebfsj4pd210ftzjs2kihv7w7jf1ro8" xml:space="preserve">{{Infobox weapon
+| title = Glock 19
+| internal_name = Glock19
+| subtitle = 9mm Semi-Auto • Agile
+| kind = Firearm (Pistol)
+| mode = Semi-Auto
+| damage = 28
+| headshot_mult = 2.0× (56 HS)
+| fire_rate = 0.15s (400 RPM max)
+| mag_size = 15
+| reload_time = 1.35s
+| equip_time = 0.32s
+| range = 260 studs
+| hip_spread = 1.25°
+| ads_spread = 0.4°
+| recoil_pitch = 1.6
+| recoil_yaw = 0.38
+| walk_speed = +3.2
+| stamina_cap = 100% (Sprint-Shoot Allowed)
+| stat_damage = 62
+| stat_rate = 60
+| stat_mobility = 100
+| availability = Free Seeker Loadout; Standard Weapon in Team War (Oakridge Estates)
+}}
+The '''Glock 19''' is a 9mm semi-automatic pistol available in the free Seeker loadout menu and issued universally to both Red Team and Blue Team during '''Team War''' on [[Oakridge Estates Neighborhood]].
+
+== Overview ==
+Trading full-auto spray for unmatched agility, the Glock 19 offers '''100 stat mobility''', a '''+3.2 walk speed bonus''', full '''100% stamina''', and the ability to '''fire while sprinting'''. Each shot hits for '''28 damage''' ('''56 headshot damage''')—identical base damage to the [[M249]] and [[LaserAR15]]—with a blistering '''1.35s reload''' and '''0.32s draw speed'''.
+
+== Handling &amp; Mechanics ==
+* '''High-Speed Pursuit:''' On a Seeker (base sprint 25), holding the Glock 19 pushes sprinting speed to '''28.2 studs/s''', easily outrunning unarmed Hiders (24 studs/s).
+* '''Crisp Hip-Fire:''' With '''1.25° hip spread''' and '''0.4° ADS spread''', you can sprint around corners and land rapid 2-tap headshots (112 damage).
+* '''Small Magazine:''' Only '''15 rounds''' per magazine requires disciplined trigger control in multi-target fights.
+
+== Tactical Tips ==
+* '''Team War Mastery:''' On [[Oakridge Estates Neighborhood]], everyone has 100 HP and a Glock 19. Aim strictly for the upper chest/head—two headshots end a duel in 0.15s—and reload behind porch brick or house doorways before Police SWAT arrives at 1:00.
+* '''Seeker Rushdown:''' Pair the Glock 19 with aggressive door-bashing (&lt;code&gt;G&lt;/code&gt;) on [[St. Mercy General Hospital]] to chase down unarmed Hiders before they can loop back through Patient Wards.
+
+== Lore ==
+Metro City's ubiquitous 9mm sidearm—issued to off-duty officers, private security contractors, and, during the Oakridge Estates turf war, both rival neighborhood militias before Metro SWAT moved in to shut the block down.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>0ebfsj4pd210ftzjs2kihv7w7jf1ro8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Uzi</title>
+    <ns>0</ns>
+    <id>1012</id>
+    <revision>
+      <id>2012</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2012</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2354" sha1="88zmwtjtl390geg0bh0ec8s33hwek1h" xml:space="preserve">{{Infobox weapon
+| title = Uzi SMG
+| internal_name = Uzi
+| subtitle = 9mm Machine Pistol • Fast &amp; Light • R$100 Pass
+| kind = Firearm (SMG)
+| mode = Full-Auto
+| damage = 14
+| headshot_mult = 1.8× (25.2 HS)
+| fire_rate = 0.055s (~1,091 RPM)
+| mag_size = 32
+| reload_time = 1.65s
+| equip_time = 0.42s
+| range = 200 studs
+| hip_spread = 2.6°
+| ads_spread = 0.9°
+| recoil_pitch = 0.85
+| recoil_yaw = 0.55
+| walk_speed = +2.2
+| stamina_cap = 100% (Sprint-Shoot Allowed)
+| stat_damage = 38
+| stat_rate = 98
+| stat_mobility = 94
+| availability = Seeker Loadout Slot [4] (100 Robux Game Pass)
+}}
+The '''Uzi SMG''' is a compact 9mm machine pistol unlocked via the '''R$ 100 Game Pass''' (slot &lt;code&gt;[4]&lt;/code&gt; in the Seeker loadout menu; in Studio playtests, it unlocks immediately as a test purchase).
+
+== Overview ==
+Built for relentless close-quarters pressure, the Uzi fires at an unmatched '''~1,091 RPM''' (&lt;code&gt;0.055s&lt;/code&gt; fire interval)—the fastest rate of fire in the entire arsenal. Although each bullet deals only '''14 damage''' ('''25.2 headshot damage'''), its sheer fire rate and '''32-round magazine''' shred targets inside tight rooms while letting the Seeker sprint-shoot at '''+2.2 walk speed bonus'''.
+
+== Handling &amp; Mechanics ==
+* '''Full Sprint-Shoot &amp; 100% Stamina:''' Unlike rifles, the Uzi never caps your stamina and lets you fire mid-sprint.
+* '''Close-Range Profile:''' Its effective range caps at '''200 studs''', and its wide spread ('''2.6° hip''', '''0.9° ADS''') punishes long-range duels across open halls.
+* '''Fast Handling:''' Draws in '''0.42s''' and reloads in '''1.65s'''.
+
+== Tactical Tips ==
+* '''Close the Distance:''' Avoid trading shots down long sightlines like [[First National Bank]]'s main hall against an armed Hider or SWAT rifles. Sprint through side rooms (Security, Restrooms, Patient Wards) where your 1,091 RPM melts targets before they can react.
+* '''Body-to-Head Spray:''' Low per-shot recoil (&lt;code&gt;0.85&lt;/code&gt; pitch) makes it easy to walk a burst straight up onto a target's head.
+
+== Lore ==
+Compact enough to conceal under a tactical windbreaker, black-market Uzis surfaced in Metro City shortly after Precinct 09's evidence locker audit. Seekers who favor speed over rifle bulk rely on its blistering cyclic rate to overwhelm crowded rooms.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>88zmwtjtl390geg0bh0ec8s33hwek1h</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>HiderPistol</title>
+    <ns>0</ns>
+    <id>1013</id>
+    <revision>
+      <id>2013</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2013</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2320" sha1="9zojg897xtpl2zvw5wmsqjs00q1jmua" xml:space="preserve">{{Infobox weapon
+| title = Service Pistol
+| internal_name = HiderPistol
+| subtitle = 9mm Defensive Sidearm
+| kind = Firearm (Pistol)
+| mode = Semi-Auto
+| damage = 24
+| headshot_mult = 2.0× (48 HS)
+| fire_rate = 0.18s (~333 RPM max)
+| mag_size = 15
+| reload_time = 1.6s
+| equip_time = 0.34s
+| range = 240 studs
+| hip_spread = 1.5°
+| ads_spread = 0.55°
+| recoil_pitch = 1.65
+| recoil_yaw = 0.45
+| walk_speed = +1.5
+| stamina_cap = 100% (Sprint-Shoot Allowed)
+| stat_damage = 55
+| stat_rate = 55
+| stat_mobility = 92
+| availability = 1 Random Hider (Bank, High-Rise); All Hiders (Precinct 09, Airport)
+}}
+The '''Service Pistol''' (internally &lt;code&gt;HiderPistol&lt;/code&gt;) is the standard 9mm defensive handgun issued to armed Hiders across Metro City.
+
+== Overview ==
+Slightly lighter-hitting than the Seeker's [[Glock19]], the Service Pistol deals '''24 body damage''' and '''48 headshot damage''' with a '''15-round magazine''' and '''0.18s''' fire interval (~333 RPM). It grants a '''+1.5 walk speed bonus''', full '''100% stamina''', sprint-shooting capability, and a fast '''0.34s draw''' / '''1.6s reload'''.
+
+== Availability ==
+* '''1 Random Hider:''' [[First National Bank]] and [[Horizon Tower High Rise]] issue a single Service Pistol to one randomly selected Hider at round start.
+* '''All Hiders:''' [[Metro PD Precinct 09]] and [[Metro International Airport Terminal B]] arm every Hider with a Service Pistol to combat the 750 HP and 4,000 HP Juggernauts.
+
+== Tactical Tips ==
+* '''Surprise Ambush (Bank / High-Rise):''' On single-gun maps, the Seeker does not know which Hider holds the pistol. Conceal yourself behind counters or mezzanine glass, wait until the Seeker commits to a doorway, and aim for the head—'''3 headshots (144 dmg)''' or '''4–5 shots''' can eliminate a 150–200 HP Seeker before they locate you.
+* '''Focus Fire (Juggernaut Maps):''' Against the 4,000 HP Airport Juggernaut, a solo Hider cannot win a 1v1 trade. Group up on the SkyClub Bridge and rain synchronized headshots (48 dmg each) while kiting.
+
+== Lore ==
+Issued to off-duty Metro bank guards, Horizon Tower penthouse security, Precinct 09 desk officers, and Terminal B airside marshals—often the only line of defense when a rogue Seeker or Juggernaut locks down the building.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>9zojg897xtpl2zvw5wmsqjs00q1jmua</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Fists</title>
+    <ns>0</ns>
+    <id>1014</id>
+    <revision>
+      <id>2014</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2014</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2331" sha1="rbsnqkgib70j3sfmsbu7t5edt8ylzs5" xml:space="preserve">{{Infobox weapon
+| title = Fists
+| internal_name = Fists
+| subtitle = Punch [LMB] • Block [RMB] • Push [G]
+| kind = Melee (Unarmed)
+| mode = Semi-Auto
+| damage = 16
+| headshot_mult = 1.5× (24 HS)
+| fire_rate = 0.42s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.18s
+| range = 5.8 studs
+| walk_speed = +1.0
+| can_block = Yes (60% Damage Reduction)
+| knockback = 18
+| stat_damage = 25
+| stat_rate = 75
+| stat_mobility = 100
+| availability = Universal (All Players Always Keep Fists)
+}}
+'''Fists''' are the universal bare-handed melee option carried by every player—armed or unarmed—on their hotbar.
+
+== Overview ==
+While modest in raw lethality ('''16 body damage''', '''24 headshot damage''', '''5.8-stud reach'''), Fists draw almost instantaneously ('''0.18s'''), grant '''+1.0 walk speed bonus''', and allow '''blocking with &lt;code&gt;RMB&lt;/code&gt;''' to reduce incoming damage by '''60%''' (&lt;code&gt;0.4×&lt;/code&gt; multiplier).
+
+== Handling &amp; Mechanics ==
+* '''Guard Block (&lt;code&gt;RMB&lt;/code&gt;):''' Sets &lt;code&gt;IsBlocking = true&lt;/code&gt;, cutting incoming bullet and melee damage to 40%. Crucial when caught without cover during a reload or corner ambush.
+* '''Mobility Swap:''' Because Fists add &lt;code&gt;+1.0&lt;/code&gt; walk speed and carry no stamina cap, Seekers carrying heavy rifles ([[M249]], [[AK47]], [[M4A1]]) can temporarily swap to Fists to sprint faster and recover full 100 stamina—while preserving any paused reload progress.
+* '''Knockback:''' Landing punches applies '''18 knockback''' (on pushable targets). Pair with &lt;code&gt;[G]&lt;/code&gt; Tactical Push to ragdoll an enemy for 1.65s before landing follow-up hits.
+
+== Tactical Tips ==
+* '''Unarmed Survival (Hospital):''' On [[St. Mercy General Hospital]], Hiders start with only Fists and their [[Phone]]. Use &lt;code&gt;[G]&lt;/code&gt; to knock the Seeker into a 1.65s ragdoll, then either flee through Patient Ward doors or punch their head (24 dmg) while they are down.
+* '''Block While Escaping:''' Hold &lt;code&gt;RMB&lt;/code&gt; while backing around a doorway if a Seeker spots you—blocking turns a 26-damage [[M4A1]] shot into 10.4 damage, giving you time to close the door with &lt;code&gt;F&lt;/code&gt;.
+
+== Lore ==
+When alarms trip and magazines run dry across Metro City, bare knuckles and sheer adrenaline remain the last line of survival.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]
+</text>
+      <sha1>rbsnqkgib70j3sfmsbu7t5edt8ylzs5</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>BoxCutter</title>
+    <ns>0</ns>
+    <id>1015</id>
+    <revision>
+      <id>2015</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2015</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2051" sha1="foa0q54smv8lcj5creo8mzq0s6l46bh" xml:space="preserve">{{Infobox weapon
+| title = Box Cutter
+| internal_name = BoxCutter
+| subtitle = Fast Slash • Inflicts Bleed
+| kind = Melee (Blade)
+| mode = Semi-Auto
+| damage = 28
+| headshot_mult = 1.6× (44.8 HS)
+| fire_rate = 0.34s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.24s
+| range = 6.2 studs
+| walk_speed = +0.8
+| bleed = 4 DPS for 4.0s (+16 dmg)
+| stat_damage = 58
+| stat_rate = 90
+| stat_mobility = 96
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Box Cutter''' is a fast-swinging utility blade found among random world pickups across all maps.
+
+== Overview ==
+With a '''0.34s swing cooldown'''—the quickest melee attack in the game—the Box Cutter deals '''28 base damage''' ('''44.8 headshot damage''') plus a '''4 DPS bleed effect for 4.0 seconds''' ('''16 additional bleed damage''', totaling '''44 body / 60.8 headshot damage''' per strike). It draws in '''0.24s''' and grants a '''+0.8 walk speed bonus'''.
+
+== Handling &amp; Mechanics ==
+* '''Bleed DoT:''' Each hit triggers a 4-second server bleed tick (&lt;code&gt;4 damage/sec&lt;/code&gt;) that splashes fresh blood effects and finishes off wounded targets even if they break line of sight.
+* '''High Mobility:''' With '''96 stat mobility''' and no stamina penalty, you can weave in and out of melee range quickly.
+* '''No Block:''' Unlike [[Fists]] or the [[SamuraiBlade]], the Box Cutter cannot block incoming damage.
+
+== Tactical Tips ==
+* '''Hit-and-Run Bleed:''' On [[St. Mercy General Hospital]] or [[First National Bank]], ambush a Seeker right after shoving them with &lt;code&gt;[G]&lt;/code&gt;, land two headshots (&lt;code&gt;44.8 × 2 + bleed&lt;/code&gt;), and retreat before they stand up.
+* '''Track Wounded Targets:''' Bleed ticks trigger blood visuals and lower the target's HP below 55%, causing them to leave blood drips while moving.
+
+== Lore ==
+Left behind on warehouse pallets, mega-store stockrooms, and hospital supply carts, the humble retractable box cutter proved terrifyingly effective in tight corridors during Metro City's blackouts.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]
+</text>
+      <sha1>foa0q54smv8lcj5creo8mzq0s6l46bh</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Crowbar</title>
+    <ns>0</ns>
+    <id>1016</id>
+    <revision>
+      <id>2016</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2016</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2036" sha1="p3ut1j9la75pokh1kk7c31my7eoi6a3" xml:space="preserve">{{Infobox weapon
+| title = Crowbar
+| internal_name = Crowbar
+| subtitle = Heavy Strike • Breaches Glass
+| kind = Melee (Blunt / Breaching)
+| mode = Semi-Auto
+| damage = 42
+| headshot_mult = 1.5× (63 HS)
+| fire_rate = 0.68s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.34s
+| range = 6.8 studs
+| walk_speed = -0.3
+| glass_mult = 3.0× (126 glass dmg)
+| knockback = 26
+| stat_damage = 88
+| stat_rate = 48
+| stat_mobility = 78
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Crowbar''' is a heavy iron breaching tool spawning in world pickup pools, prized for massive single-hit melee damage and instant reinforced glass destruction.
+
+== Overview ==
+Delivering '''42 body damage''' ('''63 headshot damage''') at a generous '''6.8-stud reach''', the Crowbar hits harder per swing than any pickup weapon. Its '''3.0× glass multiplier''' deals '''126 damage to glass''' per strike—shattering even '''65 HP reinforced bank teller and precinct intake windows''' in one blow—while applying '''26 knockback''' to enemies.
+
+== Handling &amp; Mechanics ==
+* '''Heavy Swing Cadence:''' Swings once every '''0.68s''' and draws in '''0.34s''', slightly slowing movement by '''-0.3'''.
+* '''Breaching Utility:''' Destroys standard 15 HP glass, 65 HP reinforced glass, and wooden crates effortlessly.
+* '''No Block:''' Cannot block with &lt;code&gt;RMB&lt;/code&gt;.
+
+== Tactical Tips ==
+* '''Silent-Free Window Breaching:''' When a locked door blocks your escape, swap to the Crowbar to smash open interior windows (such as Horizon Tower's Glass Meeting Pods or Bank teller partitions) in a single swing and create a new escape route.
+* '''Ambush Alpha Strike:''' Pair a &lt;code&gt;[G]&lt;/code&gt; Tactical Shove with a headshot Crowbar swing (12 + 63 = 75 damage) to cripple a pursuing Seeker instantly.
+
+== Lore ==
+Standard emergency gear carried by Metro City maintenance crews and SWAT entry teams alike, red steel crowbars littered every construction floor and loading dock when the first lockdowns hit.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]
+</text>
+      <sha1>p3ut1j9la75pokh1kk7c31my7eoi6a3</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Baton</title>
+    <ns>0</ns>
+    <id>1017</id>
+    <revision>
+      <id>2017</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2017</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1823" sha1="t9jpmuijcxnes21hbtkukh87lyw4nhp" xml:space="preserve">{{Infobox weapon
+| title = Tactical Baton
+| internal_name = Baton
+| subtitle = Staggers &amp; Slows Target
+| kind = Melee (Control)
+| mode = Semi-Auto
+| damage = 32
+| headshot_mult = 1.5× (48 HS)
+| fire_rate = 0.48s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.28s
+| range = 6.4 studs
+| walk_speed = +0.3
+| slow_effect = 55% WalkSpeed for 1.6s (min 5)
+| knockback = 22
+| stat_damage = 68
+| stat_rate = 68
+| stat_mobility = 88
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Tactical Baton''' is a law-enforcement crowd-control baton found in world pickups across all maps.
+
+== Overview ==
+Striking a balance between speed ('''0.48s cooldown''') and reach ('''6.4 studs'''), the Baton inflicts '''32 damage''' ('''48 headshot damage'''), '''22 knockback''', and a powerful '''1.6-second movement slow''' that cuts the victim's walk speed to '''55%''' (minimum 5 studs/s).
+
+== Handling &amp; Mechanics ==
+* '''Movement Slow:''' Every strike slows the target for &lt;code&gt;1.6s&lt;/code&gt;, breaking chase momentum and making it trivial for Hiders to escape or line up gunfire.
+* '''Light &amp; Snappy:''' Equips in '''0.28s''' and grants a '''+0.3 walk speed bonus'''.
+
+== Tactical Tips ==
+* '''Countering the Airport Samurai Juggernaut:''' On [[Metro International Airport Terminal B]], the 4,000 HP Juggernaut is &lt;code&gt;Unpushable&lt;/code&gt; and sprints at 30.5 studs/s with the [[SamuraiBlade]]. The Tactical Baton's '''55% slow''' still works—tag them as they close in and sprint away while teammates shoot!
+* '''Escape Tool:''' Even a single body swing buys enough separation to slam a swinging door shut with &lt;code&gt;F&lt;/code&gt;.
+
+== Lore ==
+Collapsible polymer-core batons issued to Metro PD patrol units and private security detail at First National Bank and Terminal B checkpoints.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]
+</text>
+      <sha1>t9jpmuijcxnes21hbtkukh87lyw4nhp</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>SamuraiBlade</title>
+    <ns>0</ns>
+    <id>1018</id>
+    <revision>
+      <id>2018</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2018</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2815" sha1="4bvploo7qm62p47k1zcod478tzj3bnj" xml:space="preserve">{{Infobox weapon
+| title = Samurai Blade
+| internal_name = SamuraiBlade
+| subtitle = Katana • Heavy Slash [LMB] • Deflect Block [RMB]
+| kind = Melee (Katana)
+| mode = Semi-Auto
+| damage = 75
+| headshot_mult = 1.6× (120 HS)
+| fire_rate = 0.42s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.55s
+| range = 9.0 studs
+| walk_speed = +5.5
+| can_block = Yes (60% Damage Reduction)
+| bleed = 6 DPS for 3.0s (+18 dmg)
+| glass_mult = 4.0× (300 glass dmg)
+| knockback = 28
+| stat_damage = 98
+| stat_rate = 68
+| stat_mobility = 96
+| availability = Locked to Airport Terminal B Juggernaut (4,000 HP)
+}}
+The '''Samurai Blade''' is a razor-sharp tactical katana wielded exclusively by the '''4,000 HP Unpushable Juggernaut''' on [[Metro International Airport Terminal B]].
+
+== Overview ==
+Designed to turn Terminal B into a relentless close-quarters slasher gauntlet, the Samurai Blade deals a staggering '''75 base damage''' ('''120 on a headshot''', one-shotting 100 HP Hiders and SWAT officers) plus '''6 bleed DPS for 3.0 seconds''' ('''18 extra damage'''). Combined with a '''9.0-stud melee reach''', '''+5.5 walk speed bonus''' (boosting Juggernaut sprint speed to '''30.5 studs/s'''), and '''28 knockback''', virtually nothing can outrun or survive a direct lunge.
+
+== Handling &amp; Mechanics ==
+* '''Deflect Block (&lt;code&gt;RMB&lt;/code&gt;):''' Holding right-click raises the blade into a guard stance (&lt;code&gt;canBlock = true&lt;/code&gt;), reducing all incoming gunfire and melee damage by '''60%''' (multiplying incoming damage to &lt;code&gt;0.4×&lt;/code&gt;).
+* '''Glass Shredder:''' Carries a '''4.0× glass multiplier''' ('''300 damage''' per slash), shattering even reinforced panes in a single swing.
+* '''Paired With Unpushable Boss:''' On [[Metro International Airport Terminal B]], the Juggernaut has &lt;code&gt;unpushableJugg = true&lt;/code&gt;, meaning Hider &lt;code&gt;[G]&lt;/code&gt; Tactical Shoves and melee knockbacks cannot ragdoll or push them back.
+
+== Tactical Tips ==
+* '''As the Juggernaut:''' Hold &lt;code&gt;RMB&lt;/code&gt; to deflect gunfire while closing the distance across Terminal B's open Rotunda or SkyClub Bridge, then release and slash at head level (&lt;code&gt;120 dmg&lt;/code&gt;). Even a glancing body hit (&lt;code&gt;75 + 18 bleed = 93 dmg&lt;/code&gt;) leaves survivors near death.
+* '''Against the Juggernaut:''' Never try to shove (&lt;code&gt;G&lt;/code&gt;) the Samurai Juggernaut—it will fail! Use [[Flashbang]]s to stun, [[SmokeCanister]]s to break sight, and [[Baton]] hits (slows target to 55% speed for 1.6s) while retreating up the twin SkyClub staircases.
+
+== Lore ==
+Confiscated from a diplomatic VIP crate at Terminal B's international customs bay, the forged katana vanished during the Airport Lockdown—reappearing in the hands of an unstoppable armored assailant stalking Gates B1 through B4.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]
+</text>
+      <sha1>4bvploo7qm62p47k1zcod478tzj3bnj</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Bandage</title>
+    <ns>0</ns>
+    <id>1019</id>
+    <revision>
+      <id>2019</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2019</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1727" sha1="rrh1ebcnwp4hiveme4wruj2zvyk8fip" xml:space="preserve">{{Infobox weapon
+| title = Bandage
+| internal_name = Bandage
+| subtitle = Use [LMB] to Heal +50 HP
+| kind = Utility (Medical)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| use_time = 1.4s (0.9s consume delay)
+| heal_amount = +50 HP
+| walk_speed = +0.5
+| stat_mobility = 100
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Bandage''' is a single-use medical dressing found in world pickups across all maps.
+
+== Overview ==
+Clicking '''LMB''' while holding a Bandage applies a rapid field dressing, restoring '''+50 HP''' (capped at the user's &lt;code&gt;MaxHealth&lt;/code&gt;). On a standard 100 HP Hider or Police officer, one Bandage restores half your total health pool—and removes the sub-55% blood-drip trail that gives away wounded players!
+
+== Mechanics ==
+* '''Server-Validated Use:''' Consumes the Bandage after a '''0.9s''' server delay (with '''1.4s''' client use animation). You must remain alive and keep the Bandage equipped until the 0.9s timer finishes for the heal to register.
+* '''Light Carry:''' Grants '''+0.5 walk speed bonus''' and draws in '''0.26s'''.
+
+== Tactical Tips ==
+* '''Stop Bleeding Trails:''' In &lt;code&gt;BloodServer&lt;/code&gt;, entities below 55% HP drip blood onto the floor every 1.35s while moving. Using a Bandage pushes you back above 55 HP and erases your blood trail.
+* '''Value for Juggernauts &amp; Seekers:''' Anyone alive can pick up world items with &lt;code&gt;[F]&lt;/code&gt;—Seekers who grab a spare Bandage can recover 50 HP after surviving an armed Hider ambush or SWAT volley.
+
+== Lore ==
+Standard trauma gauze packed inside Metro EMS first-aid kits, hospital supply carts, and commercial airliner emergency bags.
+
+[[Category:Weapons]]
+[[Category:Utilities]]
+</text>
+      <sha1>rrh1ebcnwp4hiveme4wruj2zvyk8fip</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Adrenaline</title>
+    <ns>0</ns>
+    <id>1020</id>
+    <revision>
+      <id>2020</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2020</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1989" sha1="lkv4wvstzknmcr6fqgknaly58llfbas" xml:space="preserve">{{Infobox weapon
+| title = Adrenaline Shot
+| internal_name = Adrenaline
+| subtitle = Use [LMB] • 6s Speed &amp; Stamina
+| kind = Utility (Stimulant)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| use_time = 1.0s (0.7s consume delay)
+| boost_duration = 6.0s
+| speed_bonus = +4.0 WalkSpeed
+| walk_speed = +0.5 (base held)
+| stat_mobility = 100
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Adrenaline Shot''' is a single-use combat stimulant injector found in world pickups across all maps.
+
+== Overview ==
+Injecting an Adrenaline Shot ('''LMB''') grants '''6.0 seconds''' of supercharged mobility: '''+4.0 bonus movement speed''', '''infinite stamina''' (zero sprint drain), and instant clearance of any active &lt;code&gt;IsExhausted&lt;/code&gt; penalty.
+
+== Mechanics ==
+* '''Activation Delay:''' Server consumes the injector after '''0.7s''' (client fireRate &lt;code&gt;1.0s&lt;/code&gt;) and sets &lt;code&gt;AdrenalineUntil&lt;/code&gt; for '''6.0s'''.
+* '''Stamina Override:''' In &lt;code&gt;StaminaController&lt;/code&gt;, while &lt;code&gt;AdrenalineUntil&lt;/code&gt; is active, your stamina stays pinned to your maximum cap (even if holding a 50%-capped rifle!) and never drains while sprinting.
+* '''Speed Stacking:''' A Hider sprinting (24 base) with Adrenaline (+4.0) reaches '''28 studs/s''' (and '''29.5 studs/s''' while holding a [[HiderPistol]]), easily outrunning an [[M4A1]] or [[AK47]] Seeker!
+
+== Tactical Tips ==
+* '''ISS Escape Dash:''' Save an Adrenaline Shot aboard [[ISS International Space Station]] for the 1:00 Escape Pod unlock—popping it lets you sprint through orbital tunnels non-stop straight onto a green airlock pad.
+* '''Breaking Stamina Exhaustion:''' If a rifle Seeker catches you while exhausted, injecting Adrenaline immediately resets exhaustion and lets you sprint out of line of sight.
+
+== Lore ==
+Field-grade epinephrine auto-injectors stocked inside St. Mercy General trauma carts and SWAT tactical med-pouches.
+
+[[Category:Weapons]]
+[[Category:Utilities]]
+</text>
+      <sha1>lkv4wvstzknmcr6fqgknaly58llfbas</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>SmokeCanister</title>
+    <ns>0</ns>
+    <id>1021</id>
+    <revision>
+      <id>2021</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2021</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1919" sha1="srggycbnkc930bycb4fndi0wfsgfsxd" xml:space="preserve">{{Infobox weapon
+| title = Smoke Canister
+| internal_name = SmokeCanister
+| subtitle = Throw [LMB] • Blocks AI Sight
+| kind = Throwable (Tactical)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| fire_rate = 0.8s (0.42s throw delay)
+| range = 60 studs (throws up to 32 studs)
+| smoke_radius = 16 studs
+| smoke_duration = 9.0s
+| walk_speed = +0.4
+| stat_mobility = 95
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Smoke Canister''' is a single-use tactical smoke grenade found among world pickups across all maps.
+
+== Overview ==
+Thrown along your aim vector (raycasted up to '''32 studs''' with '''0.42s''' throw release delay), the Smoke Canister blankets a '''16-stud radius''' in dense smoke for '''9.0 seconds'''. Beyond obscuring human players' bodycam vision, it actively '''blocks AI Seeker and Police line-of-sight checks''' via &lt;code&gt;MapInteractions.IsBlockedBySmoke&lt;/code&gt;.
+
+== Mechanics ==
+* '''AI Sight Occlusion:''' Any ray between an AI bot and a target that passes within &lt;code&gt;16 studs&lt;/code&gt; of an active smoke center returns blocked, forcing AI Seekers or SWAT officers to stop shooting and reposition.
+* '''Surface Bounce:''' If the throw ray hits a wall or floor within 32 studs, the canister deploys 1.2 studs off the impact normal.
+
+== Tactical Tips ==
+* '''Revive / Escape Screen:''' Throw a Smoke Canister into a narrow choke point (like Bank's Teller corridor or ISS's Unity Bulkhead) to cross open ground safely without getting gunned down by bots or sniper-accurate rifles.
+* '''Countering Firing Squads:''' Seekers can drop smoke at their own feet when SWAT reinforcement waves breach from the street, forcing officers to push blindly into close range.
+
+== Lore ==
+Standard HC-type screening smoke canisters recovered from Metro PD crowd-control vans and MegaMart's emergency response staging crates.
+
+[[Category:Weapons]]
+[[Category:Throwables]]
+</text>
+      <sha1>srggycbnkc930bycb4fndi0wfsgfsxd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Flashbang</title>
+    <ns>0</ns>
+    <id>1022</id>
+    <revision>
+      <id>2022</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2022</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1867" sha1="trvj9zdhnm5u789l8nfwls4oe63vdo1" xml:space="preserve">{{Infobox weapon
+| title = Flashbang
+| internal_name = Flashbang
+| subtitle = Throw [LMB] • Blind &amp; Stun Seekers
+| kind = Throwable (Tactical)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| fire_rate = 0.8s (0.42s throw delay)
+| range = 60 studs (throws up to 32 studs)
+| stun_radius = 24 studs
+| stun_duration = 2.8s
+| walk_speed = +0.4
+| stat_mobility = 95
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Flashbang''' is a single-use stun grenade found in world pickups across all maps.
+
+== Overview ==
+Thrown up to '''32 studs''' ('''0.42s''' server throw delay), the Flashbang detonates in a wide '''24-stud radius''', blanketing nearby players' bodycam screens in a blinding whiteout flash and '''stunning enemy AI bots for 2.8 seconds'''.
+
+== Mechanics ==
+* '''Player Whiteout:''' All players within &lt;code&gt;24 studs&lt;/code&gt; of the blast experience a sudden whiteout flash (intensity scaled from &lt;code&gt;0.25&lt;/code&gt; at edge to &lt;code&gt;1.0&lt;/code&gt; point-blank) accompanied by ringing flashbang audio that fades over '''2.8 seconds'''.
+* '''AI Seeker Stun:''' Any hostile AI bot inside the 24-stud blast radius receives &lt;code&gt;StunnedUntil = os.clock() + 2.8&lt;/code&gt;, halting their pursuit and gunfire for nearly 3 full seconds.
+
+== Tactical Tips ==
+* '''Breach &amp; Escape:''' Throw a Flashbang through a doorway—or through shattered glass—right before rushing past a Seeker or Juggernaut.
+* '''Combine With Headshots:''' On [[Metro International Airport Terminal B]] or [[MegaMart Abandoned Superstore]], stunning an AI Juggernaut for 2.8s gives armed defenders free stationary headshot windows.
+
+== Lore ==
+M84-pattern distraction devices carried by Metro SWAT entry teams—often dropped around precinct armories, bank lobbies, and terminal security lanes during chaotic raids.
+
+[[Category:Weapons]]
+[[Category:Throwables]]
+</text>
+      <sha1>trvj9zdhnm5u789l8nfwls4oe63vdo1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Phone</title>
+    <ns>0</ns>
+    <id>1023</id>
+    <revision>
+      <id>2023</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2023</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2489" sha1="h59rhyq7svnhksxlzlybzk1x7udxh82" xml:space="preserve">{{Infobox weapon
+| title = Smartphone
+| internal_name = Phone
+| subtitle = Open Apps [LMB / P] • Flappy Bird &amp; Live Stream
+| kind = Gadget (Phone)
+| mode = Semi-Auto
+| damage = 0
+| mag_size = 0
+| equip_time = 0.22s
+| fire_rate = 0.3s
+| walk_speed = +0.5
+| stat_mobility = 100
+| availability = Issued to All Active Round Participants
+}}
+The '''Smartphone''' is a personal tactical device carried by every active participant in a round. Equipping it and clicking '''LMB'''—or pressing '''&lt;code&gt;P&lt;/code&gt;''' at any time—slides open the Smartphone UI on the right side of the screen.
+
+== Apps &amp; Features ==
+
+=== 1. Flappy Bird ===
+* A built-in '''60 FPS arcade mini-game''' playable at any time—even while hiding inside a bank vault or hospital patient room.
+* Press '''Space''' or tap the screen to flap through green pipes and track your current score alongside your session '''Best''' score.
+* '''Risk vs. Reward:''' Opening the phone unlocks your mouse cursor and draws your attention off the room—listen carefully for footsteps and door hinges while chasing a high score!
+
+=== 2. Live Stream App ===
+The '''Live Stream App''' is strictly locked offline during normal rounds (&lt;code&gt;"Livestreaming is only available during the LIVESTREAM Special Round"&lt;/code&gt;) and activates exclusively during the [[Game_Modes_and_Special_Rounds#Livestream|Livestream Special Round]].
+* '''● GO LIVE:''' Any living player can broadcast their bodycam feed to a live roster with simulated viewer counts and reactive viewer chat (reacting to nearby enemies within 40 studs, eliminations, headshots, police arrival, and streamer deaths).
+* '''Spectate Live POVs (Non-Seekers):''' Hiders and defenders can tap any active streamer on the roster (including up to 2 auto-streaming Hider bots and 1 Seeker bot) to watch their live bodycam POV with &lt;code&gt;◄ PREV&lt;/code&gt; / &lt;code&gt;NEXT ►&lt;/code&gt; cycling and &lt;code&gt;✕ EXIT STREAM&lt;/code&gt;.
+* '''Seeker 2X XP &amp; Restriction:''' Seekers who tap '''● GO LIVE (2X XP)''' earn '''double XP''' on every kill ('''+100 XP''' body, '''+150 XP''' headshot), but are '''prohibited from watching other players' streams''' so they cannot snipe Hider hiding spots.
+
+== Lore ==
+When Metro City's cellular towers throttled under emergency traffic, only short-range mesh relays stayed online—fueling underground livestreams during the city's deadliest standoffs while trapped civilians killed the tension with retro phone games.
+
+[[Category:Weapons]]
+[[Category:Gadgets]]
+</text>
+      <sha1>h59rhyq7svnhksxlzlybzk1x7udxh82</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Maps</title>
+    <ns>0</ns>
+    <id>1024</id>
+    <revision>
+      <id>2024</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2024</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3688" sha1="613fxcks1q8zqzdfdu0gjs3cx7fjnph" xml:space="preserve">{{DISPLAYTITLE:Maps &amp; Rotation}}
+'''Bodycam Hide &amp; Seek''' cycles through '''8 distinct maps''' spanning Metro City's financial district, emergency infrastructure, suburbs, and low Earth orbit.
+
+== Loop Pool Rotation System ==
+Rather than pure random repeats, &lt;code&gt;RoundManager&lt;/code&gt; maintains a shuffled '''Loop Pool''' containing all 8 maps in &lt;code&gt;GameConfig.MAP_ORDER&lt;/code&gt;:
+# At startup (and whenever the pool empties), all 8 map keys are inserted and Fisher–Yates shuffled.
+# To guarantee back-to-back variety across pool boundaries, if the newly shuffled pool's first map matches &lt;code&gt;lastPickedMap&lt;/code&gt;, it is swapped with the last map in the pool.
+# Each round pops the next map from the front of the pool until all 8 maps have been played.
+# Moderators (via &lt;code&gt;F2&lt;/code&gt;) can override the next map on demand without breaking the pool.
+
+== Master Map Comparison Table ==
+{| class="wikitable sortable" style="width:100%; font-size:92%;"
+! Map !! Mode !! Seeker HP !! Forced Seeker Weapon !! Armed Hiders !! Spawn Timing !! Police / Escape Mechanic !! Time / Lighting
+|-
+| [[First National Bank]] || Hide &amp; Seek || 200 (150 Special) || None (Choice) || '''1 Random''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || Night (21:30)
+|-
+| [[Metro PD Precinct 09]] || Juggernaut || '''750''' || '''[[AK47]]''' || '''All''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || Night (22:00)
+|-
+| [[St. Mercy General Hospital]] || Hide &amp; Seek || 200 (150 Special) || None (Choice) || '''0''' (Unarmed) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || Night (23:00)
+|-
+| [[Horizon Tower High Rise]] || Hide &amp; Seek || 200 (150 Special) || None (Choice) || '''1 Random''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || '''Daytime''' (14:12)
+|-
+| [[MegaMart Abandoned Superstore]] || Juggernaut Raid || '''3,500''' || '''[[M249]]''' || '''10 SWAT''' ([[M4A1]]/[[AK47]]) || '''Simultaneous''' (0s) || SWAT Reinforcements at 1:00 || Night (20:30)
+|-
+| [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''Simultaneous''' (0s) || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
+|-
+| [[ISS International Space Station]] || Juggernaut || '''3,000''' || None (Choice) || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
+|-
+| [[Metro International Airport Terminal B]] || Juggernaut || '''4,000''' (Unpushable) || '''[[SamuraiBlade]]''' || '''All''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || '''Daytime''' (16:30)
+|}
+
+== Shared Map Architecture &amp; Rules ==
+* '''Playable Bounds &amp; Watchdog:''' Every map enforces strict X/Z perimeter walls, invisible 70-stud-high &lt;code&gt;BoundaryClip&lt;/code&gt; barriers, and a sky ceiling at Y = 71. An out-of-bounds watchdog checks every 0.6s and returns any glitched or launched entity back to a safe &lt;code&gt;PatrolNode&lt;/code&gt;.
+* '''Front vs. Rear Windows:''' Exterior side and rear windows carry invisible &lt;code&gt;WindowBlocker&lt;/code&gt; barriers so players cannot vault outside the map perimeter, whereas '''all interior windows and front entrance-side windows are jumpable''' once shattered.
+* '''Permanent Corpses &amp; Blood:''' Eliminated players and bots become permanent physical ragdolls with blood pools for the entire round, clearing only when the next map loads.
+* '''World Pickups:''' Every map features 20 designated &lt;code&gt;PickupSpawns&lt;/code&gt;, 15 of which populate each round with random melee tools, [[Bandage]]s, [[Adrenaline]], [[SmokeCanister]]s, and [[Flashbang]]s.
+
+[[Category:Maps]]
+[[Category:Locations]]
+</text>
+      <sha1>613fxcks1q8zqzdfdu0gjs3cx7fjnph</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>First National Bank</title>
+    <ns>0</ns>
+    <id>1025</id>
+    <revision>
+      <id>2025</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2025</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5079" sha1="4nev4s3ghyr61q9a3n9kkaniauxu2rm" xml:space="preserve">{{Infobox map
+| title = First National Bank
+| internal_name = Bank
+| game_mode = Hide &amp; Seek
+| seeker_hp = 200 (150 Special)
+| forced_weapon = None (Choice)
+| armed_hiders = 1 Random (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Night (21:30)
+| bounds = X: -100..100, Z: -72..104
+}}
+'''First National Bank''' is the opening battleground of '''Bodycam Hide &amp; Seek''', pitting an armed Seeker against 10 Hiders—one of whom secretly carries a [[HiderPistol|Service Pistol]]—inside a neoclassical marble bank complex at night.
+
+== Connected Lore: Metro City Incident #01 ==
+At '''21:30''', silent vault alarms tripped across Metro City's Financial District. An armored transport truck sat idling by the east curb of First National Bank when an unidentified gunman breached the grand double-glass front doors. With Metro PD Precinct 09 stretched thin by simultaneous citywide alerts, dispatchers put a '''1:00 perimeter lockdown''' in motion while trapped civilians and an off-duty bank guard scrambled between the Vault, the CCTV Security suite, and the upper U-shaped mezzanine.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide &amp; Seek]] (eligible for 5th-round Special Rounds).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble) choosing [[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]].
+* '''Hiders:''' 10 Hiders (100 HP); '''1 random Hider''' spawns with a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT breaches from the south boulevard at '''1:00''' (4 officers) with 5-officer waves every '''1:00''' thereafter.
+
+== Architecture &amp; Key Landmarks ==
+Built across a 174×118-stud marble floorplan with a 24-stud vaulted ceiling and dual staircases climbing to a connected '''U-shaped Mezzanine''' (Y = 12.6):
+* '''Exterior Plaza &amp; Armored Truck:''' Six neoclassical marble columns front the grand double-glass entrance beneath a gold-trimmed &lt;code&gt;FIRST NATIONAL BANK&lt;/code&gt; pediment. A parked '''armored bank truck''' sits on the east road (X = 46, Z = 86), while four jumpable storefront windows flank the main doors.
+* '''Grand Lobby &amp; Reception:''' Dominated by four massive marble columns, red velvet stanchions, indoor planters, and a central reception desk.
+* '''The Bank Vault (NW):''' Protected by a massive circular steel vault door swung open at an angle, a sliding steel-barred &lt;code&gt;VaultGate&lt;/code&gt;, and a side swing door. Inside lie '''Gold Bar Pallets''', '''Cash Pallets''', and wall-mounted '''Safety Deposit Boxes'''.
+* '''Teller Row &amp; Back Office Hall (Center-North):''' Five teller stations separated by '''reinforced 65 HP breakable teller glass'''—stronger than standard 15 HP windows—leading to a central wooden door into the rear safe-cart corridor.
+* '''Manager's Office &amp; Conference Suite (NE):''' Executive wooden desk, bookshelf, corner floor safe, and a 12-stud conference table with two breakable interior windows overlooking the lobby.
+* '''Security CCTV Room (SW, Ground):''' Tucked beneath the West Mezzanine; houses glowing green-LED server racks, twin operator desks, and a live camera monitor display (&lt;code&gt;CAM 01: LOBBY • CAM 02: VAULT • CAM 03: TELLER • CAM 04: STREET&lt;/code&gt;).
+* '''Restrooms (SE, Ground):''' Three partitioned stalls with swinging doors and a marble sink counter directly beneath the East Mezzanine.
+* '''U-Shaped Mezzanine (Upper Floor, Y = 12.6):''' Reached via '''dual smooth marble staircases''' (X = ±38.5) with open undersides. A 86-stud '''Mezzanine Bridge''' connects the West Breakroom (stocked with twin vending machines and crate stacks) to the East Storage Lounge, bordered by breakable glass railings.
+
+== Tactical Strategies ==
+
+=== For Hiders ===
+* '''Use the Mezzanine Loop:''' Because both staircases climb from the center lobby and connect across the south Mezzanine Bridge, you can constantly rotate above the Seeker, shatter a glass railing to drop down behind them, and slip into Security or Restrooms.
+* '''Play the Armed Card Late:''' If you are the single armed Hider, avoid firing wild shots during the first 30 seconds. Wait until the Seeker commits to inspecting the Vault's deposit boxes or climbs a staircase, then ambush with &lt;code&gt;[G]&lt;/code&gt; Push or 48-damage [[HiderPistol]] headshots.
+* '''Reinforced Teller Glass:''' Teller windows have '''65 HP''' instead of 15 HP—you cannot sprint straight through them, so use them as partial bullet shields before a [[Crowbar]] or gunfire shatters them.
+
+=== For Seekers ===
+* '''Clear Under the Mezzanine Early:''' Security CCTV (SW) and Restroom Stalls (SE) contain tight corners and multiple hiding spots. Clear them before climbing to the Mezzanine so the armed Hider doesn't shoot you in the back on the stairs.
+* '''Watch the 1:00 Boulevard Breach:''' Police SWAT spawns along the south road and armored truck; hold an elevated angle from the Mezzanine Bridge or smash a front storefront window to intercept officers as they enter the columns.
+
+[[Category:Maps]]
+[[Category:Hide and Seek Maps]]
+</text>
+      <sha1>4nev4s3ghyr61q9a3n9kkaniauxu2rm</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Metro PD Precinct 09</title>
+    <ns>0</ns>
+    <id>1026</id>
+    <revision>
+      <id>2026</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2026</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4241" sha1="e20lmhhixa3esi9ez0f612xquowskou" xml:space="preserve">{{Infobox map
+| title = Metro PD — Precinct 09
+| internal_name = PolicePrecinct
+| game_mode = Juggernaut
+| seeker_hp = 750
+| forced_weapon = AK-47 Rifle (Locked)
+| armed_hiders = All (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Night (22:00)
+| bounds = X: -102..102, Z: -74..106
+}}
+'''Metro PD — Precinct 09''' is the flagship urban '''Juggernaut''' map, pitting a '''750 HP AK-47 Juggernaut''' against an entire precinct of '''10 armed Hiders''' carrying [[HiderPistol|Service Pistols]] before external SWAT backup arrives at 1:00.
+
+== Connected Lore: Metro City Incident #02 ==
+Thirty minutes after the First National Bank breach ('''22:00'''), an armored intruder bypassed the metal detectors of '''Metro PD Precinct 09''', looted a confiscated 7.62mm [[AK47]] from the basement evidence cage, and sealed the sally port. Desk sergeants, detectives, and off-duty officers drew their 9mm service pistols across the Detective Bullpen and Holding Cell Block while calling in an emergency citywide SWAT response.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (no Special Round mutators trigger here).
+* '''Juggernaut:''' 1 armored Seeker with '''750 HP''' and weapon '''locked to [[AK47]]''' (plus universal [[Fists]]).
+* '''Defenders (Hiders):''' All 10 Hiders spawn with '''100 HP''' and a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT cruisers deploy additional [[M4A1]]/[[AK47]] officers at '''1:00''' and every '''1:00''' thereafter.
+
+== Architecture &amp; Key Landmarks ==
+A sprawling 178×122-stud single-story brick stationhouse flanked by an open patrol garage:
+* '''Front Plaza &amp; Cruisers:''' Marked by the glowing blue &lt;code&gt;METRO PD // PRECINCT 09&lt;/code&gt; fascia sign, twin parked patrol cruisers, and two jumpable front brick-facade windows.
+* '''Front Intake Lobby (South Center):''' Features a metal detector archway, waiting benches, vending machine, and a '''65 HP bulletproof intake window''' overlooking the bullpen.
+* '''Detective Bullpen (Center):''' Six workstation desks with destructible PCs, filing cabinets, and a corkboard marked &lt;code&gt;CASE #409: OPEN — SUSPECTS • TIMELINE • EVIDENCE&lt;/code&gt;.
+* '''Holding Cell Block (NW):''' Four self-contained jail cells, each sealed by an interactive '''steel-barred sliding cell gate''' (&lt;code&gt;CellDoor_1&lt;/code&gt;–&lt;code&gt;4&lt;/code&gt;) and furnished with metal bunks.
+* '''Armory &amp; Locker Room (SW):''' Three long banks of blue police lockers and stacked wooden supply crates.
+* '''Interrogation, Observation &amp; Briefing Suite (North):''' Separated from Interrogation by a '''breakable 15 HP one-way mirror''' (&lt;code&gt;OneWayMirrorGlass&lt;/code&gt;) so fighters can shatter the glass between rooms and flank through the Chief's briefing podium.
+* '''Garage / Sally Port &amp; Evidence Room (East):''' Features an open 22-stud roll-up garage bay facing the street, a parked patrol cruiser inside the bay, a red mechanic tool chest, and an Evidence storage room with lockers and crates.
+
+== Tactical Strategies ==
+
+=== For the Juggernaut (750 HP) ===
+* '''Never Fight 10 Pistols in the Open:''' Ten [[HiderPistol]]s firing simultaneously deal 240 body DPS (480 headshot DPS)—they can shred 750 HP in under 3 seconds if you stand in the middle of the Bullpen.
+* '''Slice the Pie With AK-47 Headshots:''' Your [[AK47]] deals '''68 headshot damage''' (plus 34 body), dropping any 100 HP defender in 2 hits. Lean around cell-block doors with &lt;code&gt;Q&lt;/code&gt;/&lt;code&gt;E&lt;/code&gt; and fight one angle at a time.
+* '''Watch the Sally Port Flank:''' When SWAT arrives at 1:00, officers often push straight through the open East Garage roll-up bay while defenders shoot through the broken Observation mirror.
+
+=== For Armed Hiders ===
+* '''Crossfire From Separate Rooms:''' Split squads between the North Briefing Room, the Armory lockers, and the Holding Cell doors so the Juggernaut cannot watch every doorway at once.
+* '''Shatter the One-Way Mirror:''' Shoot out the Interrogation one-way mirror early to open an unexpected firing line into the north flank, or hide inside a closed sliding jail cell and ambush as the Juggernaut passes.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]
+</text>
+      <sha1>e20lmhhixa3esi9ez0f612xquowskou</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>St. Mercy General Hospital</title>
+    <ns>0</ns>
+    <id>1027</id>
+    <revision>
+      <id>2027</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2027</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4471" sha1="3bejkthwqkhtb9687485ress2illq1d" xml:space="preserve">{{Infobox map
+| title = St. Mercy General Hospital
+| internal_name = Hospital
+| game_mode = Hide &amp; Seek
+| seeker_hp = 200 (150 Special)
+| forced_weapon = None (Choice)
+| armed_hiders = 0 (Unarmed)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Night (23:00)
+| bounds = X: -106..106, Z: -76..108
+}}
+'''St. Mercy General Hospital''' is the purest survival-horror map in '''Bodycam Hide &amp; Seek''': '''none of the 10 Hiders spawn with a firearm''', forcing civilians to rely on stealth, locked doors, [[Bandage|medical supplies]], [[SmokeCanister|smoke]], [[Flashbang|flashbangs]], and melee pickups until Metro SWAT arrives.
+
+== Connected Lore: Metro City Incident #03 ==
+By '''23:00''', wounded witnesses from the Bank and Precinct 09 chaos were rushed to '''St. Mercy General Hospital'''. Before Metro PD could secure the ambulance canopy, an armed infiltrator slipped past the Emergency Triage desk. With hospital security disarmed and the MRI wing running on cold cyan emergency lamps, patients and staff scattered through the darkened Patient Wards, the Operating Theater, and the chilling Morgue below.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide &amp; Seek]] (eligible for 5th-round Special Rounds, including terrifying '''Lights Out''' blackouts).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble).
+* '''Hiders:''' 10 unarmed Hiders (100 HP) starting with only [[Fists]] and [[Phone]]. Scavenged world pickups ([[BoxCutter]], [[Crowbar]], [[Baton]], [[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]])—and firearms dropped by dead Seekers or SWAT officers—are the only weapons available.
+* '''Police:''' Metro SWAT arrives at '''1:00''' with waves every '''1:00'''.
+
+== Architecture &amp; Key Landmarks ==
+A 186×126-stud clinical complex organized around a bright cross-shaped main corridor (&lt;code&gt;CorridorGuide&lt;/code&gt;):
+* '''Ambulance Canopy &amp; ER Lobby (South):''' Covered emergency entrance bearing the red &lt;code&gt;EMERGENCY // ST. MERCY&lt;/code&gt; sign, an ambulance parked curbside, jumpable front ER windows, a central Triage desk, and waiting benches.
+* '''West Patient Ward (NW):''' Three fully walled patient rooms (&lt;code&gt;PatientDoor_1&lt;/code&gt;–&lt;code&gt;3&lt;/code&gt;), each equipped with a breakable observation window, medical bed, privacy curtain, and glowing green heart-rate monitor.
+* '''The Morgue (SW):''' Accessible via twin double steel doors from both the West Ward and ER Lobby. Dimly lit in cold teal light, lined with steel morgue body-drawers, two gurneys, and supply crates.
+* '''Radiology / MRI Suite (North Center):''' Features a glowing blue circular '''MRI Scanner Ring''', sliding patient table, control booth, and breakable observation window.
+* '''Operating Theater (NE):''' Entered via double doors from the north hall or cafeteria; showcases a bright surgical ring lamp suspended over the operating table, anesthesia cart, scrub sink, and observation gallery window.
+* '''Pharmacy &amp; Cafeteria (SE):''' Includes a '''35 HP reinforced Pharmacy pickup window''', wall locker banks, twin vending machines, and four café tables.
+
+== Tactical Strategies ==
+
+=== For Hiders ===
+* '''Scavenge During the 25s Head Start:''' Because nobody starts with a gun, sprint immediately to Triage, Café tables, or Patient beds to grab a [[Crowbar]], [[BoxCutter]], [[Baton]], [[Adrenaline]], or [[Flashbang]].
+* '''Loop the Patient Rooms &amp; Morgue:''' Every wing connects in a loop. Close doors behind you with &lt;code&gt;[F]&lt;/code&gt;—if the Seeker opens one, use &lt;code&gt;[G]&lt;/code&gt; Tactical Push to ragdoll them for 1.65s or stun them with a Flashbang and loop through the Morgue double doors.
+* '''Loot Fallen SWAT Officers:''' Once Police arrive at 1:00, any officer killed by the Seeker drops their [[M4A1]] or [[AK47]] on the floor (glowing cyan). Press &lt;code&gt;[F]&lt;/code&gt; to arm yourself and turn the tables!
+
+=== For Seekers ===
+* '''Aggressive Push Before 1:00:''' Hiders cannot shoot back during the opening minute. Use high-mobility weapons like the [[Glock19]] or [[Uzi]] to sweep the 3 Patient Rooms and Morgue quickly before SWAT rifles enter play.
+* '''Watch Your Back Around Doors:''' Unarmed Hiders love ambushing around MRI and Morgue doorways with &lt;code&gt;[G]&lt;/code&gt; shoves and [[BoxCutter]] bleeds—bash closed doors open with &lt;code&gt;[G]&lt;/code&gt; instead of walking slowly through them.
+
+[[Category:Maps]]
+[[Category:Hide and Seek Maps]]
+</text>
+      <sha1>3bejkthwqkhtb9687485ress2illq1d</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Horizon Tower High Rise</title>
+    <ns>0</ns>
+    <id>1028</id>
+    <revision>
+      <id>2028</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2028</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4300" sha1="pptvv8q23dwzddo5ucaky2dj1u4qpb1" xml:space="preserve">{{Infobox map
+| title = Horizon Tower — 88F Penthouse &amp; Skydeck
+| internal_name = HighRise
+| game_mode = Hide &amp; Seek
+| seeker_hp = 200 (150 Special)
+| forced_weapon = None (Choice)
+| armed_hiders = 1 Random (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Daytime (14:12)
+| bounds = X: -104..104, Z: -72..106
+}}
+'''Horizon Tower — 88F Penthouse &amp; Skydeck''' elevates the hunt 88 stories above Metro City in broad '''daylight (14:12)''', featuring a full 360-degree glass skyline, an open-air rooftop helipad with a perched SWAT helicopter, and a two-story luxury penthouse wrapped around a solid central elevator core.
+
+== Connected Lore: Metro City Incident #04 ==
+The following afternoon ('''14:12'''), the Metro City crisis reached the corporate crown jewel of '''Horizon Corp'''—the 88th-floor penthouse of Horizon Tower. Suspected of financing the black-market arms shipments behind the Bank and Precinct 09 raids, Horizon executives sealed the elevator shafts just as a lone operative infiltrated the Skydeck. With '''METRO AIR-1''' touching down on the rooftop helipad, one concealed bodyguard armed with a [[HiderPistol|Service Pistol]] stood between the executive staff and elimination.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide &amp; Seek]] (eligible for 5th-round Special Rounds).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble).
+* '''Hiders:''' 10 Hiders (100 HP); '''1 random Hider''' receives a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT deploys onto the open-air 88F Skydeck and helipad at '''1:00''' (+1:00 waves).
+
+== Architecture &amp; Key Landmarks ==
+A bright, multi-level 178×116-stud penthouse overlooking a 360-degree procedural glass skyline:
+* '''88F Rooftop Skydeck (South Exterior):''' An open wood-and-slate terrace featuring a central '''Helipad''' occupied by the '''METRO AIR-1 SWAT Helicopter''', a '''West Terrace Infinity Pool''' with loungers and planters, and an '''East Terrace Pergola Sky-Bar'''. Two double-glass entrances and three jumpable curtain-wall windows connect the Skydeck to the interior.
+* '''Central Elevator Core (Center):''' A solid 36×32-stud marble shaft displaying glowing &lt;code&gt;FLOOR 88 • SKYDECK&lt;/code&gt; plaques and sealed gold elevator doors, dividing the penthouse into continuous wrap-around flanks.
+* '''Grand Piano Cocktail Lounge (SW):''' Features a glossy black grand piano, marble cocktail bar, glowing fireplace, and plush sofas.
+* '''Master Penthouse Bedroom &amp; Spa (NW):''' King bed, walk-in closet island, and glowing blue marble spa tub behind double-access walls.
+* '''Architecture Studio &amp; Glass Meeting Pods (East):''' Houses a miniature glass skyscraper scale model table plus '''Glass Meeting Pod A''' (north) and '''Glass Meeting Pod B''' (east), wrapped in breakable interior glass.
+* '''North Sky-Loft &amp; East Gallery (Upper Floor, Y = 12.6):''' Reached via twin sloped-beam marble staircases (X = -38 and +44) with open undersides. Features a '''Billiards Pool Table''', a wide-screen '''Home Theater''', vending machine, crates, and shatterable glass atrium railings beneath a huge central glass skylight.
+
+== Tactical Strategies ==
+
+=== For Hiders ===
+* '''Daylight Visibility Cuts Both Ways:''' Unlike night maps, Horizon Tower is brightly lit—dark corners won't hide you in plain sight. Stay behind solid furniture (King Bed, Cocktail Bar, Closet Island, Central Elevator Core) or inside the two Glass Meeting Pods.
+* '''High-Ground Verticality:''' The North Sky-Loft and East Gallery let you watch both sides of the Central Elevator Core. If the Seeker climbs one staircase, shatter the atrium glass railing and drop down into the Architecture Studio or Cocktail Lounge.
+
+=== For Seekers ===
+* '''Sweep the Skydeck First:''' Don't sprint straight inside without checking behind the Infinity Pool planters, Pergola Sky-Bar counter, and METRO AIR-1 helicopter fuselage—clever Hiders love hiding outdoors right behind your spawn!
+* '''Use Long-Range Optics:''' Bright daylight and wide sightlines across the Skydeck and Billiards Loft favor the [[M4A1]] or [[AK47]]'s tight ADS spread over the close-range [[Uzi]].
+
+[[Category:Maps]]
+[[Category:Hide and Seek Maps]]
+</text>
+      <sha1>pptvv8q23dwzddo5ucaky2dj1u4qpb1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>MegaMart Abandoned Superstore</title>
+    <ns>0</ns>
+    <id>1029</id>
+    <revision>
+      <id>2029</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2029</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4483" sha1="idro6m8i7jymlfv6t7w8n0b6jxys8d4" xml:space="preserve">{{Infobox map
+| title = MegaMart — Abandoned Superstore
+| internal_name = Superstore
+| game_mode = Juggernaut Raid
+| seeker_hp = 3,500
+| forced_weapon = M249 Machine Gun (Locked)
+| armed_hiders = 10 SWAT Defenders (M4A1 / AK-47)
+| hiding_phase = 0s (Simultaneous Spawn)
+| police_arrival = 1:00 (+1:00 SWAT Reinforcements)
+| time_of_day = Night (20:30)
+| bounds = X: -110..110, Z: -78..112
+}}
+'''MegaMart — Abandoned Superstore''' is an all-out '''Juggernaut Raid''' with '''zero hiding delay''': a '''3,500 HP Juggernaut''' armed with a belt-fed [[M249]] machine gun spawns simultaneously at the front parking lot against '''10 heavily armed SWAT Defenders''' wielding [[M4A1]]s and [[AK47]]s inside the store.
+
+== Connected Lore: Metro City Incident #05 ==
+Following the Horizon Tower sweep, intelligence traced the stolen heavy weapons cache to the shuttered '''MegaMart Superstore''' on Metro City's industrial outskirts. At '''20:30''', an armored SWAT strike team secured the interior aisles—only for a heavily plated Juggernaut carrying a vehicle-mounted [[M249]] to breach straight out of the rain-slicked parking lot before the outer cordon could lock down.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (&lt;code&gt;isSwatRaid = true&lt;/code&gt;, &lt;code&gt;simultaneousSpawn = true&lt;/code&gt;).
+* '''Instant Combat:''' The 25s Hiding phase is completely skipped; Police beacons activate immediately as the raid begins.
+* '''Juggernaut:''' 1 Seeker with '''3,500 HP''' and locked weapon '''[[M249]]''' (plus [[Fists]]).
+* '''SWAT Defenders:''' All 10 Hider slots spawn directly as '''Police SWAT''' (100 HP each, equipped with [[M4A1]] or [[AK47]]). Additional SWAT reinforcement waves arrive every '''1:00''' from the street (up to the 14-officer cap).
+
+== Architecture &amp; Key Landmarks ==
+A massive 190×122-stud abandoned warehouse-retail store with an elevated steel catwalk:
+* '''Parking Lot &amp; Twin Breached Entrances (South):''' Features an armored SWAT truck and patrol cruiser outside, weathered orange &lt;code&gt;MEGAMART // ABANDONED SUPERSTORE&lt;/code&gt; fascia, twin double-glass entrances (X = ±32), and three jumpable storefront windows.
+* '''Six Checkout Lanes (South Interior):''' Six conveyor-belt checkout counters, each topped with a destructible POS computer monitor.
+* '''Four Warehouse Shelf Aisles (Center):''' Heavy steel racking (X = -44, -15, +15, +44) stocked with merchandise boxes and destructible wooden crates that break sightlines across the store floor.
+* '''Pharmacy &amp; Customer Service (West Wing):''' Partitioned medical wing with a breakable pickup window, desk, twin vending machines, and crate stacks.
+* '''Electronics &amp; Security (East Wing):''' Dark slate flooring, wide display screens, security desk, and crate cover.
+* '''North Warehouse Stockroom &amp; Loading Docks (North):''' Separated by a 12.2-stud concrete wall with twin double steel doors and three roll-up loading dock doors.
+* '''Upper Steel Catwalk &amp; Manager's Overlook (Y = 12.6):''' Twin diamond-plate staircases (X = ±52) climb to a 184-stud elevated catwalk spanning the entire north wall behind breakable glass railings, complete with the Manager's central overlook desk.
+
+== Tactical Strategies ==
+
+=== For the Juggernaut (3,500 HP) ===
+* '''Control Your Angles Against SWAT Rifles:''' Ten M4A1s and AK-47s have massive combined DPS. Do not stand exposed in the center parking lot—breach through one wing (Pharmacy or Electronics) and clear aisles systematically using your 100-round [[M249]] belt.
+* '''Never Reload in Sightlines:''' The M249 takes '''3.4 seconds''' to reload and slows you by &lt;code&gt;-3.8&lt;/code&gt;. Retreat behind a solid Warehouse Shelf Aisle or inside the North Stockroom before hitting &lt;code&gt;R&lt;/code&gt;, or swap briefly to [[Fists]] to reposition faster.
+* '''Clear the Catwalk Early:''' SWAT defenders firing down from the North Steel Catwalk have clear headshots on you; sweep the glass catwalk railings early or push up one of the X = ±52 stairs.
+
+=== For SWAT Defenders ===
+* '''Focus Fire &amp; Hold High Ground:''' Spread across the North Catwalk and the West/East wing doorways so the Juggernaut cannot suppress everyone with one burst. Aim for the head (52–68 dmg) to burn through 3,500 HP before the 1:00 reinforcement wave.
+* '''Shatter Checkout &amp; Aisle Cover:''' Don't bunch up behind one checkout lane—the M249's 833 RPM shreds single clusters rapidly.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]
+</text>
+      <sha1>idro6m8i7jymlfv6t7w8n0b6jxys8d4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Oakridge Estates Neighborhood</title>
+    <ns>0</ns>
+    <id>1030</id>
+    <revision>
+      <id>2030</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2030</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4126" sha1="d8qrctpjd740w1u6o13jlxg6lm7x5o4" xml:space="preserve">{{Infobox map
+| title = Oakridge Estates — Neighborhood
+| internal_name = Neighborhood
+| game_mode = Team War (6v6)
+| seeker_hp = N/A (100 HP All Fighters)
+| forced_weapon = Glock 19 (Both Teams)
+| armed_hiders = 6 Red Team vs 6 Blue Team
+| hiding_phase = 0s (Simultaneous Spawn)
+| police_arrival = 1:00 (+1:00 SWAT Intervention)
+| time_of_day = Daytime Dusk (18:12)
+| bounds = X: -108..108, Z: -76..110
+}}
+'''Oakridge Estates — Neighborhood''' switches the formula entirely to '''Team War''': a symmetrical '''6v6''' suburban pistol firefight between '''Red Team''' and '''Blue Team'''—until '''Metro PD SWAT''' arrives at the '''1:00''' mark to wipe out '''both''' factions.
+
+== Connected Lore: Metro City Incident #06 ==
+As evening fell over Metro City at '''18:12''', armed street syndicates—Red Squad on the west block and Blue Squad on the east block—turned the quiet cul-de-sac of '''Oakridge Estates''' into an open warzone over intercepted contraband. With automatic rifles locked down across the city, both factions fought block-to-block with 9mm [[Glock19]]s under a strict deadline: finish the turf war in 60 seconds, or face Metro SWAT rolling up the street to eliminate everyone on both sides.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (&lt;code&gt;simultaneousSpawn = true&lt;/code&gt;, no Special Round mutators).
+* '''Teams:''' '''6 Red Team''' vs '''6 Blue Team''' (&lt;code&gt;TEAM_WAR_PER_TEAM = 6&lt;/code&gt;), each fighter at '''100 HP''' wielding a [[Glock19]] (plus [[Fists]]).
+* '''1:00 Police Wipeout Rule:''' At '''1:00''' (and every '''1:00''' thereafter), Metro SWAT officers (100 HP, [[M4A1]] / [[AK47]]) breach from the south cross-street and are hostile to '''both Red and Blue'''.
+* '''Victory Conditions:'''
+** Eliminate all 6 rivals before 1:00 for an immediate team win.
+** If Police arrive, a team must wipe out both the remaining rival team '''and''' all living Police officers to win—otherwise Police win (either by wiping both teams or at the 6:00 lockdown timer).
+
+== Architecture &amp; Key Landmarks ==
+A symmetrical suburban neighborhood split down the middle by an asphalt residential street (X = -14..14):
+* '''Central Street &amp; Median Planter:''' Features a brick &lt;code&gt;OAKRIDGE ESTATES&lt;/code&gt; neighborhood sign, brick-clad mailboxes, streetlamps, and a central hedged brick median planter providing street-level cover.
+* '''House 1 — NW 2-Story Colonial (Red HQ):''' Coral-red clapboard colonial house with a second-story loft (Y = 12.6) overlooking the back yard, sloped wooden staircase, sofa, and desks.
+* '''House 2 — SW 1-Story Ranch (Red Forward):''' Brick ranch facing the street with front/side swinging doors, jumpable bay windows, vending machine, and crate stacks.
+* '''House 3 — NE 2-Story Modern (Blue HQ):''' Blue-grey modern two-story home mirroring House 1, complete with a marble second-story loft, steel staircase, and breakable glass balcony rails.
+* '''House 4 — SE 1-Story Brick (Blue Forward):''' Slate-and-brick single-story house mirroring House 2, anchoring Blue Team's south flank.
+* '''South Cross-Street:''' Twin parked Metro PD cruisers guard the perimeter where Police SWAT waves breach at 1:00.
+
+== Tactical Strategies ==
+
+=== Pre-1:00 (Speed Pistol War) ===
+* '''Headshots Win the Race:''' With [[Glock19]]s dealing '''56 headshot damage''' against 100 HP targets, two crisp headshots drop any enemy in 0.15s. Use &lt;code&gt;Q&lt;/code&gt;/&lt;code&gt;E&lt;/code&gt; leans around house front doors and jumpable living-room windows.
+* '''Cross Through the Yards:''' Don't sprint blindly down the center asphalt street—flank between the 2-story HQ and 1-story Forward house using the side driveways and side doors to pinch opponents.
+
+=== Post-1:00 (Surviving SWAT) ===
+* '''Retreat Inside Two-Story Houses:''' Once SWAT arrives with full-auto M4A1s and AK-47s, open street fights become lethal. Hold the second-floor lofts of House 1 or House 3, force officers to climb the narrow staircases, and loot dropped SWAT rifles (&lt;code&gt;[F]&lt;/code&gt;) to outgun the remaining rivals!
+
+[[Category:Maps]]
+[[Category:Team War Maps]]
+</text>
+      <sha1>d8qrctpjd740w1u6o13jlxg6lm7x5o4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>ISS International Space Station</title>
+    <ns>0</ns>
+    <id>1031</id>
+    <revision>
+      <id>2031</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2031</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5146" sha1="tpv1vbprdmfbo5ky8402e02hopvijxd" xml:space="preserve">{{Infobox map
+| title = ISS — International Space Station
+| internal_name = ISS
+| game_mode = Juggernaut (Orbital Escape)
+| seeker_hp = 3,000
+| forced_weapon = None (Choice)
+| armed_hiders = All (Laser AR-15)
+| hiding_phase = 25s
+| police_arrival = No Police • 1:00 Escape Pods
+| time_of_day = Orbit Midnight (00:00)
+| bounds = X: -108..108, Z: -76..110
+}}
+'''ISS — International Space Station''' launches the conflict into low Earth orbit: a '''3,000 HP Juggernaut''' boards from the EVA docking apron against '''10 orbital defenders''' wielding [[LaserAR15|Laser AR-15]] plasma carbines. With '''no Police SWAT reinforcements''' ever arriving in space, Hiders must hold out for '''1:00''' until the '''North Escape Pods''' unlock.
+
+== Connected Lore: Metro City Incident #07 (Orbital Extension) ==
+After Horizon Corp's terrestrial servers were seized during the 88F penthouse raid, an emergency encrypted uplink triggered aboard Horizon's partnered orbital laboratory on the '''International Space Station'''. At orbital midnight ('''00:00'''), an unauthorized armored operative EVA-walked onto the south docking deck outside the moored Crew Capsule. Cut off from Metro PD jurisdiction 400 kilometers above Earth, the station crew unlocked their [[LaserAR15]] plasma armory and initiated the 60-second spin-up sequence for the three northern Escape Pods.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (&lt;code&gt;isISS = true&lt;/code&gt;, &lt;code&gt;noPolice = true&lt;/code&gt;).
+* '''Juggernaut:''' 1 Seeker with '''3,000 HP''' and free choice of Seeker weapon ([[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]]).
+* '''Hiders (ISS Defenders):''' All 10 Hiders spawn with '''100 HP''' and an orbital [[LaserAR15]].
+* '''No Police / 1:00 Escape Pods:''' Police never spawn. Instead, at '''1:00''' (&lt;code&gt;ISS_ESCAPE_POD_TIME = 60&lt;/code&gt;), the three '''Escape Pod Airlocks''' in the North Escape Tunnel activate (beacons turn green, &lt;code&gt;[F]&lt;/code&gt; prompt enables). Any single living Hider entering/triggering a pod immediately wins the round ('''HIDERS ESCAPED ORBIT!''') and earns '''+150 XP'''.
+
+== Architecture &amp; Key Landmarks ==
+A single-level (Y = 0.4), claustrophobic network of pressurized modular orbital tunnels surrounded by open space:
+* '''South EVA Docking Deck (Exterior):''' Open diamond-plate spacewalk apron lined with glowing cyan docking alignment strips, titanium EVA guardrails, orbital truss floodlights, and a scenic '''moored Crew Capsule''' off the starboard edge. Three double-glass airlock doors connect the deck to the station interior.
+* '''Exterior Orbital Arrays &amp; Earth Horizon:''' Giant twin golden-glass '''Solar Array Wings''' and trusses flank the port and starboard hull, a '''Canadarm Boom''' extends off the northeast hull, and the glowing blue curve of '''Earth''' illuminates the north Cupola viewports.
+* '''Pressurized Hull Cores &amp; Ribbed Tunnels:''' Eight solid padded NASA module cores (&lt;code&gt;HullCoreSW1/2&lt;/code&gt;, &lt;code&gt;SE1/2&lt;/code&gt;, &lt;code&gt;NW1/2&lt;/code&gt;, &lt;code&gt;NE1/2&lt;/code&gt;) carve the station into interlocking ribbed corridors with 13.4-stud low pressurized ceilings.
+* '''Unity Hub (Center, Z = 3):''' Central diamond-plate intersection flanked by interactive double airlock bulkheads (&lt;code&gt;UnityDoorW&lt;/code&gt; / &lt;code&gt;UnityDoorE&lt;/code&gt;).
+* '''Destiny, Columbus &amp; Kibo Corridors:''' Lab tunnel wings stocked with white payload consoles, dispensers, and crate stacks, separated by bulkhead airlock doors leading north.
+* '''North Escape Tunnel &amp; 3 Escape Pods (Z = -50):''' Stretches beneath the three north '''Cupola Earth Viewports''' and a glowing sign reading &lt;code&gt;▲ ESCAPE POD BAY — NORTH ▲&lt;/code&gt;. Houses '''&lt;code&gt;Pod_1&lt;/code&gt;''' (West, X = -78), '''&lt;code&gt;Pod_2&lt;/code&gt;''' (Center, X = 0), and '''&lt;code&gt;Pod_3&lt;/code&gt;''' (East, X = +78)—walkable open airlock pads whose overhead beacons shift from red to bright green at 1:00.
+
+== Tactical Strategies ==
+
+=== For Hiders (ISS Defenders) ===
+* '''Survive Until 1:00, Then Sprint for Any Pod:''' You do not need to drain all 3,000 HP to win—only one Hider needs to reach an active green Escape Pod at 1:00!
+* '''Use the Laser AR-15's Mobility:''' Unlike heavy ballistic rifles, the [[LaserAR15]] lets you sprint-shoot and keeps '''75 max stamina'''. Kite the Juggernaut through the 8 tunnel loops and punish them with 53.2-damage headshots if they chase aggressively.
+* '''Split Across West, Center, and East Pods:''' Because &lt;code&gt;Pod_1&lt;/code&gt;, &lt;code&gt;Pod_2&lt;/code&gt;, and &lt;code&gt;Pod_3&lt;/code&gt; span X = -78 to +78, the Juggernaut cannot guard all three simultaneously.
+
+=== For the Juggernaut (3,000 HP) ===
+* '''Mobility Matters After 1:00:''' Choosing the [[Glock19]] (&lt;code&gt;+3.2&lt;/code&gt; speed) or [[Uzi]] (&lt;code&gt;+2.2&lt;/code&gt; speed) lets you patrol the North Escape Tunnel fast enough to contest all three pods, whereas an [[M4A1]]/[[AK47]] caps your stamina at 50%.
+* '''Hold the North Bulkhead Chokes:''' Before 1:00, push defenders out of the Columbus, Destiny, and Kibo northern doors so nobody is camping right next to the pods when beacons turn green.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]
+</text>
+      <sha1>tpv1vbprdmfbo5ky8402e02hopvijxd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Metro International Airport Terminal B</title>
+    <ns>0</ns>
+    <id>1032</id>
+    <revision>
+      <id>2032</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2032</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5093" sha1="oimoxw8zzcbbsea4ldv7mlxn0a7ygps" xml:space="preserve">{{Infobox map
+| title = Metro International Airport — Terminal B
+| internal_name = Airport
+| game_mode = Juggernaut
+| seeker_hp = 4,000 (Unpushable)
+| forced_weapon = Samurai Blade (Locked)
+| armed_hiders = All (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Daytime (16:30)
+| bounds = X: -110..110, Z: -78..112
+}}
+'''Metro International Airport — Terminal B''' is the towering finale of the map rotation: a '''4,000 HP Unpushable Juggernaut''' locked to the lethal [[SamuraiBlade|Samurai Blade]] katana hunts down '''10 armed Hiders''' (all carrying [[HiderPistol|Service Pistols]]) across a sunlit international concourse before Metro SWAT storms the terminal.
+
+== Connected Lore: Metro City Incident #08 (The Terminal B Lockdown) ==
+At '''16:30''', as Metro PD locked down outbound flights to contain the citywide arms conspiracy, customs agents at '''Terminal B''' discovered an intercepted katana crate opened inside the airside cargo bay. Moments later, an unstoppable juggernaut clad in heavy ballistic plating—immune to crowd-control shoves and moving with terrifying speed—carved through the TSA checkpoint. Ground crews sealed Gates B1 through B4 behind twin parked jetliners while marshals and stranded passengers opened fire across the sunlit Rotunda.
+
+== Mode &amp; Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (no Special Round mutators).
+* '''Juggernaut:''' 1 Seeker with '''4,000 HP''', weapon '''locked to [[SamuraiBlade]]''', and '''&lt;code&gt;unpushableJugg = true&lt;/code&gt;'''—completely immune to &lt;code&gt;[G]&lt;/code&gt; Tactical Push ragdolls and melee knockback!
+* '''Defenders (Hiders):''' All 10 Hiders spawn with '''100 HP''' and a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT breaches from the south departure curb at '''1:00''' (4 officers) with 5-officer waves every '''1:00'''.
+
+== Architecture &amp; Key Landmarks ==
+A grand 190×122-stud sunlit passenger terminal divided into four distinct zones:
+* '''Departure Curb &amp; Front Facade (South):''' Twin parked Metro PD cruisers, three double-glass terminal doors (West, Grand Central, East), jumpable storefront windows, and a &lt;code&gt;METRO INTL AIRPORT • TERMINAL B — GATES B1–B4&lt;/code&gt; marquee.
+* '''Zone 1 — Arrivals &amp; Baggage Claim (South Interior):''' Twin oval '''Baggage Carousels''' (&lt;code&gt;BaggageCarouselW&lt;/code&gt; and &lt;code&gt;BaggageCarouselE&lt;/code&gt;) piled with colorful suitcases, ticketing check-in desks, and an overhead digital '''Departures Board''' (&lt;code&gt;B1 TOKYO • B2 LONDON • B3 NYC • B4 DUBAI&lt;/code&gt;).
+* '''Zone 2 — Central Rotunda, TSA Checkpoint &amp; Shops (Mid):''' Crowned by a '''Hanging Jet Sculpture''' suspended 21 studs overhead above a blue marble rotunda inlay. Four '''TSA X-Ray &amp; Metal Detector Lanes''' span the hall, flanked by a partitioned '''Duty-Free Shop''' (West) and '''Airport Café''' (East), each with swinging doors and breakable interior windows.
+* '''Zone 3 — North Airside Concourse &amp; Twin Parked Jetliners (North):''' Gate desks and waiting benches for '''Gates B1, B2, B3, and B4''', side Jetbridge wings with crate stacks, and panoramic tarmac glass overlooking '''two full-scale commercial jetliners''' parked outside.
+* '''Zone 4 — Central Suspended SkyClub Bridge (Upper Floor, Y = 12.6):''' A 96×24-stud elevated lounge suspended over the Rotunda, climbed via twin unobstructed marble atrium staircases (X = ±38.5). Outfitted with sofas, a lounge desk, a vending machine, and breakable glass balcony railings on all four sides.
+
+== Tactical Strategies ==
+
+=== For the Samurai Juggernaut (4,000 HP) ===
+* '''Abuse Speed &amp; Unpushable Immunity:''' With the Samurai Blade's '''+5.5 walk speed bonus''', you sprint at '''30.5 studs/s''' and cannot be shoved down with &lt;code&gt;[G]&lt;/code&gt;. Close gaps across the Rotunda relentlessly—headshot slashes deal '''120 instant kill damage''', and body slashes deal '''75 + 18 bleed'''.
+* '''Block While Crossing Open Sightlines:''' Hold '''&lt;code&gt;RMB&lt;/code&gt;''' (Deflect Block) whenever climbing the SkyClub stairs or crossing the TSA lanes under heavy pistol/SWAT rifle fire to cut incoming damage by '''60%'''.
+* '''Grab World Pickups:''' Look for [[Bandage]]s (+50 HP) and [[Adrenaline]] (+4.0 speed, infinite stamina) on ticketing desks and SkyClub tables to stay unstoppable.
+
+=== For Armed Hiders &amp; SWAT ===
+* '''Do NOT Try to Shove (&lt;code&gt;[G]&lt;/code&gt;) the Boss:''' &lt;code&gt;unpushableJugg = true&lt;/code&gt; ignores shoves and knockback. Trying to shove puts you inside the katana's deadly '''9.0-stud reach'''!
+* '''Slow &amp; Stun Instead:''' Scavenge a [[Baton|Tactical Baton]] (cuts target speed to 55% for 1.6s), [[Flashbang]] (2.8s AI stun / player whiteout), or [[SmokeCanister]] to break charges.
+* '''SkyClub Crossfire:''' Hold the suspended SkyClub Bridge and Gates B1–B4 concourse at range—force the Juggernaut to burn stamina climbing stairs while multiple players land 48-damage [[HiderPistol]] headshots and SWAT adds 52–68 damage rifle headshots at 1:00.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]
+</text>
+      <sha1>oimoxw8zzcbbsea4ldv7mlxn0a7ygps</sha1>
+    </revision>
+  </page>
+</mediawiki>

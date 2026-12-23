@@ -1,0 +1,46 @@
+{{Infobox map
+| title = MegaMart — Abandoned Superstore
+| internal_name = Superstore
+| game_mode = Juggernaut Raid
+| seeker_hp = 3,500
+| forced_weapon = M249 Machine Gun (Locked)
+| armed_hiders = 10 SWAT Defenders (M4A1 / AK-47)
+| hiding_phase = 0s (Simultaneous Spawn)
+| police_arrival = 1:00 (+1:00 SWAT Reinforcements)
+| time_of_day = Night (20:30)
+| bounds = X: -110..110, Z: -78..112
+}}
+'''MegaMart — Abandoned Superstore''' is an all-out '''Juggernaut Raid''' with '''zero hiding delay''': a '''3,500 HP Juggernaut''' armed with a belt-fed [[M249]] machine gun spawns simultaneously at the front parking lot against '''10 heavily armed SWAT Defenders''' wielding [[M4A1]]s and [[AK47]]s inside the store.
+
+== Connected Lore: Metro City Incident #05 ==
+Following the Horizon Tower sweep, intelligence traced the stolen heavy weapons cache to the shuttered '''MegaMart Superstore''' on Metro City's industrial outskirts. At '''20:30''', an armored SWAT strike team secured the interior aisles—only for a heavily plated Juggernaut carrying a vehicle-mounted [[M249]] to breach straight out of the rain-slicked parking lot before the outer cordon could lock down.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (<code>isSwatRaid = true</code>, <code>simultaneousSpawn = true</code>).
+* '''Instant Combat:''' The 25s Hiding phase is completely skipped; Police beacons activate immediately as the raid begins.
+* '''Juggernaut:''' 1 Seeker with '''3,500 HP''' and locked weapon '''[[M249]]''' (plus [[Fists]]).
+* '''SWAT Defenders:''' All 10 Hider slots spawn directly as '''Police SWAT''' (100 HP each, equipped with [[M4A1]] or [[AK47]]). Additional SWAT reinforcement waves arrive every '''1:00''' from the street (up to the 14-officer cap).
+
+== Architecture & Key Landmarks ==
+A massive 190×122-stud abandoned warehouse-retail store with an elevated steel catwalk:
+* '''Parking Lot & Twin Breached Entrances (South):''' Features an armored SWAT truck and patrol cruiser outside, weathered orange <code>MEGAMART // ABANDONED SUPERSTORE</code> fascia, twin double-glass entrances (X = ±32), and three jumpable storefront windows.
+* '''Six Checkout Lanes (South Interior):''' Six conveyor-belt checkout counters, each topped with a destructible POS computer monitor.
+* '''Four Warehouse Shelf Aisles (Center):''' Heavy steel racking (X = -44, -15, +15, +44) stocked with merchandise boxes and destructible wooden crates that break sightlines across the store floor.
+* '''Pharmacy & Customer Service (West Wing):''' Partitioned medical wing with a breakable pickup window, desk, twin vending machines, and crate stacks.
+* '''Electronics & Security (East Wing):''' Dark slate flooring, wide display screens, security desk, and crate cover.
+* '''North Warehouse Stockroom & Loading Docks (North):''' Separated by a 12.2-stud concrete wall with twin double steel doors and three roll-up loading dock doors.
+* '''Upper Steel Catwalk & Manager's Overlook (Y = 12.6):''' Twin diamond-plate staircases (X = ±52) climb to a 184-stud elevated catwalk spanning the entire north wall behind breakable glass railings, complete with the Manager's central overlook desk.
+
+== Tactical Strategies ==
+
+=== For the Juggernaut (3,500 HP) ===
+* '''Control Your Angles Against SWAT Rifles:''' Ten M4A1s and AK-47s have massive combined DPS. Do not stand exposed in the center parking lot—breach through one wing (Pharmacy or Electronics) and clear aisles systematically using your 100-round [[M249]] belt.
+* '''Never Reload in Sightlines:''' The M249 takes '''3.4 seconds''' to reload and slows you by <code>-3.8</code>. Retreat behind a solid Warehouse Shelf Aisle or inside the North Stockroom before hitting <code>R</code>, or swap briefly to [[Fists]] to reposition faster.
+* '''Clear the Catwalk Early:''' SWAT defenders firing down from the North Steel Catwalk have clear headshots on you; sweep the glass catwalk railings early or push up one of the X = ±52 stairs.
+
+=== For SWAT Defenders ===
+* '''Focus Fire & Hold High Ground:''' Spread across the North Catwalk and the West/East wing doorways so the Juggernaut cannot suppress everyone with one burst. Aim for the head (52–68 dmg) to burn through 3,500 HP before the 1:00 reinforcement wave.
+* '''Shatter Checkout & Aisle Cover:''' Don't bunch up behind one checkout lane—the M249's 833 RPM shreds single clusters rapidly.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]

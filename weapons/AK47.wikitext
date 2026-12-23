@@ -1,0 +1,43 @@
+{{Infobox weapon
+| title = AK-47 Rifle
+| internal_name = AK47
+| subtitle = 7.62mm Full-Auto • Heavy Hit
+| kind = Firearm (Assault Rifle)
+| mode = Full-Auto
+| damage = 34
+| headshot_mult = 2.0× (68 HS)
+| fire_rate = 0.105s (~571 RPM)
+| mag_size = 30
+| reload_time = 2.5s
+| equip_time = 0.85s
+| range = 330 studs
+| hip_spread = 2.1°
+| ads_spread = 0.55°
+| recoil_pitch = 2.1
+| recoil_yaw = 0.8
+| walk_speed = -3.4
+| stamina_cap = 50% (No Sprint-Shoot)
+| stat_damage = 90
+| stat_rate = 70
+| stat_mobility = 64
+| availability = Free Seeker Loadout; Forced on Precinct 09 Juggernaut; Police SWAT
+}}
+The '''AK-47 Rifle''' is a hard-hitting 7.62mm assault rifle available as a free Seeker primary, a Metro SWAT rifle option, and the locked signature weapon of the '''750 HP Juggernaut''' on [[Metro PD Precinct 09]].
+
+== Overview ==
+Boasting the highest per-bullet damage of any automatic firearm ('''34 body damage''', '''68 headshot damage'''), the AK-47 kills 100 HP targets in just '''3 body shots''' or '''2 hits with a single headshot''' (102 damage). It trades fire rate (<code>0.105s</code>, '''~571 RPM''') and higher recoil (<code>2.1</code> pitch / <code>0.8</code> yaw) for raw stopping power.
+
+== Handling & Mechanics ==
+* '''Stamina & Weight:''' Cuts maximum stamina to '''50%''', enforces <code>noSprintShoot = true</code>, and slows movement by <code>-3.4</code> studs/s.
+* '''Spread Profile:''' Hip-fire spread is noticeably wider ('''2.1°''') than the [[M4A1]] ('''1.6°'''), making aiming down sights ('''0.55°''') essential beyond close quarters.
+* '''Reload & Draw Timing:''' Equip time is '''0.85s'''; reload time is '''2.5s''' (mag out at 25%, mag in at 62%, bolt rack at 84%).
+
+== Tactical Tips ==
+* '''Precinct 09 Juggernaut:''' Because your weapon is locked to the AK-47 against 10 armed Hiders carrying [[HiderPistol|Service Pistols]], use <code>Q</code>/<code>E</code> corner leans in the Detective Bullpen and reload behind solid brick pillars—2.5s is long enough for an aggressive squad to push you.
+* '''Door & Glass Breaching:''' A single 34-damage round shatters 15 HP glass and chips reinforced 65 HP intake glass in two shots, allowing immediate wall-to-window angles.
+
+== Lore ==
+Recovered in crates from the Metro Port seizures and stored in Precinct 09's basement evidence vault, these 7.62mm rifles became infamous during the Precinct 09 Juggernaut Incident—when a heavily armored intruder breached the armory and turned the department's own confiscated rifles against its officers.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

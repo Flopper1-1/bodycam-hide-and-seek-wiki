@@ -1,0 +1,72 @@
+{{DISPLAYTITLE:Weapons & Equipment}}
+'''Bodycam Hide & Seek''' features '''17 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in <code>WeaponConfig.luau</code>. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or loot firearms dropped by fallen players and AI bots with '''<code>F</code>'''.
+
+== Master Comparison Table ==
+{| class="wikitable sortable" style="width:100%; font-size:92%;"
+! Weapon / Item !! Category !! Mode !! Damage (HS) !! Fire Rate / Cooldown !! Mag !! Reload !! Range !! Speed Bonus !! Key Trait / Special
+|-
+| [[M4A1|M4A1 Carbine]] || Gun || Auto || 26 (52) || 0.085s (~706 RPM) || 30 || 2.2s || 340 || -2.2 || Balanced 5.56mm rifle; 50% stamina cap; no sprint-shoot
+|-
+| [[AK47|AK-47 Rifle]] || Gun || Auto || 34 (68) || 0.105s (~571 RPM) || 30 || 2.5s || 330 || -3.4 || Hard-hitting 7.62mm; Precinct 09 Juggernaut gun; 50% stamina cap
+|-
+| [[M249|M249 Machine Gun]] || Gun || Auto || 28 (51.8) || 0.072s (~833 RPM) || 100 || 3.4s || 320 || -3.8 || Belt-fed LMG; Superstore Juggernaut gun; 50% stamina cap
+|-
+| [[LaserAR15|Laser AR-15]] || Gun || Auto || 28 (53.2) || 0.095s (~632 RPM) || 32 || 2.0s || 340 || +0.4 || ISS orbital plasma rifle; 75% stamina cap; sprint-shoot OK
+|-
+| [[Glock19|Glock 19]] || Gun || Semi || 28 (56) || 0.15s (400 RPM) || 15 || 1.35s || 260 || +3.2 || Free Seeker sidearm & Team War pistol; max mobility (100)
+|-
+| [[Uzi|Uzi SMG]] || Gun || Auto || 14 (25.2) || 0.055s (~1,091 RPM) || 32 || 1.65s || 200 || +2.2 || Fastest fire rate; R$100 Game Pass; high hip spread (2.6)
+|-
+| [[HiderPistol|Service Pistol]] || Gun || Semi || 24 (48) || 0.18s (~333 RPM) || 15 || 1.6s || 240 || +1.5 || Issued to armed Hiders on Bank, High-Rise, Precinct, Airport
+|-
+| [[Fists]] || Melee || Semi || 16 (24) || 0.42s || — || — || 5.8 || +1.0 || Always equipped; Block [RMB] (60% dmg reduction); Knockback 18
+|-
+| [[BoxCutter|Box Cutter]] || Melee || Semi || 28 (44.8) || 0.34s || — || — || 6.2 || +0.8 || World pickup; fastest melee; inflicts 4 DPS bleed for 4.0s (+16 dmg)
+|-
+| [[Crowbar]] || Melee || Semi || 42 (63) || 0.68s || — || — || 6.8 || -0.3 || World pickup; 3.0× glass breach multiplier (126); Knockback 26
+|-
+| [[Baton|Tactical Baton]] || Melee || Semi || 32 (48) || 0.48s || — || — || 6.4 || +0.3 || World pickup; slows target to 55% speed for 1.6s; Knockback 22
+|-
+| [[SamuraiBlade|Samurai Blade]] || Melee || Semi || 75 (120) || 0.42s || — || — || 9.0 || +5.5 || Airport Juggernaut katana; Block [RMB]; Bleed 6×3s; 4.0× glass; KB 28
+|-
+| [[Bandage]] || Utility || Semi || — || 1.4s use || 1 || — || — || +0.5 || World pickup; restores +50 HP (consumed after 0.9s)
+|-
+| [[Adrenaline|Adrenaline Shot]] || Utility || Semi || — || 1.0s use || 1 || — || — || +0.5 || World pickup; +4.0 WalkSpeed & infinite stamina for 6.0s
+|-
+| [[SmokeCanister|Smoke Canister]] || Throwable || Semi || — || 0.8s || 1 || — || 60 || +0.4 || World pickup; 16-stud smoke cloud for 9.0s; blocks AI line of sight
+|-
+| [[Flashbang]] || Throwable || Semi || — || 0.8s || 1 || — || 60 || +0.4 || World pickup; 24-stud whiteout & 2.8s AI Seeker stun
+|-
+| [[Phone|Smartphone]] || Phone || Semi || — || 0.3s || — || — || — || +0.5 || Issued to players; Flappy Bird anytime + Live Stream during special round
+|}
+
+== Weapon & Item Categories ==
+
+=== Firearms ===
+Firearms trace ballistic raycasts up to 7 penetration steps, punching through breakable glass (retaining '''85% damage''' per pane) and passing cleanly through friendly teammates so squads never block each other's shots. Reloads freeze mid-progress if you holster the gun (<code>PauseReload</code>) and resume cleanly when redrawn (<code>ResumeReload</code>)—no pocket reloading.
+
+* '''Seeker Loadout Guns:''' [[M4A1]] (default), [[AK47]], [[Glock19]], and [[Uzi]] (R$100 Game Pass).
+* '''Map-Specific & Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAR15]] (ISS Hiders), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
+
+=== Melee Weapons ===
+All melee swings trace from the player's head out to their weapon range and can smash glass, break props, or knock targets back. Weapons with <code>canBlock = true</code> ([[Fists]] and [[SamuraiBlade]]) reduce incoming damage by '''60%''' (multiplying damage by <code>0.4</code>) while holding '''RMB'''.
+
+* '''Spawn Gear:''' [[Fists]] (universal).
+* '''World Pickups:''' [[BoxCutter]], [[Crowbar]], [[Baton]].
+* '''Boss Exclusive:''' [[SamuraiBlade]] (Airport Terminal B Juggernaut).
+
+=== Medical & Stimulant Utilities ===
+Consumed on use (single charge <code>magSize = 1</code>) after a brief server-side animation delay so you cannot cancel mid-animation for instant healing:
+* [[Bandage]] — Restores '''+50 HP''' (up to <code>MaxHealth</code>).
+* [[Adrenaline]] — Grants '''6.0s''' of infinite stamina, clears exhaustion, and adds '''+4.0''' bonus movement speed.
+
+=== Throwables ===
+Single-use tactical grenades thrown along your aim vector up to 32 studs (detonating off walls/surfaces):
+* [[SmokeCanister]] — Deploys a '''16-stud''' radius opaque smoke screen for '''9.0s''' that blocks AI Seeker and Police vision rays.
+* [[Flashbang]] — Detonates in a '''24-stud''' radius, blinding players with a whiteout flash and stunning AI bots for '''2.8s'''.
+
+=== Gadgets ===
+* [[Phone]] — Opens the tactical Smartphone interface (also bound to <code>P</code>) for '''Flappy Bird''' and the '''Live Stream''' hub.
+
+[[Category:Weapons]]
+[[Category:Arsenal]]

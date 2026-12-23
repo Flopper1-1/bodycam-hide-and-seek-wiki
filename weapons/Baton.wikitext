@@ -1,0 +1,39 @@
+{{Infobox weapon
+| title = Tactical Baton
+| internal_name = Baton
+| subtitle = Staggers & Slows Target
+| kind = Melee (Control)
+| mode = Semi-Auto
+| damage = 32
+| headshot_mult = 1.5× (48 HS)
+| fire_rate = 0.48s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.28s
+| range = 6.4 studs
+| walk_speed = +0.3
+| slow_effect = 55% WalkSpeed for 1.6s (min 5)
+| knockback = 22
+| stat_damage = 68
+| stat_rate = 68
+| stat_mobility = 88
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Tactical Baton''' is a law-enforcement crowd-control baton found in world pickups across all maps.
+
+== Overview ==
+Striking a balance between speed ('''0.48s cooldown''') and reach ('''6.4 studs'''), the Baton inflicts '''32 damage''' ('''48 headshot damage'''), '''22 knockback''', and a powerful '''1.6-second movement slow''' that cuts the victim's walk speed to '''55%''' (minimum 5 studs/s).
+
+== Handling & Mechanics ==
+* '''Movement Slow:''' Every strike slows the target for <code>1.6s</code>, breaking chase momentum and making it trivial for Hiders to escape or line up gunfire.
+* '''Light & Snappy:''' Equips in '''0.28s''' and grants a '''+0.3 walk speed bonus'''.
+
+== Tactical Tips ==
+* '''Countering the Airport Samurai Juggernaut:''' On [[Metro International Airport Terminal B]], the 4,000 HP Juggernaut is <code>Unpushable</code> and sprints at 30.5 studs/s with the [[SamuraiBlade]]. The Tactical Baton's '''55% slow''' still works—tag them as they close in and sprint away while teammates shoot!
+* '''Escape Tool:''' Even a single body swing buys enough separation to slam a swinging door shut with <code>F</code>.
+
+== Lore ==
+Collapsible polymer-core batons issued to Metro PD patrol units and private security detail at First National Bank and Terminal B checkpoints.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]

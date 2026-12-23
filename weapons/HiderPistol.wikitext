@@ -1,0 +1,42 @@
+{{Infobox weapon
+| title = Service Pistol
+| internal_name = HiderPistol
+| subtitle = 9mm Defensive Sidearm
+| kind = Firearm (Pistol)
+| mode = Semi-Auto
+| damage = 24
+| headshot_mult = 2.0× (48 HS)
+| fire_rate = 0.18s (~333 RPM max)
+| mag_size = 15
+| reload_time = 1.6s
+| equip_time = 0.34s
+| range = 240 studs
+| hip_spread = 1.5°
+| ads_spread = 0.55°
+| recoil_pitch = 1.65
+| recoil_yaw = 0.45
+| walk_speed = +1.5
+| stamina_cap = 100% (Sprint-Shoot Allowed)
+| stat_damage = 55
+| stat_rate = 55
+| stat_mobility = 92
+| availability = 1 Random Hider (Bank, High-Rise); All Hiders (Precinct 09, Airport)
+}}
+The '''Service Pistol''' (internally <code>HiderPistol</code>) is the standard 9mm defensive handgun issued to armed Hiders across Metro City.
+
+== Overview ==
+Slightly lighter-hitting than the Seeker's [[Glock19]], the Service Pistol deals '''24 body damage''' and '''48 headshot damage''' with a '''15-round magazine''' and '''0.18s''' fire interval (~333 RPM). It grants a '''+1.5 walk speed bonus''', full '''100% stamina''', sprint-shooting capability, and a fast '''0.34s draw''' / '''1.6s reload'''.
+
+== Availability ==
+* '''1 Random Hider:''' [[First National Bank]] and [[Horizon Tower High Rise]] issue a single Service Pistol to one randomly selected Hider at round start.
+* '''All Hiders:''' [[Metro PD Precinct 09]] and [[Metro International Airport Terminal B]] arm every Hider with a Service Pistol to combat the 750 HP and 4,000 HP Juggernauts.
+
+== Tactical Tips ==
+* '''Surprise Ambush (Bank / High-Rise):''' On single-gun maps, the Seeker does not know which Hider holds the pistol. Conceal yourself behind counters or mezzanine glass, wait until the Seeker commits to a doorway, and aim for the head—'''3 headshots (144 dmg)''' or '''4–5 shots''' can eliminate a 150–200 HP Seeker before they locate you.
+* '''Focus Fire (Juggernaut Maps):''' Against the 4,000 HP Airport Juggernaut, a solo Hider cannot win a 1v1 trade. Group up on the SkyClub Bridge and rain synchronized headshots (48 dmg each) while kiting.
+
+== Lore ==
+Issued to off-duty Metro bank guards, Horizon Tower penthouse security, Precinct 09 desk officers, and Terminal B airside marshals—often the only line of defense when a rogue Seeker or Juggernaut locks down the building.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

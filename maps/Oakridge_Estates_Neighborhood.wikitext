@@ -1,0 +1,45 @@
+{{Infobox map
+| title = Oakridge Estates — Neighborhood
+| internal_name = Neighborhood
+| game_mode = Team War (6v6)
+| seeker_hp = N/A (100 HP All Fighters)
+| forced_weapon = Glock 19 (Both Teams)
+| armed_hiders = 6 Red Team vs 6 Blue Team
+| hiding_phase = 0s (Simultaneous Spawn)
+| police_arrival = 1:00 (+1:00 SWAT Intervention)
+| time_of_day = Daytime Dusk (18:12)
+| bounds = X: -108..108, Z: -76..110
+}}
+'''Oakridge Estates — Neighborhood''' switches the formula entirely to '''Team War''': a symmetrical '''6v6''' suburban pistol firefight between '''Red Team''' and '''Blue Team'''—until '''Metro PD SWAT''' arrives at the '''1:00''' mark to wipe out '''both''' factions.
+
+== Connected Lore: Metro City Incident #06 ==
+As evening fell over Metro City at '''18:12''', armed street syndicates—Red Squad on the west block and Blue Squad on the east block—turned the quiet cul-de-sac of '''Oakridge Estates''' into an open warzone over intercepted contraband. With automatic rifles locked down across the city, both factions fought block-to-block with 9mm [[Glock19]]s under a strict deadline: finish the turf war in 60 seconds, or face Metro SWAT rolling up the street to eliminate everyone on both sides.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (<code>simultaneousSpawn = true</code>, no Special Round mutators).
+* '''Teams:''' '''6 Red Team''' vs '''6 Blue Team''' (<code>TEAM_WAR_PER_TEAM = 6</code>), each fighter at '''100 HP''' wielding a [[Glock19]] (plus [[Fists]]).
+* '''1:00 Police Wipeout Rule:''' At '''1:00''' (and every '''1:00''' thereafter), Metro SWAT officers (100 HP, [[M4A1]] / [[AK47]]) breach from the south cross-street and are hostile to '''both Red and Blue'''.
+* '''Victory Conditions:'''
+** Eliminate all 6 rivals before 1:00 for an immediate team win.
+** If Police arrive, a team must wipe out both the remaining rival team '''and''' all living Police officers to win—otherwise Police win (either by wiping both teams or at the 6:00 lockdown timer).
+
+== Architecture & Key Landmarks ==
+A symmetrical suburban neighborhood split down the middle by an asphalt residential street (X = -14..14):
+* '''Central Street & Median Planter:''' Features a brick <code>OAKRIDGE ESTATES</code> neighborhood sign, brick-clad mailboxes, streetlamps, and a central hedged brick median planter providing street-level cover.
+* '''House 1 — NW 2-Story Colonial (Red HQ):''' Coral-red clapboard colonial house with a second-story loft (Y = 12.6) overlooking the back yard, sloped wooden staircase, sofa, and desks.
+* '''House 2 — SW 1-Story Ranch (Red Forward):''' Brick ranch facing the street with front/side swinging doors, jumpable bay windows, vending machine, and crate stacks.
+* '''House 3 — NE 2-Story Modern (Blue HQ):''' Blue-grey modern two-story home mirroring House 1, complete with a marble second-story loft, steel staircase, and breakable glass balcony rails.
+* '''House 4 — SE 1-Story Brick (Blue Forward):''' Slate-and-brick single-story house mirroring House 2, anchoring Blue Team's south flank.
+* '''South Cross-Street:''' Twin parked Metro PD cruisers guard the perimeter where Police SWAT waves breach at 1:00.
+
+== Tactical Strategies ==
+
+=== Pre-1:00 (Speed Pistol War) ===
+* '''Headshots Win the Race:''' With [[Glock19]]s dealing '''56 headshot damage''' against 100 HP targets, two crisp headshots drop any enemy in 0.15s. Use <code>Q</code>/<code>E</code> leans around house front doors and jumpable living-room windows.
+* '''Cross Through the Yards:''' Don't sprint blindly down the center asphalt street—flank between the 2-story HQ and 1-story Forward house using the side driveways and side doors to pinch opponents.
+
+=== Post-1:00 (Surviving SWAT) ===
+* '''Retreat Inside Two-Story Houses:''' Once SWAT arrives with full-auto M4A1s and AK-47s, open street fights become lethal. Hold the second-floor lofts of House 1 or House 3, force officers to climb the narrow staircases, and loot dropped SWAT rifles (<code>[F]</code>) to outgun the remaining rivals!
+
+[[Category:Maps]]
+[[Category:Team War Maps]]

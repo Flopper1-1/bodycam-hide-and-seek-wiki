@@ -1,0 +1,45 @@
+{{Infobox map
+| title = St. Mercy General Hospital
+| internal_name = Hospital
+| game_mode = Hide & Seek
+| seeker_hp = 200 (150 Special)
+| forced_weapon = None (Choice)
+| armed_hiders = 0 (Unarmed)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Night (23:00)
+| bounds = X: -106..106, Z: -76..108
+}}
+'''St. Mercy General Hospital''' is the purest survival-horror map in '''Bodycam Hide & Seek''': '''none of the 10 Hiders spawn with a firearm''', forcing civilians to rely on stealth, locked doors, [[Bandage|medical supplies]], [[SmokeCanister|smoke]], [[Flashbang|flashbangs]], and melee pickups until Metro SWAT arrives.
+
+== Connected Lore: Metro City Incident #03 ==
+By '''23:00''', wounded witnesses from the Bank and Precinct 09 chaos were rushed to '''St. Mercy General Hospital'''. Before Metro PD could secure the ambulance canopy, an armed infiltrator slipped past the Emergency Triage desk. With hospital security disarmed and the MRI wing running on cold cyan emergency lamps, patients and staff scattered through the darkened Patient Wards, the Operating Theater, and the chilling Morgue below.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds, including terrifying '''Lights Out''' blackouts).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble).
+* '''Hiders:''' 10 unarmed Hiders (100 HP) starting with only [[Fists]] and [[Phone]]. Scavenged world pickups ([[BoxCutter]], [[Crowbar]], [[Baton]], [[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]])—and firearms dropped by dead Seekers or SWAT officers—are the only weapons available.
+* '''Police:''' Metro SWAT arrives at '''1:00''' with waves every '''1:00'''.
+
+== Architecture & Key Landmarks ==
+A 186×126-stud clinical complex organized around a bright cross-shaped main corridor (<code>CorridorGuide</code>):
+* '''Ambulance Canopy & ER Lobby (South):''' Covered emergency entrance bearing the red <code>EMERGENCY // ST. MERCY</code> sign, an ambulance parked curbside, jumpable front ER windows, a central Triage desk, and waiting benches.
+* '''West Patient Ward (NW):''' Three fully walled patient rooms (<code>PatientDoor_1</code>–<code>3</code>), each equipped with a breakable observation window, medical bed, privacy curtain, and glowing green heart-rate monitor.
+* '''The Morgue (SW):''' Accessible via twin double steel doors from both the West Ward and ER Lobby. Dimly lit in cold teal light, lined with steel morgue body-drawers, two gurneys, and supply crates.
+* '''Radiology / MRI Suite (North Center):''' Features a glowing blue circular '''MRI Scanner Ring''', sliding patient table, control booth, and breakable observation window.
+* '''Operating Theater (NE):''' Entered via double doors from the north hall or cafeteria; showcases a bright surgical ring lamp suspended over the operating table, anesthesia cart, scrub sink, and observation gallery window.
+* '''Pharmacy & Cafeteria (SE):''' Includes a '''35 HP reinforced Pharmacy pickup window''', wall locker banks, twin vending machines, and four café tables.
+
+== Tactical Strategies ==
+
+=== For Hiders ===
+* '''Scavenge During the 25s Head Start:''' Because nobody starts with a gun, sprint immediately to Triage, Café tables, or Patient beds to grab a [[Crowbar]], [[BoxCutter]], [[Baton]], [[Adrenaline]], or [[Flashbang]].
+* '''Loop the Patient Rooms & Morgue:''' Every wing connects in a loop. Close doors behind you with <code>[F]</code>—if the Seeker opens one, use <code>[G]</code> Tactical Push to ragdoll them for 1.65s or stun them with a Flashbang and loop through the Morgue double doors.
+* '''Loot Fallen SWAT Officers:''' Once Police arrive at 1:00, any officer killed by the Seeker drops their [[M4A1]] or [[AK47]] on the floor (glowing cyan). Press <code>[F]</code> to arm yourself and turn the tables!
+
+=== For Seekers ===
+* '''Aggressive Push Before 1:00:''' Hiders cannot shoot back during the opening minute. Use high-mobility weapons like the [[Glock19]] or [[Uzi]] to sweep the 3 Patient Rooms and Morgue quickly before SWAT rifles enter play.
+* '''Watch Your Back Around Doors:''' Unarmed Hiders love ambushing around MRI and Morgue doorways with <code>[G]</code> shoves and [[BoxCutter]] bleeds—bash closed doors open with <code>[G]</code> instead of walking slowly through them.
+
+[[Category:Maps]]
+[[Category:Hide and Seek Maps]]

@@ -1,0 +1,35 @@
+{{Infobox weapon
+| title = Adrenaline Shot
+| internal_name = Adrenaline
+| subtitle = Use [LMB] • 6s Speed & Stamina
+| kind = Utility (Stimulant)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| use_time = 1.0s (0.7s consume delay)
+| boost_duration = 6.0s
+| speed_bonus = +4.0 WalkSpeed
+| walk_speed = +0.5 (base held)
+| stat_mobility = 100
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Adrenaline Shot''' is a single-use combat stimulant injector found in world pickups across all maps.
+
+== Overview ==
+Injecting an Adrenaline Shot ('''LMB''') grants '''6.0 seconds''' of supercharged mobility: '''+4.0 bonus movement speed''', '''infinite stamina''' (zero sprint drain), and instant clearance of any active <code>IsExhausted</code> penalty.
+
+== Mechanics ==
+* '''Activation Delay:''' Server consumes the injector after '''0.7s''' (client fireRate <code>1.0s</code>) and sets <code>AdrenalineUntil</code> for '''6.0s'''.
+* '''Stamina Override:''' In <code>StaminaController</code>, while <code>AdrenalineUntil</code> is active, your stamina stays pinned to your maximum cap (even if holding a 50%-capped rifle!) and never drains while sprinting.
+* '''Speed Stacking:''' A Hider sprinting (24 base) with Adrenaline (+4.0) reaches '''28 studs/s''' (and '''29.5 studs/s''' while holding a [[HiderPistol]]), easily outrunning an [[M4A1]] or [[AK47]] Seeker!
+
+== Tactical Tips ==
+* '''ISS Escape Dash:''' Save an Adrenaline Shot aboard [[ISS International Space Station]] for the 1:00 Escape Pod unlock—popping it lets you sprint through orbital tunnels non-stop straight onto a green airlock pad.
+* '''Breaking Stamina Exhaustion:''' If a rifle Seeker catches you while exhausted, injecting Adrenaline immediately resets exhaustion and lets you sprint out of line of sight.
+
+== Lore ==
+Field-grade epinephrine auto-injectors stocked inside St. Mercy General trauma carts and SWAT tactical med-pouches.
+
+[[Category:Weapons]]
+[[Category:Utilities]]

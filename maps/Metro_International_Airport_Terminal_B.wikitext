@@ -1,0 +1,45 @@
+{{Infobox map
+| title = Metro International Airport — Terminal B
+| internal_name = Airport
+| game_mode = Juggernaut
+| seeker_hp = 4,000 (Unpushable)
+| forced_weapon = Samurai Blade (Locked)
+| armed_hiders = All (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Daytime (16:30)
+| bounds = X: -110..110, Z: -78..112
+}}
+'''Metro International Airport — Terminal B''' is the towering finale of the map rotation: a '''4,000 HP Unpushable Juggernaut''' locked to the lethal [[SamuraiBlade|Samurai Blade]] katana hunts down '''10 armed Hiders''' (all carrying [[HiderPistol|Service Pistols]]) across a sunlit international concourse before Metro SWAT storms the terminal.
+
+== Connected Lore: Metro City Incident #08 (The Terminal B Lockdown) ==
+At '''16:30''', as Metro PD locked down outbound flights to contain the citywide arms conspiracy, customs agents at '''Terminal B''' discovered an intercepted katana crate opened inside the airside cargo bay. Moments later, an unstoppable juggernaut clad in heavy ballistic plating—immune to crowd-control shoves and moving with terrifying speed—carved through the TSA checkpoint. Ground crews sealed Gates B1 through B4 behind twin parked jetliners while marshals and stranded passengers opened fire across the sunlit Rotunda.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (no Special Round mutators).
+* '''Juggernaut:''' 1 Seeker with '''4,000 HP''', weapon '''locked to [[SamuraiBlade]]''', and '''<code>unpushableJugg = true</code>'''—completely immune to <code>[G]</code> Tactical Push ragdolls and melee knockback!
+* '''Defenders (Hiders):''' All 10 Hiders spawn with '''100 HP''' and a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT breaches from the south departure curb at '''1:00''' (4 officers) with 5-officer waves every '''1:00'''.
+
+== Architecture & Key Landmarks ==
+A grand 190×122-stud sunlit passenger terminal divided into four distinct zones:
+* '''Departure Curb & Front Facade (South):''' Twin parked Metro PD cruisers, three double-glass terminal doors (West, Grand Central, East), jumpable storefront windows, and a <code>METRO INTL AIRPORT • TERMINAL B — GATES B1–B4</code> marquee.
+* '''Zone 1 — Arrivals & Baggage Claim (South Interior):''' Twin oval '''Baggage Carousels''' (<code>BaggageCarouselW</code> and <code>BaggageCarouselE</code>) piled with colorful suitcases, ticketing check-in desks, and an overhead digital '''Departures Board''' (<code>B1 TOKYO • B2 LONDON • B3 NYC • B4 DUBAI</code>).
+* '''Zone 2 — Central Rotunda, TSA Checkpoint & Shops (Mid):''' Crowned by a '''Hanging Jet Sculpture''' suspended 21 studs overhead above a blue marble rotunda inlay. Four '''TSA X-Ray & Metal Detector Lanes''' span the hall, flanked by a partitioned '''Duty-Free Shop''' (West) and '''Airport Café''' (East), each with swinging doors and breakable interior windows.
+* '''Zone 3 — North Airside Concourse & Twin Parked Jetliners (North):''' Gate desks and waiting benches for '''Gates B1, B2, B3, and B4''', side Jetbridge wings with crate stacks, and panoramic tarmac glass overlooking '''two full-scale commercial jetliners''' parked outside.
+* '''Zone 4 — Central Suspended SkyClub Bridge (Upper Floor, Y = 12.6):''' A 96×24-stud elevated lounge suspended over the Rotunda, climbed via twin unobstructed marble atrium staircases (X = ±38.5). Outfitted with sofas, a lounge desk, a vending machine, and breakable glass balcony railings on all four sides.
+
+== Tactical Strategies ==
+
+=== For the Samurai Juggernaut (4,000 HP) ===
+* '''Abuse Speed & Unpushable Immunity:''' With the Samurai Blade's '''+5.5 walk speed bonus''', you sprint at '''30.5 studs/s''' and cannot be shoved down with <code>[G]</code>. Close gaps across the Rotunda relentlessly—headshot slashes deal '''120 instant kill damage''', and body slashes deal '''75 + 18 bleed'''.
+* '''Block While Crossing Open Sightlines:''' Hold '''<code>RMB</code>''' (Deflect Block) whenever climbing the SkyClub stairs or crossing the TSA lanes under heavy pistol/SWAT rifle fire to cut incoming damage by '''60%'''.
+* '''Grab World Pickups:''' Look for [[Bandage]]s (+50 HP) and [[Adrenaline]] (+4.0 speed, infinite stamina) on ticketing desks and SkyClub tables to stay unstoppable.
+
+=== For Armed Hiders & SWAT ===
+* '''Do NOT Try to Shove (<code>[G]</code>) the Boss:''' <code>unpushableJugg = true</code> ignores shoves and knockback. Trying to shove puts you inside the katana's deadly '''9.0-stud reach'''!
+* '''Slow & Stun Instead:''' Scavenge a [[Baton|Tactical Baton]] (cuts target speed to 55% for 1.6s), [[Flashbang]] (2.8s AI stun / player whiteout), or [[SmokeCanister]] to break charges.
+* '''SkyClub Crossfire:''' Hold the suspended SkyClub Bridge and Gates B1–B4 concourse at range—force the Juggernaut to burn stamina climbing stairs while multiple players land 48-damage [[HiderPistol]] headshots and SWAT adds 52–68 damage rifle headshots at 1:00.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]

@@ -1,0 +1,40 @@
+{{Infobox weapon
+| title = Fists
+| internal_name = Fists
+| subtitle = Punch [LMB] • Block [RMB] • Push [G]
+| kind = Melee (Unarmed)
+| mode = Semi-Auto
+| damage = 16
+| headshot_mult = 1.5× (24 HS)
+| fire_rate = 0.42s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.18s
+| range = 5.8 studs
+| walk_speed = +1.0
+| can_block = Yes (60% Damage Reduction)
+| knockback = 18
+| stat_damage = 25
+| stat_rate = 75
+| stat_mobility = 100
+| availability = Universal (All Players Always Keep Fists)
+}}
+'''Fists''' are the universal bare-handed melee option carried by every player—armed or unarmed—on their hotbar.
+
+== Overview ==
+While modest in raw lethality ('''16 body damage''', '''24 headshot damage''', '''5.8-stud reach'''), Fists draw almost instantaneously ('''0.18s'''), grant '''+1.0 walk speed bonus''', and allow '''blocking with <code>RMB</code>''' to reduce incoming damage by '''60%''' (<code>0.4×</code> multiplier).
+
+== Handling & Mechanics ==
+* '''Guard Block (<code>RMB</code>):''' Sets <code>IsBlocking = true</code>, cutting incoming bullet and melee damage to 40%. Crucial when caught without cover during a reload or corner ambush.
+* '''Mobility Swap:''' Because Fists add <code>+1.0</code> walk speed and carry no stamina cap, Seekers carrying heavy rifles ([[M249]], [[AK47]], [[M4A1]]) can temporarily swap to Fists to sprint faster and recover full 100 stamina—while preserving any paused reload progress.
+* '''Knockback:''' Landing punches applies '''18 knockback''' (on pushable targets). Pair with <code>[G]</code> Tactical Push to ragdoll an enemy for 1.65s before landing follow-up hits.
+
+== Tactical Tips ==
+* '''Unarmed Survival (Hospital):''' On [[St. Mercy General Hospital]], Hiders start with only Fists and their [[Phone]]. Use <code>[G]</code> to knock the Seeker into a 1.65s ragdoll, then either flee through Patient Ward doors or punch their head (24 dmg) while they are down.
+* '''Block While Escaping:''' Hold <code>RMB</code> while backing around a doorway if a Seeker spots you—blocking turns a 26-damage [[M4A1]] shot into 10.4 damage, giving you time to close the door with <code>F</code>.
+
+== Lore ==
+When alarms trip and magazines run dry across Metro City, bare knuckles and sheer adrenaline remain the last line of survival.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]

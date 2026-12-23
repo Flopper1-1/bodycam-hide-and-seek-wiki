@@ -1,0 +1,44 @@
+{{Infobox map
+| title = Horizon Tower — 88F Penthouse & Skydeck
+| internal_name = HighRise
+| game_mode = Hide & Seek
+| seeker_hp = 200 (150 Special)
+| forced_weapon = None (Choice)
+| armed_hiders = 1 Random (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Daytime (14:12)
+| bounds = X: -104..104, Z: -72..106
+}}
+'''Horizon Tower — 88F Penthouse & Skydeck''' elevates the hunt 88 stories above Metro City in broad '''daylight (14:12)''', featuring a full 360-degree glass skyline, an open-air rooftop helipad with a perched SWAT helicopter, and a two-story luxury penthouse wrapped around a solid central elevator core.
+
+== Connected Lore: Metro City Incident #04 ==
+The following afternoon ('''14:12'''), the Metro City crisis reached the corporate crown jewel of '''Horizon Corp'''—the 88th-floor penthouse of Horizon Tower. Suspected of financing the black-market arms shipments behind the Bank and Precinct 09 raids, Horizon executives sealed the elevator shafts just as a lone operative infiltrated the Skydeck. With '''METRO AIR-1''' touching down on the rooftop helipad, one concealed bodyguard armed with a [[HiderPistol|Service Pistol]] stood between the executive staff and elimination.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble).
+* '''Hiders:''' 10 Hiders (100 HP); '''1 random Hider''' receives a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT deploys onto the open-air 88F Skydeck and helipad at '''1:00''' (+1:00 waves).
+
+== Architecture & Key Landmarks ==
+A bright, multi-level 178×116-stud penthouse overlooking a 360-degree procedural glass skyline:
+* '''88F Rooftop Skydeck (South Exterior):''' An open wood-and-slate terrace featuring a central '''Helipad''' occupied by the '''METRO AIR-1 SWAT Helicopter''', a '''West Terrace Infinity Pool''' with loungers and planters, and an '''East Terrace Pergola Sky-Bar'''. Two double-glass entrances and three jumpable curtain-wall windows connect the Skydeck to the interior.
+* '''Central Elevator Core (Center):''' A solid 36×32-stud marble shaft displaying glowing <code>FLOOR 88 • SKYDECK</code> plaques and sealed gold elevator doors, dividing the penthouse into continuous wrap-around flanks.
+* '''Grand Piano Cocktail Lounge (SW):''' Features a glossy black grand piano, marble cocktail bar, glowing fireplace, and plush sofas.
+* '''Master Penthouse Bedroom & Spa (NW):''' King bed, walk-in closet island, and glowing blue marble spa tub behind double-access walls.
+* '''Architecture Studio & Glass Meeting Pods (East):''' Houses a miniature glass skyscraper scale model table plus '''Glass Meeting Pod A''' (north) and '''Glass Meeting Pod B''' (east), wrapped in breakable interior glass.
+* '''North Sky-Loft & East Gallery (Upper Floor, Y = 12.6):''' Reached via twin sloped-beam marble staircases (X = -38 and +44) with open undersides. Features a '''Billiards Pool Table''', a wide-screen '''Home Theater''', vending machine, crates, and shatterable glass atrium railings beneath a huge central glass skylight.
+
+== Tactical Strategies ==
+
+=== For Hiders ===
+* '''Daylight Visibility Cuts Both Ways:''' Unlike night maps, Horizon Tower is brightly lit—dark corners won't hide you in plain sight. Stay behind solid furniture (King Bed, Cocktail Bar, Closet Island, Central Elevator Core) or inside the two Glass Meeting Pods.
+* '''High-Ground Verticality:''' The North Sky-Loft and East Gallery let you watch both sides of the Central Elevator Core. If the Seeker climbs one staircase, shatter the atrium glass railing and drop down into the Architecture Studio or Cocktail Lounge.
+
+=== For Seekers ===
+* '''Sweep the Skydeck First:''' Don't sprint straight inside without checking behind the Infinity Pool planters, Pergola Sky-Bar counter, and METRO AIR-1 helicopter fuselage—clever Hiders love hiding outdoors right behind your spawn!
+* '''Use Long-Range Optics:''' Bright daylight and wide sightlines across the Skydeck and Billiards Loft favor the [[M4A1]] or [[AK47]]'s tight ADS spread over the close-range [[Uzi]].
+
+[[Category:Maps]]
+[[Category:Hide and Seek Maps]]

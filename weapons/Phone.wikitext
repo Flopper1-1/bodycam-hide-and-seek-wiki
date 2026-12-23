@@ -1,0 +1,34 @@
+{{Infobox weapon
+| title = Smartphone
+| internal_name = Phone
+| subtitle = Open Apps [LMB / P] • Flappy Bird & Live Stream
+| kind = Gadget (Phone)
+| mode = Semi-Auto
+| damage = 0
+| mag_size = 0
+| equip_time = 0.22s
+| fire_rate = 0.3s
+| walk_speed = +0.5
+| stat_mobility = 100
+| availability = Issued to All Active Round Participants
+}}
+The '''Smartphone''' is a personal tactical device carried by every active participant in a round. Equipping it and clicking '''LMB'''—or pressing '''<code>P</code>''' at any time—slides open the Smartphone UI on the right side of the screen.
+
+== Apps & Features ==
+
+=== 1. Flappy Bird ===
+* A built-in '''60 FPS arcade mini-game''' playable at any time—even while hiding inside a bank vault or hospital patient room.
+* Press '''Space''' or tap the screen to flap through green pipes and track your current score alongside your session '''Best''' score.
+* '''Risk vs. Reward:''' Opening the phone unlocks your mouse cursor and draws your attention off the room—listen carefully for footsteps and door hinges while chasing a high score!
+
+=== 2. Live Stream App ===
+The '''Live Stream App''' is strictly locked offline during normal rounds (<code>"Livestreaming is only available during the LIVESTREAM Special Round"</code>) and activates exclusively during the [[Game_Modes_and_Special_Rounds#Livestream|Livestream Special Round]].
+* '''● GO LIVE:''' Any living player can broadcast their bodycam feed to a live roster with simulated viewer counts and reactive viewer chat (reacting to nearby enemies within 40 studs, eliminations, headshots, police arrival, and streamer deaths).
+* '''Spectate Live POVs (Non-Seekers):''' Hiders and defenders can tap any active streamer on the roster (including up to 2 auto-streaming Hider bots and 1 Seeker bot) to watch their live bodycam POV with <code>◄ PREV</code> / <code>NEXT ►</code> cycling and <code>✕ EXIT STREAM</code>.
+* '''Seeker 2X XP & Restriction:''' Seekers who tap '''● GO LIVE (2X XP)''' earn '''double XP''' on every kill ('''+100 XP''' body, '''+150 XP''' headshot), but are '''prohibited from watching other players' streams''' so they cannot snipe Hider hiding spots.
+
+== Lore ==
+When Metro City's cellular towers throttled under emergency traffic, only short-range mesh relays stayed online—fueling underground livestreams during the city's deadliest standoffs while trapped civilians killed the tension with retro phone games.
+
+[[Category:Weapons]]
+[[Category:Gadgets]]

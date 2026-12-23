@@ -1,0 +1,35 @@
+{{Infobox weapon
+| title = Smoke Canister
+| internal_name = SmokeCanister
+| subtitle = Throw [LMB] • Blocks AI Sight
+| kind = Throwable (Tactical)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| fire_rate = 0.8s (0.42s throw delay)
+| range = 60 studs (throws up to 32 studs)
+| smoke_radius = 16 studs
+| smoke_duration = 9.0s
+| walk_speed = +0.4
+| stat_mobility = 95
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Smoke Canister''' is a single-use tactical smoke grenade found among world pickups across all maps.
+
+== Overview ==
+Thrown along your aim vector (raycasted up to '''32 studs''' with '''0.42s''' throw release delay), the Smoke Canister blankets a '''16-stud radius''' in dense smoke for '''9.0 seconds'''. Beyond obscuring human players' bodycam vision, it actively '''blocks AI Seeker and Police line-of-sight checks''' via <code>MapInteractions.IsBlockedBySmoke</code>.
+
+== Mechanics ==
+* '''AI Sight Occlusion:''' Any ray between an AI bot and a target that passes within <code>16 studs</code> of an active smoke center returns blocked, forcing AI Seekers or SWAT officers to stop shooting and reposition.
+* '''Surface Bounce:''' If the throw ray hits a wall or floor within 32 studs, the canister deploys 1.2 studs off the impact normal.
+
+== Tactical Tips ==
+* '''Revive / Escape Screen:''' Throw a Smoke Canister into a narrow choke point (like Bank's Teller corridor or ISS's Unity Bulkhead) to cross open ground safely without getting gunned down by bots or sniper-accurate rifles.
+* '''Countering Firing Squads:''' Seekers can drop smoke at their own feet when SWAT reinforcement waves breach from the street, forcing officers to push blindly into close range.
+
+== Lore ==
+Standard HC-type screening smoke canisters recovered from Metro PD crowd-control vans and MegaMart's emergency response staging crates.
+
+[[Category:Weapons]]
+[[Category:Throwables]]

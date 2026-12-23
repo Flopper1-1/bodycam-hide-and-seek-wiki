@@ -1,0 +1,42 @@
+{{Infobox weapon
+| title = Samurai Blade
+| internal_name = SamuraiBlade
+| subtitle = Katana • Heavy Slash [LMB] • Deflect Block [RMB]
+| kind = Melee (Katana)
+| mode = Semi-Auto
+| damage = 75
+| headshot_mult = 1.6× (120 HS)
+| fire_rate = 0.42s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.55s
+| range = 9.0 studs
+| walk_speed = +5.5
+| can_block = Yes (60% Damage Reduction)
+| bleed = 6 DPS for 3.0s (+18 dmg)
+| glass_mult = 4.0× (300 glass dmg)
+| knockback = 28
+| stat_damage = 98
+| stat_rate = 68
+| stat_mobility = 96
+| availability = Locked to Airport Terminal B Juggernaut (4,000 HP)
+}}
+The '''Samurai Blade''' is a razor-sharp tactical katana wielded exclusively by the '''4,000 HP Unpushable Juggernaut''' on [[Metro International Airport Terminal B]].
+
+== Overview ==
+Designed to turn Terminal B into a relentless close-quarters slasher gauntlet, the Samurai Blade deals a staggering '''75 base damage''' ('''120 on a headshot''', one-shotting 100 HP Hiders and SWAT officers) plus '''6 bleed DPS for 3.0 seconds''' ('''18 extra damage'''). Combined with a '''9.0-stud melee reach''', '''+5.5 walk speed bonus''' (boosting Juggernaut sprint speed to '''30.5 studs/s'''), and '''28 knockback''', virtually nothing can outrun or survive a direct lunge.
+
+== Handling & Mechanics ==
+* '''Deflect Block (<code>RMB</code>):''' Holding right-click raises the blade into a guard stance (<code>canBlock = true</code>), reducing all incoming gunfire and melee damage by '''60%''' (multiplying incoming damage to <code>0.4×</code>).
+* '''Glass Shredder:''' Carries a '''4.0× glass multiplier''' ('''300 damage''' per slash), shattering even reinforced panes in a single swing.
+* '''Paired With Unpushable Boss:''' On [[Metro International Airport Terminal B]], the Juggernaut has <code>unpushableJugg = true</code>, meaning Hider <code>[G]</code> Tactical Shoves and melee knockbacks cannot ragdoll or push them back.
+
+== Tactical Tips ==
+* '''As the Juggernaut:''' Hold <code>RMB</code> to deflect gunfire while closing the distance across Terminal B's open Rotunda or SkyClub Bridge, then release and slash at head level (<code>120 dmg</code>). Even a glancing body hit (<code>75 + 18 bleed = 93 dmg</code>) leaves survivors near death.
+* '''Against the Juggernaut:''' Never try to shove (<code>G</code>) the Samurai Juggernaut—it will fail! Use [[Flashbang]]s to stun, [[SmokeCanister]]s to break sight, and [[Baton]] hits (slows target to 55% speed for 1.6s) while retreating up the twin SkyClub staircases.
+
+== Lore ==
+Confiscated from a diplomatic VIP crate at Terminal B's international customs bay, the forged katana vanished during the Airport Lockdown—reappearing in the hands of an unstoppable armored assailant stalking Gates B1 through B4.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]

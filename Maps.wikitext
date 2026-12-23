@@ -1,0 +1,39 @@
+{{DISPLAYTITLE:Maps & Rotation}}
+'''Bodycam Hide & Seek''' cycles through '''8 distinct maps''' spanning Metro City's financial district, emergency infrastructure, suburbs, and low Earth orbit.
+
+== Loop Pool Rotation System ==
+Rather than pure random repeats, <code>RoundManager</code> maintains a shuffled '''Loop Pool''' containing all 8 maps in <code>GameConfig.MAP_ORDER</code>:
+# At startup (and whenever the pool empties), all 8 map keys are inserted and Fisher–Yates shuffled.
+# To guarantee back-to-back variety across pool boundaries, if the newly shuffled pool's first map matches <code>lastPickedMap</code>, it is swapped with the last map in the pool.
+# Each round pops the next map from the front of the pool until all 8 maps have been played.
+# Moderators (via <code>F2</code>) can override the next map on demand without breaking the pool.
+
+== Master Map Comparison Table ==
+{| class="wikitable sortable" style="width:100%; font-size:92%;"
+! Map !! Mode !! Seeker HP !! Forced Seeker Weapon !! Armed Hiders !! Spawn Timing !! Police / Escape Mechanic !! Time / Lighting
+|-
+| [[First National Bank]] || Hide & Seek || 200 (150 Special) || None (Choice) || '''1 Random''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || Night (21:30)
+|-
+| [[Metro PD Precinct 09]] || Juggernaut || '''750''' || '''[[AK47]]''' || '''All''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || Night (22:00)
+|-
+| [[St. Mercy General Hospital]] || Hide & Seek || 200 (150 Special) || None (Choice) || '''0''' (Unarmed) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || Night (23:00)
+|-
+| [[Horizon Tower High Rise]] || Hide & Seek || 200 (150 Special) || None (Choice) || '''1 Random''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || '''Daytime''' (14:12)
+|-
+| [[MegaMart Abandoned Superstore]] || Juggernaut Raid || '''3,500''' || '''[[M249]]''' || '''10 SWAT''' ([[M4A1]]/[[AK47]]) || '''Simultaneous''' (0s) || SWAT Reinforcements at 1:00 || Night (20:30)
+|-
+| [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''Simultaneous''' (0s) || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
+|-
+| [[ISS International Space Station]] || Juggernaut || '''3,000''' || None (Choice) || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
+|-
+| [[Metro International Airport Terminal B]] || Juggernaut || '''4,000''' (Unpushable) || '''[[SamuraiBlade]]''' || '''All''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || '''Daytime''' (16:30)
+|}
+
+== Shared Map Architecture & Rules ==
+* '''Playable Bounds & Watchdog:''' Every map enforces strict X/Z perimeter walls, invisible 70-stud-high <code>BoundaryClip</code> barriers, and a sky ceiling at Y = 71. An out-of-bounds watchdog checks every 0.6s and returns any glitched or launched entity back to a safe <code>PatrolNode</code>.
+* '''Front vs. Rear Windows:''' Exterior side and rear windows carry invisible <code>WindowBlocker</code> barriers so players cannot vault outside the map perimeter, whereas '''all interior windows and front entrance-side windows are jumpable''' once shattered.
+* '''Permanent Corpses & Blood:''' Eliminated players and bots become permanent physical ragdolls with blood pools for the entire round, clearing only when the next map loads.
+* '''World Pickups:''' Every map features 20 designated <code>PickupSpawns</code>, 15 of which populate each round with random melee tools, [[Bandage]]s, [[Adrenaline]], [[SmokeCanister]]s, and [[Flashbang]]s.
+
+[[Category:Maps]]
+[[Category:Locations]]

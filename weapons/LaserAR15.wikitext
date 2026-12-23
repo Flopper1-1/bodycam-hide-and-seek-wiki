@@ -1,0 +1,42 @@
+{{Infobox weapon
+| title = Laser AR-15
+| internal_name = LaserAR15
+| subtitle = Orbital Plasma Carbine • Full-Auto
+| kind = Firearm (Energy Rifle)
+| mode = Full-Auto
+| damage = 28
+| headshot_mult = 1.9× (53.2 HS)
+| fire_rate = 0.095s (~632 RPM)
+| mag_size = 32
+| reload_time = 2.0s
+| equip_time = 0.72s
+| range = 340 studs
+| hip_spread = 1.3°
+| ads_spread = 0.25°
+| recoil_pitch = 1.0
+| recoil_yaw = 0.35
+| walk_speed = +0.4
+| stamina_cap = 75% (Sprint-Shoot Allowed)
+| stat_damage = 76
+| stat_rate = 84
+| stat_mobility = 78
+| availability = Issued to ALL Hiders on ISS International Space Station
+}}
+The '''Laser AR-15''' is an experimental orbital plasma carbine issued to every Hider (station defender) aboard the [[ISS International Space Station]].
+
+== Overview ==
+Engineered for pressurized zero-hull-breach combat, the Laser AR-15 fires glowing cyan plasma bolts (<code>Color3(72, 238, 255)</code>) at '''~632 RPM''' (<code>0.095s</code>) for '''28 damage''' ('''53.2 headshot damage'''). It boasts the '''tightest ADS spread in the game (0.25°)''', minimal recoil (<code>1.0</code> pitch, <code>0.35</code> yaw), and a '''32-round''' power cell.
+
+== Handling & Mechanics ==
+* '''Orbital Ergonomics:''' Unlike conventional rifles ([[M4A1]], [[AK47]], [[M249]]), the Laser AR-15 grants a '''+0.4 walk speed bonus''', has a milder '''75% stamina cap''' (75 max stamina), and '''allows sprint-shooting''' (<code>noSprintShoot = false</code>).
+* '''Fast Cycling:''' Equips in '''0.72s''' and reloads in '''2.0s'''.
+
+== Tactical Tips ==
+* '''Kite the 3,000 HP Juggernaut:''' Because you can sprint-shoot and hold '''75 max stamina''' while the Juggernaut carries heavier ballistic weapons (or only 50% stamina if using M4A1/AK47), constantly strafe through the modular pressurized tunnels around the Unity Hub while landing 53.2-damage headshots.
+* '''Cover the Escape Tunnel:''' Once the 1:00 Escape Pods unlock, suppress the North Escape Tunnel crossfire from the Columbus or Kibo intersections so teammates can hit <code>[F]</code> on an active pod.
+
+== Lore ==
+Developed jointly by Horizon Corp's Orbital Division and international station engineers after conventional gunpowder weapons risked catastrophic decompression aboard orbital habitats, the Laser AR-15 sat locked in Destiny Module payload lockers—until an unauthorized docking breach turned the crew into combat defenders.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

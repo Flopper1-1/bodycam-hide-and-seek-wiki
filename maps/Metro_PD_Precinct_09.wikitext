@@ -1,0 +1,46 @@
+{{Infobox map
+| title = Metro PD — Precinct 09
+| internal_name = PolicePrecinct
+| game_mode = Juggernaut
+| seeker_hp = 750
+| forced_weapon = AK-47 Rifle (Locked)
+| armed_hiders = All (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Night (22:00)
+| bounds = X: -102..102, Z: -74..106
+}}
+'''Metro PD — Precinct 09''' is the flagship urban '''Juggernaut''' map, pitting a '''750 HP AK-47 Juggernaut''' against an entire precinct of '''10 armed Hiders''' carrying [[HiderPistol|Service Pistols]] before external SWAT backup arrives at 1:00.
+
+== Connected Lore: Metro City Incident #02 ==
+Thirty minutes after the First National Bank breach ('''22:00'''), an armored intruder bypassed the metal detectors of '''Metro PD Precinct 09''', looted a confiscated 7.62mm [[AK47]] from the basement evidence cage, and sealed the sally port. Desk sergeants, detectives, and off-duty officers drew their 9mm service pistols across the Detective Bullpen and Holding Cell Block while calling in an emergency citywide SWAT response.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (no Special Round mutators trigger here).
+* '''Juggernaut:''' 1 armored Seeker with '''750 HP''' and weapon '''locked to [[AK47]]''' (plus universal [[Fists]]).
+* '''Defenders (Hiders):''' All 10 Hiders spawn with '''100 HP''' and a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT cruisers deploy additional [[M4A1]]/[[AK47]] officers at '''1:00''' and every '''1:00''' thereafter.
+
+== Architecture & Key Landmarks ==
+A sprawling 178×122-stud single-story brick stationhouse flanked by an open patrol garage:
+* '''Front Plaza & Cruisers:''' Marked by the glowing blue <code>METRO PD // PRECINCT 09</code> fascia sign, twin parked patrol cruisers, and two jumpable front brick-facade windows.
+* '''Front Intake Lobby (South Center):''' Features a metal detector archway, waiting benches, vending machine, and a '''65 HP bulletproof intake window''' overlooking the bullpen.
+* '''Detective Bullpen (Center):''' Six workstation desks with destructible PCs, filing cabinets, and a corkboard marked <code>CASE #409: OPEN — SUSPECTS • TIMELINE • EVIDENCE</code>.
+* '''Holding Cell Block (NW):''' Four self-contained jail cells, each sealed by an interactive '''steel-barred sliding cell gate''' (<code>CellDoor_1</code>–<code>4</code>) and furnished with metal bunks.
+* '''Armory & Locker Room (SW):''' Three long banks of blue police lockers and stacked wooden supply crates.
+* '''Interrogation, Observation & Briefing Suite (North):''' Separated from Interrogation by a '''breakable 15 HP one-way mirror''' (<code>OneWayMirrorGlass</code>) so fighters can shatter the glass between rooms and flank through the Chief's briefing podium.
+* '''Garage / Sally Port & Evidence Room (East):''' Features an open 22-stud roll-up garage bay facing the street, a parked patrol cruiser inside the bay, a red mechanic tool chest, and an Evidence storage room with lockers and crates.
+
+== Tactical Strategies ==
+
+=== For the Juggernaut (750 HP) ===
+* '''Never Fight 10 Pistols in the Open:''' Ten [[HiderPistol]]s firing simultaneously deal 240 body DPS (480 headshot DPS)—they can shred 750 HP in under 3 seconds if you stand in the middle of the Bullpen.
+* '''Slice the Pie With AK-47 Headshots:''' Your [[AK47]] deals '''68 headshot damage''' (plus 34 body), dropping any 100 HP defender in 2 hits. Lean around cell-block doors with <code>Q</code>/<code>E</code> and fight one angle at a time.
+* '''Watch the Sally Port Flank:''' When SWAT arrives at 1:00, officers often push straight through the open East Garage roll-up bay while defenders shoot through the broken Observation mirror.
+
+=== For Armed Hiders ===
+* '''Crossfire From Separate Rooms:''' Split squads between the North Briefing Room, the Armory lockers, and the Holding Cell doors so the Juggernaut cannot watch every doorway at once.
+* '''Shatter the One-Way Mirror:''' Shoot out the Interrogation one-way mirror early to open an unexpected firing line into the north flank, or hide inside a closed sliding jail cell and ambush as the Juggernaut passes.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]

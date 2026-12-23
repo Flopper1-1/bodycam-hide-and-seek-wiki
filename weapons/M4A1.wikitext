@@ -1,0 +1,44 @@
+{{Infobox weapon
+| title = M4A1 Carbine
+| internal_name = M4A1
+| subtitle = 5.56mm Full-Auto • Balanced
+| kind = Firearm (Carbine)
+| mode = Full-Auto
+| damage = 26
+| headshot_mult = 2.0× (52 HS)
+| fire_rate = 0.085s (~706 RPM)
+| mag_size = 30
+| reload_time = 2.2s
+| equip_time = 0.78s
+| range = 340 studs
+| hip_spread = 1.6°
+| ads_spread = 0.35°
+| recoil_pitch = 1.4
+| recoil_yaw = 0.55
+| walk_speed = -2.2
+| stamina_cap = 50% (No Sprint-Shoot)
+| stat_damage = 68
+| stat_rate = 86
+| stat_mobility = 72
+| availability = Default Seeker Loadout; Police SWAT (M4A1/AK-47)
+}}
+The '''M4A1 Carbine''' is the standard-issue automatic rifle of Metro City's tactical response units and the default primary weapon for Seekers in [[Main_Page|Bodycam Hide & Seek]].
+
+== Overview ==
+Balanced across range, controllability, and magazine endurance, the M4A1 delivers '''26 body damage''' ('''52 headshot damage''') at '''~706 RPM''' (<code>0.085s</code> fire interval). Its tight '''0.35° ADS spread''' and '''340-stud maximum range''' make it reliable in long sightlines like [[First National Bank]]'s grand marble atrium or [[Horizon Tower High Rise]]'s open skydeck, while still competitive inside tight rooms.
+
+== Handling & Mechanics ==
+* '''Stamina Penalty & Rifle Lock:''' Equipping the M4A1 caps maximum stamina at '''50%''' (50 max stamina) and activates <code>noSprintShoot = true</code>—you cannot sprint while aiming down sights or for 0.28s after firing.
+* '''Mobility:''' Imposes a <code>-2.2</code> walk speed penalty, lighter than the [[AK47]] (<code>-3.4</code>) and [[M249]] (<code>-3.8</code>).
+* '''Reload & Draw Timing:''' Drawing takes '''0.78s'''; a full reload takes '''2.2s''' (mag out at 24%, mag in at 62%, bolt rack at 84%). Holstering mid-reload freezes progress at the exact fraction until redrawn.
+* '''Glass Penetration:''' Punches cleanly through breakable glass panes (shattering standard 15 HP panes in one shot and retaining 85% damage through the pane).
+
+== Tactical Tips ==
+* '''Seeker / SWAT Usage:''' Always release sprint before peeking a corner with <code>Q</code>/<code>E</code> and pre-aim at head height—two headshots (104 damage) drop any 100 HP Hider or rival officer instantly.
+* '''Ammo Discipline:''' With a 30-round box and 706 RPM fire rate, you can dump an entire magazine in 2.55 seconds. Fire controlled 4–6 round bursts when checking shadowed corners during [[Game_Modes_and_Special_Rounds#Lights_Out|Lights Out]].
+
+== Lore ==
+Standardized under Metro PD Directorate Order 14 after the Horizon Tower cartel sweep, the M4A1 Carbine became the unmistakable silhouette on AXON Body 4 feeds across Metro City. Every SWAT breach team arriving at the 1:00 perimeter mark carries either an M4A1 or a seized [[AK47]] from the precinct armory.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

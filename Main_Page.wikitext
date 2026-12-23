@@ -1,0 +1,97 @@
+{{DISPLAYTITLE:Bodycam Hide & Seek Wiki}}
+'''Bodycam Hide & Seek [EARLY ACCESS]''' is a tactical, first-person bodycam survival and CQB shooter set across the fractured districts of '''Metro City''' and its orbital research outpost. Up to '''11 participants''' (human players plus intelligent AI fill bots) clash in tense asymmetrical standoffs: a heavily armed '''Seeker''' (or armored '''Juggernaut''') hunts down hidden or armed '''Hiders''' until either side falls—or '''Metro PD SWAT''' breaches the perimeter one minute into the firefight.
+
+{{Note|'''Early Access Notice:''' Features, weapon balancing, and map layouts are in active development. All statistics on this wiki are verified directly against the current game build.}}
+
+== Navigation Hub ==
+{| class="wikitable" style="width:100%;"
+! Category !! Primary Hub !! Key Subpages
+|-
+| '''Arsenal & Gear'''
+| [[Weapons|Weapons & Equipment (17)]]
+| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
+|-
+| '''Locations'''
+| [[Maps|Map Rotation (8 Maps)]]
+| [[First National Bank]] • [[Metro PD Precinct 09]] • [[St. Mercy General Hospital]] • [[Horizon Tower High Rise]] • [[MegaMart Abandoned Superstore]] • [[Oakridge Estates Neighborhood]] • [[ISS International Space Station]] • [[Metro International Airport Terminal B]]
+|-
+| '''Rules & Mutators'''
+| [[Game Modes and Special Rounds]]
+| Hide & Seek • Juggernaut • Team War • Double Trouble (Betrayal) • Lights Out • Livestream • Friendly Fire • ISS Escape Pods
+|}
+
+== Core Gameplay Loop ==
+Every match cycles through four structured phases managed by the server:
+# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), inspect the four Seeker loadout pedestals (<code>M4A1</code>, <code>AK47</code>, <code>Glock19</code>, and the <code>Uzi</code> Game Pass), and preview the next map.
+# '''Hiding Phase (25s):''' Hiders spawn inside the active map to break sightlines, close doors, and scavenge up to '''15''' random world pickups (melee weapons, medical supplies, and throwables). Seekers remain in the Lobby during this warm-up—'''except''' on <code>simultaneousSpawn</code> maps ([[MegaMart Abandoned Superstore]] and [[Oakridge Estates Neighborhood]]), where combat starts immediately.
+# '''Seeking / Combat Phase (up to 6:00 / 360s):''' Seekers deploy into the map. Unless a map disables police ([[ISS International Space Station]]), '''Metro PD SWAT''' breaches at '''1:00''' (4 officers initially) with additional '''5-officer reinforcement waves every 1:00''' thereafter, capped at '''14 live officers'''. Waiting or eliminated human Hiders are prioritized to deploy as Police officers!
+# '''Round End (11s):''' A forensic '''Metro City Newspaper''' summary broadcasts total casualties, headshots, shots fired, broken glass panes, top weapon, and primary suspect before resetting players to the Lobby.
+
+== Core Mechanics & Controls ==
+
+=== Bodycam Camera & Optics ===
+* '''Forced First-Person Bodycam:''' Combat plays strictly through a spring-stabilized bodycam perspective (default FOV '''92°''', sprinting '''96°''', aiming down sights '''74°''', third-person ragdoll '''75°''').
+* '''AXON BODY 4 Overlay:''' '''Seekers''' and '''Police SWAT''' display the full tactical HUD stamp (<code>REC • AXON BODY 4 // SEEKER</code> or <code>// SWAT</code>, <code>1080P</code>, <code>BAT 92%</code>, live timestamp, scanlines, vignette, ColorCorrection, Bloom, and DepthOfField). '''Hiders''' share the bodycam lens effects without the Axon law-enforcement watermark.
+* '''Tactical Flashlight (<code>T</code>):''' Available at all times to Seekers, Police, Red Team, and Blue Team—and unlocked for '''all players''' during the '''Lights Out''' special round.
+* '''Free Cursor (<code>Left Alt</code> / <code>Right Alt</code> / <code>M</code>):''' Temporarily unlocks the mouse cursor to click UI buttons without pausing.
+
+=== Movement, Stamina & Rifle Cap ===
+{| class="wikitable"
+! Role / State !! Walk Speed !! Sprint Speed !! Notes
+|-
+| '''Hider / Team War''' || 14 || 24 || Quietest footing; carries no rifle stamina penalty by default
+|-
+| '''Seeker / Juggernaut''' || 15 || 25 || Modified by weapon <code>walkSpeedBonus</code> (e.g. Samurai Blade +5.5, M249 -3.8)
+|-
+| '''Police SWAT''' || 15 || 24 || Spawns with M4A1 or AK-47 (100 HP)
+|-
+| '''Crouching (<code>C</code> / <code>LeftCtrl</code>)''' || 8 || — || Dramatically lowers footstep audio volume (<code>0.08</code> vs <code>0.34</code> sprinting)
+|}
+* '''Stamina Pool:''' Base maximum stamina is '''100'''. Sprinting drains '''22/sec''', and regenerates at '''18/sec''' after a '''1.2s''' delay.
+* '''Exhaustion Threshold:''' Draining stamina to zero triggers <code>IsExhausted</code>; you cannot sprint again until stamina recovers to '''20''' (or 50% of capped max stamina).
+* '''Rifle & LMG Stamina Cap:''' Holding heavy rifles ([[M4A1]], [[AK47]], [[M249]]) cuts maximum stamina by '''50%''' (to '''50''') and enforces <code>noSprintShoot</code>—you cannot sprint while firing or aiming down sights. The orbital [[LaserAR15]] imposes a milder '''25%''' stamina cap ('''75''' max stamina) and allows sprinting while shooting.
+* '''Sprint Noise:''' Sprinting emits AI-detectable footsteps within '''38 studs''' every 0.6s.
+
+=== Tactical Leaning (<code>Q</code> / <code>E</code>) ===
+* Hold (or toggle via Settings) '''<code>Q</code>''' to lean left or '''<code>E</code>''' to lean right up to '''1.65 studs''' horizontally.
+* A horizontal wall-clamp raycast prevents clipping your camera inside solid walls.
+* Leaning tilts the bodycam roll by '''13°''' ('''11°''' in non-Axon view) and replicates an '''18°''' neck tilt to other players so corner peeks are visible to opponents.
+
+=== Interact (<code>F</code>) & Tactical Push (<code>G</code>) ===
+* '''Interact (<code>F</code>):''' Opens or closes swinging doors and sliding prison/vault gates, picks up world supply items (melee tools, Bandages, Adrenaline, Smoke, Flashbangs) or dropped firearms, and launches activated [[ISS International Space Station|ISS Escape Pods]].
+* '''Tactical Push / Shove (<code>G</code> or <code>F</code> with no prompt):''' Performs a close-range breach shove on a '''1.25s cooldown''':
+** Bashes open any closed door within '''6.5 studs'''.
+** Deals '''25 damage''' to breakable glass and '''35 damage''' to destructible props (crates, vending machines, monitors).
+** Launches and '''temporarily ragdolls enemy targets for 1.65s''' within an '''8.0-stud''' forward cone while dealing '''12 damage'''. Never ragdolls teammates, and has no physics effect on <code>Unpushable</code> bosses (such as the Airport's 4,000 HP Samurai Juggernaut).
+
+=== Breakable Glass & Destructible Cover ===
+* Standard glass panes have '''15 HP''' ('''18 HP''' on Horizon Tower, '''35–65 HP''' on reinforced bank teller and precinct intake glass) and crack visually before shattering.
+* Players sprinting faster than '''15.5 studs/s''' crash straight through standard ≤20 HP glass panes on contact!
+* Slicing glass with a [[Crowbar]] (<code>3.0x</code>) or [[SamuraiBlade]] (<code>4.0x</code>) shatters panes almost instantaneously.
+
+=== Self-Ragdoll (<code>Z</code>) ===
+* Pressing '''<code>Z</code>''' toggles physical '''Self-Ragdoll''' ('''0.45s''' toggle cooldown). Your character goes completely limp using <code>BallSocketConstraint</code> joints and switches the camera to third-person (zoom 5.5–12 studs).
+* Useful for playing dead among permanent round corpses, dropping below window lines, or tumbling down stairwells. Press <code>Z</code> again to stand back up.
+
+=== Seeker Pity System (<code>PITY_GUARANTEE</code>) ===
+* Because matches support up to 11 slots and only 1–2 Seekers, a weighted pity system ensures human players regularly take the Seeker/Juggernaut role.
+* Each round you play as a Hider (or SWAT Defender), your <code>SeekerPity</code> counter increases by '''+1''' (shown on your bottom-left HUD as <code>PITY X/4</code>).
+* Seeker selection weight scales as <code>1.0 + (SeekerPity × 2.5)</code>.
+* Reaching '''<code>PITY_GUARANTEE = 4</code>''' prioritizes you for the next available Seeker/Juggernaut slot. Once selected, your pity counter resets to '''0'''.
+
+=== XP System ===
+* '''Eliminations:''' '''+50 XP''' per kill, or '''+75 XP''' for a confirmed headshot.
+* '''ISS Orbital Escape:''' '''+150 XP''' for launching an Escape Pod as a Hider.
+* '''Live Stream 2X Multiplier:''' Seekers who broadcast live during a '''Livestream''' special round earn '''2X XP''' ('''+100 XP''' per kill, '''+150 XP''' per headshot).
+* Your total XP displays on the stamina bar and floats above your head in the Lobby (<code>★ XP</code>).
+
+=== Smartphone Apps & Live Stream Rules (<code>P</code> / [[Phone]]) ===
+Press '''<code>P</code>''' (or equip the [[Phone]] tool and click '''LMB''') to open the Smartphone UI:
+* '''Flappy Bird:''' A 60 FPS playable arcade mini-game with persistent session high-score tracking (<code>TAP / SPACE TO FLAP!</code>). Playable '''anytime''', even while hiding.
+* '''Live Stream App:''' Strictly locked offline during normal rounds and unlocked '''only during the Livestream Special Round'''.
+** '''Broadcasting:''' Any living player can tap '''● GO LIVE''' to broadcast their POV. Up to 2 Hider bots and 1 Seeker bot automatically go live during Livestream rounds.
+** '''Spectating:''' Hiders and non-Seekers can tap any active streamer in the roster to watch their live bodycam feed with <code>◄ PREV</code> / <code>NEXT ►</code> switching and reactive simulated viewer chat (reacting when enemies close within 40 studs, on headshots, or when police arrive).
+** '''Seeker Restriction & Bonus:''' Seekers '''cannot view''' other players' livestreams (preventing free wallhacks), but gain '''2X XP''' while broadcasting!
+
+[[Category:Game Overview]]
+[[Category:Mechanics]]

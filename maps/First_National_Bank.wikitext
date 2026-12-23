@@ -1,0 +1,47 @@
+{{Infobox map
+| title = First National Bank
+| internal_name = Bank
+| game_mode = Hide & Seek
+| seeker_hp = 200 (150 Special)
+| forced_weapon = None (Choice)
+| armed_hiders = 1 Random (Service Pistol)
+| hiding_phase = 25s
+| police_arrival = 1:00 (+1:00 Waves)
+| time_of_day = Night (21:30)
+| bounds = X: -100..100, Z: -72..104
+}}
+'''First National Bank''' is the opening battleground of '''Bodycam Hide & Seek''', pitting an armed Seeker against 10 Hiders—one of whom secretly carries a [[HiderPistol|Service Pistol]]—inside a neoclassical marble bank complex at night.
+
+== Connected Lore: Metro City Incident #01 ==
+At '''21:30''', silent vault alarms tripped across Metro City's Financial District. An armored transport truck sat idling by the east curb of First National Bank when an unidentified gunman breached the grand double-glass front doors. With Metro PD Precinct 09 stretched thin by simultaneous citywide alerts, dispatchers put a '''1:00 perimeter lockdown''' in motion while trapped civilians and an off-duty bank guard scrambled between the Vault, the CCTV Security suite, and the upper U-shaped mezzanine.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble) choosing [[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]].
+* '''Hiders:''' 10 Hiders (100 HP); '''1 random Hider''' spawns with a [[HiderPistol|Service Pistol]].
+* '''Police:''' Metro SWAT breaches from the south boulevard at '''1:00''' (4 officers) with 5-officer waves every '''1:00''' thereafter.
+
+== Architecture & Key Landmarks ==
+Built across a 174×118-stud marble floorplan with a 24-stud vaulted ceiling and dual staircases climbing to a connected '''U-shaped Mezzanine''' (Y = 12.6):
+* '''Exterior Plaza & Armored Truck:''' Six neoclassical marble columns front the grand double-glass entrance beneath a gold-trimmed <code>FIRST NATIONAL BANK</code> pediment. A parked '''armored bank truck''' sits on the east road (X = 46, Z = 86), while four jumpable storefront windows flank the main doors.
+* '''Grand Lobby & Reception:''' Dominated by four massive marble columns, red velvet stanchions, indoor planters, and a central reception desk.
+* '''The Bank Vault (NW):''' Protected by a massive circular steel vault door swung open at an angle, a sliding steel-barred <code>VaultGate</code>, and a side swing door. Inside lie '''Gold Bar Pallets''', '''Cash Pallets''', and wall-mounted '''Safety Deposit Boxes'''.
+* '''Teller Row & Back Office Hall (Center-North):''' Five teller stations separated by '''reinforced 65 HP breakable teller glass'''—stronger than standard 15 HP windows—leading to a central wooden door into the rear safe-cart corridor.
+* '''Manager's Office & Conference Suite (NE):''' Executive wooden desk, bookshelf, corner floor safe, and a 12-stud conference table with two breakable interior windows overlooking the lobby.
+* '''Security CCTV Room (SW, Ground):''' Tucked beneath the West Mezzanine; houses glowing green-LED server racks, twin operator desks, and a live camera monitor display (<code>CAM 01: LOBBY • CAM 02: VAULT • CAM 03: TELLER • CAM 04: STREET</code>).
+* '''Restrooms (SE, Ground):''' Three partitioned stalls with swinging doors and a marble sink counter directly beneath the East Mezzanine.
+* '''U-Shaped Mezzanine (Upper Floor, Y = 12.6):''' Reached via '''dual smooth marble staircases''' (X = ±38.5) with open undersides. A 86-stud '''Mezzanine Bridge''' connects the West Breakroom (stocked with twin vending machines and crate stacks) to the East Storage Lounge, bordered by breakable glass railings.
+
+== Tactical Strategies ==
+
+=== For Hiders ===
+* '''Use the Mezzanine Loop:''' Because both staircases climb from the center lobby and connect across the south Mezzanine Bridge, you can constantly rotate above the Seeker, shatter a glass railing to drop down behind them, and slip into Security or Restrooms.
+* '''Play the Armed Card Late:''' If you are the single armed Hider, avoid firing wild shots during the first 30 seconds. Wait until the Seeker commits to inspecting the Vault's deposit boxes or climbs a staircase, then ambush with <code>[G]</code> Push or 48-damage [[HiderPistol]] headshots.
+* '''Reinforced Teller Glass:''' Teller windows have '''65 HP''' instead of 15 HP—you cannot sprint straight through them, so use them as partial bullet shields before a [[Crowbar]] or gunfire shatters them.
+
+=== For Seekers ===
+* '''Clear Under the Mezzanine Early:''' Security CCTV (SW) and Restroom Stalls (SE) contain tight corners and multiple hiding spots. Clear them before climbing to the Mezzanine so the armed Hider doesn't shoot you in the back on the stairs.
+* '''Watch the 1:00 Boulevard Breach:''' Police SWAT spawns along the south road and armored truck; hold an elevated angle from the Mezzanine Bridge or smash a front storefront window to intercept officers as they enter the columns.
+
+[[Category:Maps]]
+[[Category:Hide and Seek Maps]]

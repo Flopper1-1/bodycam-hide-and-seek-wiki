@@ -1,0 +1,45 @@
+{{Infobox map
+| title = ISS — International Space Station
+| internal_name = ISS
+| game_mode = Juggernaut (Orbital Escape)
+| seeker_hp = 3,000
+| forced_weapon = None (Choice)
+| armed_hiders = All (Laser AR-15)
+| hiding_phase = 25s
+| police_arrival = No Police • 1:00 Escape Pods
+| time_of_day = Orbit Midnight (00:00)
+| bounds = X: -108..108, Z: -76..110
+}}
+'''ISS — International Space Station''' launches the conflict into low Earth orbit: a '''3,000 HP Juggernaut''' boards from the EVA docking apron against '''10 orbital defenders''' wielding [[LaserAR15|Laser AR-15]] plasma carbines. With '''no Police SWAT reinforcements''' ever arriving in space, Hiders must hold out for '''1:00''' until the '''North Escape Pods''' unlock.
+
+== Connected Lore: Metro City Incident #07 (Orbital Extension) ==
+After Horizon Corp's terrestrial servers were seized during the 88F penthouse raid, an emergency encrypted uplink triggered aboard Horizon's partnered orbital laboratory on the '''International Space Station'''. At orbital midnight ('''00:00'''), an unauthorized armored operative EVA-walked onto the south docking deck outside the moored Crew Capsule. Cut off from Metro PD jurisdiction 400 kilometers above Earth, the station crew unlocked their [[LaserAR15]] plasma armory and initiated the 60-second spin-up sequence for the three northern Escape Pods.
+
+== Mode & Match Rules ==
+* '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (<code>isISS = true</code>, <code>noPolice = true</code>).
+* '''Juggernaut:''' 1 Seeker with '''3,000 HP''' and free choice of Seeker weapon ([[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]]).
+* '''Hiders (ISS Defenders):''' All 10 Hiders spawn with '''100 HP''' and an orbital [[LaserAR15]].
+* '''No Police / 1:00 Escape Pods:''' Police never spawn. Instead, at '''1:00''' (<code>ISS_ESCAPE_POD_TIME = 60</code>), the three '''Escape Pod Airlocks''' in the North Escape Tunnel activate (beacons turn green, <code>[F]</code> prompt enables). Any single living Hider entering/triggering a pod immediately wins the round ('''HIDERS ESCAPED ORBIT!''') and earns '''+150 XP'''.
+
+== Architecture & Key Landmarks ==
+A single-level (Y = 0.4), claustrophobic network of pressurized modular orbital tunnels surrounded by open space:
+* '''South EVA Docking Deck (Exterior):''' Open diamond-plate spacewalk apron lined with glowing cyan docking alignment strips, titanium EVA guardrails, orbital truss floodlights, and a scenic '''moored Crew Capsule''' off the starboard edge. Three double-glass airlock doors connect the deck to the station interior.
+* '''Exterior Orbital Arrays & Earth Horizon:''' Giant twin golden-glass '''Solar Array Wings''' and trusses flank the port and starboard hull, a '''Canadarm Boom''' extends off the northeast hull, and the glowing blue curve of '''Earth''' illuminates the north Cupola viewports.
+* '''Pressurized Hull Cores & Ribbed Tunnels:''' Eight solid padded NASA module cores (<code>HullCoreSW1/2</code>, <code>SE1/2</code>, <code>NW1/2</code>, <code>NE1/2</code>) carve the station into interlocking ribbed corridors with 13.4-stud low pressurized ceilings.
+* '''Unity Hub (Center, Z = 3):''' Central diamond-plate intersection flanked by interactive double airlock bulkheads (<code>UnityDoorW</code> / <code>UnityDoorE</code>).
+* '''Destiny, Columbus & Kibo Corridors:''' Lab tunnel wings stocked with white payload consoles, dispensers, and crate stacks, separated by bulkhead airlock doors leading north.
+* '''North Escape Tunnel & 3 Escape Pods (Z = -50):''' Stretches beneath the three north '''Cupola Earth Viewports''' and a glowing sign reading <code>▲ ESCAPE POD BAY — NORTH ▲</code>. Houses '''<code>Pod_1</code>''' (West, X = -78), '''<code>Pod_2</code>''' (Center, X = 0), and '''<code>Pod_3</code>''' (East, X = +78)—walkable open airlock pads whose overhead beacons shift from red to bright green at 1:00.
+
+== Tactical Strategies ==
+
+=== For Hiders (ISS Defenders) ===
+* '''Survive Until 1:00, Then Sprint for Any Pod:''' You do not need to drain all 3,000 HP to win—only one Hider needs to reach an active green Escape Pod at 1:00!
+* '''Use the Laser AR-15's Mobility:''' Unlike heavy ballistic rifles, the [[LaserAR15]] lets you sprint-shoot and keeps '''75 max stamina'''. Kite the Juggernaut through the 8 tunnel loops and punish them with 53.2-damage headshots if they chase aggressively.
+* '''Split Across West, Center, and East Pods:''' Because <code>Pod_1</code>, <code>Pod_2</code>, and <code>Pod_3</code> span X = -78 to +78, the Juggernaut cannot guard all three simultaneously.
+
+=== For the Juggernaut (3,000 HP) ===
+* '''Mobility Matters After 1:00:''' Choosing the [[Glock19]] (<code>+3.2</code> speed) or [[Uzi]] (<code>+2.2</code> speed) lets you patrol the North Escape Tunnel fast enough to contest all three pods, whereas an [[M4A1]]/[[AK47]] caps your stamina at 50%.
+* '''Hold the North Bulkhead Chokes:''' Before 1:00, push defenders out of the Columbus, Destiny, and Kibo northern doors so nobody is camping right next to the pods when beacons turn green.
+
+[[Category:Maps]]
+[[Category:Juggernaut Maps]]

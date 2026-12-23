@@ -1,0 +1,33 @@
+{{Infobox weapon
+| title = Bandage
+| internal_name = Bandage
+| subtitle = Use [LMB] to Heal +50 HP
+| kind = Utility (Medical)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| use_time = 1.4s (0.9s consume delay)
+| heal_amount = +50 HP
+| walk_speed = +0.5
+| stat_mobility = 100
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Bandage''' is a single-use medical dressing found in world pickups across all maps.
+
+== Overview ==
+Clicking '''LMB''' while holding a Bandage applies a rapid field dressing, restoring '''+50 HP''' (capped at the user's <code>MaxHealth</code>). On a standard 100 HP Hider or Police officer, one Bandage restores half your total health pool—and removes the sub-55% blood-drip trail that gives away wounded players!
+
+== Mechanics ==
+* '''Server-Validated Use:''' Consumes the Bandage after a '''0.9s''' server delay (with '''1.4s''' client use animation). You must remain alive and keep the Bandage equipped until the 0.9s timer finishes for the heal to register.
+* '''Light Carry:''' Grants '''+0.5 walk speed bonus''' and draws in '''0.26s'''.
+
+== Tactical Tips ==
+* '''Stop Bleeding Trails:''' In <code>BloodServer</code>, entities below 55% HP drip blood onto the floor every 1.35s while moving. Using a Bandage pushes you back above 55 HP and erases your blood trail.
+* '''Value for Juggernauts & Seekers:''' Anyone alive can pick up world items with <code>[F]</code>—Seekers who grab a spare Bandage can recover 50 HP after surviving an armed Hider ambush or SWAT volley.
+
+== Lore ==
+Standard trauma gauze packed inside Metro EMS first-aid kits, hospital supply carts, and commercial airliner emergency bags.
+
+[[Category:Weapons]]
+[[Category:Utilities]]

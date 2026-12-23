@@ -1,0 +1,94 @@
+{{DISPLAYTITLE:Game Modes & Special Rounds}}
+'''Bodycam Hide & Seek''' features '''three core game modes''' dictated by the active map (or forced by Studio/Moderator overrides) and '''four Special Round mutators''' that trigger automatically every 5th round on eligible maps.
+
+== Round Structure & Timings ==
+{| class="wikitable"
+! Parameter !! Value !! Description
+|-
+| <code>TOTAL_PARTICIPANTS</code> || '''11''' || Total roster slots per standard round (human players + AI fill bots).
+|-
+| <code>INTERMISSION_TIME</code> || '''12s''' || Lobby warm-up and map preview before loading.
+|-
+| <code>HIDING_TIME</code> || '''25s''' || Hider head start (skipped on <code>simultaneousSpawn</code> maps: Superstore & Neighborhood).
+|-
+| <code>POLICE_ARRIVAL_TIME</code> || '''60s''' (1:00) || Time into Seeking phase when first Metro PD SWAT wave arrives (disabled on ISS).
+|-
+| <code>REINFORCEMENT_INTERVAL</code> || '''60s''' (1:00) || Cadence of subsequent SWAT reinforcement waves.
+|-
+| <code>MAX_SEEK_TIME</code> || '''360s''' (6:00) || Hard round timer; surviving to 6:00 awards Hiders (or Police on Team War) the win.
+|-
+| <code>ROUND_END_TIME</code> || '''11s''' || Duration of the end-of-round '''Metro City Newspaper''' forensic summary.
+|}
+
+=== Metro PD Police & Reinforcements ===
+* '''Wave Sizes:''' Initial wave deploys '''4 officers''' (<code>POLICE_WAVE_INITIAL = 4</code>); every subsequent wave deploys '''5 officers''' (<code>POLICE_WAVE_REINFORCEMENT = 5</code>), up to a server cap of '''14 living Police''' (<code>MAX_POLICE_ALIVE = 14</code>).
+* '''Human Priority:''' Dead or lobby-waiting human players (who are not Seekers) are deployed as Police '''first''' before remaining slots are filled with AI SWAT bots.
+* '''Officer Loadout:''' '''100 HP''', walk speed '''15''', sprint speed '''24''', equipped with either an [[M4A1]] or [[AK47]], and full <code>AXON BODY 4 // SWAT</code> HUD.
+* '''Beacons & Sirens:''' When Police arrive, exterior red/blue <code>PoliceBeacons</code> begin flashing at 0.28s intervals and sirens sound across the map.
+
+== Core Game Modes ==
+
+=== 1. Hide & Seek ===
+* '''Maps:''' [[First National Bank]], [[St. Mercy General Hospital]], [[Horizon Tower High Rise]].
+* '''Roster:''' '''1 Seeker''' ('''200 HP''', or '''150 HP''' during Special Rounds) vs '''10 Hiders''' ('''100 HP''').
+* '''Armament:''' Seekers choose from [[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]] (R$100 pass). Hiders start unarmed ([[Fists]] + [[Phone]]) except on Bank and High-Rise, where '''1 random Hider''' receives a [[HiderPistol]].
+* '''Win Conditions:'''
+** '''Hiders & Police Win:''' Eliminate all Seekers, OR survive until the 6:00 timer expires.
+** '''Seekers Win:''' Eliminate all Hiders and all active Police officers.
+
+=== 2. Juggernaut ===
+Four maps transform the Seeker into an armored '''Juggernaut''' boss (wearing heavy Juggernaut armor via <code>BotFactory.ApplyJuggernautArmor</code>) against heavily armed defenders. Every living Hider is armed.
+{| class="wikitable"
+! Map Variant !! Juggernaut HP !! Forced Weapon !! Defender Force !! Unique Rules
+|-
+| [[Metro PD Precinct 09]] || '''750 HP''' || [[AK47]] || 10 Armed Officers ([[HiderPistol]]) || 25s Hiding delay; Police breach at 1:00
+|-
+| [[MegaMart Abandoned Superstore]] || '''3,500 HP''' || [[M249]] || 10 SWAT Defenders ([[M4A1]]/[[AK47]]) || '''Simultaneous spawn''' (0s hiding); SWAT reinforcements every 1:00
+|-
+| [[ISS International Space Station]] || '''3,000 HP''' || Choice (M4A1/AK47/Glock/Uzi) || 10 Astronauts ([[LaserAR15]]) || '''No Police'''; '''Escape Pods''' unlock at '''1:00'''
+|-
+| [[Metro International Airport Terminal B]] || '''4,000 HP''' || [[SamuraiBlade]] || 10 Armed Defenders ([[HiderPistol]]) || '''Unpushable''' (immune to Push <code>[G]</code> & knockback); Police at 1:00
+|}
+*(Note: If a Juggernaut round is forced on another map via Studio/Mod tools, Juggernaut HP defaults to <code>JUGGERNAUT_HP = 750</code>.)*
+
+=== 3. Team War ===
+* '''Map:''' [[Oakridge Estates Neighborhood]].
+* '''Roster:''' '''6 Red Team vs 6 Blue Team''' (<code>TEAM_WAR_PER_TEAM = 6</code>, '''100 HP''' each), all armed with [[Glock19]] pistols. Human players are balanced evenly across Red and Blue.
+* '''Simultaneous Spawn:''' No hiding phase—both factions spawn immediately in their respective suburban houses and clash across the street.
+* '''1:00 Police Intervention:''' At '''1:00''' (and every 1:00 thereafter), Metro PD SWAT arrives to '''eliminate BOTH Red and Blue teams'''.
+* '''Win Conditions:'''
+** '''Red / Blue Victory (Pre-Police):''' Wipe out the opposing team before Police arrive at 1:00.
+** '''Red / Blue Victory (Post-Police):''' Wipe out the opposing team '''and''' all deployed Police officers.
+** '''Police Victory:''' Police eliminate every remaining Red and Blue fighter.
+** '''Police Lockdown:''' If time expires at 6:00, Neighborhood is placed under SWAT lockdown (Police win).
+
+== Special Rounds ==
+Every '''5th round''' (<code>SPECIAL_ROUND_INTERVAL = 5</code>) on non-Juggernaut, non-TeamWar maps (i.e., Bank, Hospital, or High-Rise), one of '''four Special Round mutators''' is randomly triggered. Seekers spawn with '''150 HP''' (<code>SEEKER_HP_SPECIAL</code>) when 2 Seekers are active or on Special Rounds.
+
+=== Double Trouble ===
+* '''Roster Shift:''' Spawns '''2 Seekers''' ('''150 HP''' each) vs '''9 Hiders'''.
+* '''The Betrayal Rule:''' Cooperation is temporary. The instant '''all Hiders are dead''' while '''2 or more Seekers remain alive''', <code>SeekerBetrayal</code> activates automatically:
+** A server banner announces: ''"ALL HIDERS DOWN — BETRAYAL! Eliminate the other Seeker BEFORE Police arrive!"'' (or <i>"AND all Police to win!"</i> if SWAT has already breached).
+** Friendly-fire protection between Seekers turns off—the two Seekers must duel to the death, and only the '''last surviving Seeker''' (with all Police eliminated) wins the round.
+
+=== Lights Out ===
+* '''Blackout Environment:''' Lighting switches to midnight (<code>ClockTime = 0.0</code>, <code>Brightness = 0.12</code>, near-black ambient). Every interior <code>PointLight</code>, <code>SpotLight</code>, and <code>SurfaceLight</code> on the map is disabled (except exterior <code>PoliceBeacons</code>), and glowing <code>LightPanel</code> ceiling fixtures turn dark.
+* '''Flashlight Access:''' Pressing '''<code>T</code>''' toggles the tactical flashlight for '''everyone''', including Hiders!
+
+=== Livestream ===
+* '''Unlocks Smartphone Streaming:''' Sets <code>LiveStreamRound = true</code>, enabling the '''Live Stream App''' on the [[Phone|Smartphone]] (<code>P</code>).
+* '''Auto-Streamers:''' Up to '''2 Hider bots''' and '''1 Seeker bot''' automatically start broadcasting at round start so the feed always has active POVs and live viewer chat.
+* '''Seeker Rules & 2X XP:''' Seekers who tap '''● GO LIVE''' earn '''2X XP''' on all kills ('''+100 XP''' body, '''+150 XP''' headshot), but are strictly barred from spectating other players' streams.
+
+=== Friendly Fire ===
+* '''No Safe Fire:''' Sets <code>FriendlyFire = true</code> across the entire match.
+* Every role (except Lobby) can damage and kill '''anyone''', including their own teammates, via gunfire, melee swings, and <code>[G]</code> Tactical Push. Watch your angles and muzzle discipline!
+
+== ISS Escape Pods Mechanic ==
+Exclusive to [[ISS International Space Station]]:
+* No Metro PD Police ever arrive in orbit (<code>noPolice = true</code>).
+* At '''1:00''' into the Seeking phase (<code>ISS_ESCAPE_POD_TIME = 60</code>), the three '''Escape Pod Airlocks''' (<code>Pod_1</code>, <code>Pod_2</code>, <code>Pod_3</code>) along the North Escape Tunnel switch from red to glowing '''green beacons''' and enable their <code>[F]</code> launch prompts.
+* The first living Hider (human or AI bot) to reach an active pod and trigger it immediately launches to safety—awarding '''+150 XP''' and an instant '''HIDERS ESCAPED ORBIT!''' victory.
+
+[[Category:Game Modes]]
+[[Category:Special Rounds]]

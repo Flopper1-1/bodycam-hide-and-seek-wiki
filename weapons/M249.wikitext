@@ -1,0 +1,43 @@
+{{Infobox weapon
+| title = M249 Machine Gun
+| internal_name = M249
+| subtitle = 5.56mm Belt-Fed LMG • 100-Rnd Box
+| kind = Firearm (Light Machine Gun)
+| mode = Full-Auto
+| damage = 28
+| headshot_mult = 1.85× (51.8 HS)
+| fire_rate = 0.072s (~833 RPM)
+| mag_size = 100
+| reload_time = 3.4s
+| equip_time = 1.15s
+| range = 320 studs
+| hip_spread = 2.3°
+| ads_spread = 0.72°
+| recoil_pitch = 1.3
+| recoil_yaw = 0.65
+| walk_speed = -3.8
+| stamina_cap = 50% (No Sprint-Shoot)
+| stat_damage = 84
+| stat_rate = 94
+| stat_mobility = 46
+| availability = Locked to MegaMart Superstore Juggernaut (3,500 HP)
+}}
+The '''M249 Machine Gun''' is a belt-fed 5.56mm light machine gun reserved exclusively for the '''3,500 HP Juggernaut''' during the raid on [[MegaMart Abandoned Superstore]].
+
+== Overview ==
+Built to fight an entire 10-man SWAT garrison simultaneously, the M249 pairs a massive '''100-round box magazine''' with an '''~833 RPM''' fire rate (<code>0.072s</code>) and '''28 damage''' per shot ('''51.8 headshot damage'''). Its raw sustained DPS allows the Juggernaut to shred warehouse aisles, shatter checkout glass, and suppress reinforcements without pausing to reload.
+
+== Handling & Mechanics ==
+* '''Heaviest Mobility Penalty:''' Reduces speed by <code>-3.8</code> studs/s, caps stamina at '''50%''', disables sprint-shooting (<code>noSprintShoot = true</code>), and takes '''1.15s''' to draw.
+* '''Marathon Reload:''' Reloading the 100-round belt takes '''3.4 seconds''' (mag out at 24%, mag in at 64%, bolt rack at 86%). Note that because the M249 is a Juggernaut-exclusive weapon, you also keep [[Fists]] on your hotbar—holstering mid-reload freezes your reload progress safely behind cover.
+* '''Suppression Spread:''' Hip-fire spread is '''2.3°''' and ADS spread is '''0.72°''', favoring sustained corridor fire over sniper precision.
+
+== Tactical Tips ==
+* '''Sweep the Aisles:''' On [[MegaMart Abandoned Superstore]], you spawn simultaneously with 10 SWAT Defenders wielding [[M4A1]]s and [[AK47]]s. Do not reload in the open checkout lanes—use the full 100-round box to clear two aisles before falling back behind the concrete Stockroom wall.
+* '''Don't Chase Fast Flankers Forever:''' With <code>-3.8</code> walk speed, switch briefly to [[Fists]] (<code>+1.0</code> walk speed bonus) when rotating between the Pharmacy and Electronics wings.
+
+== Lore ==
+Originally bolted onto Metro SWAT armored response vehicles, this squad automatic weapon was stripped from its mount by the rogue Superstore Juggernaut before the MegaMart siege began. Surveillance audio captured uninterrupted 8-second bursts echoing across the abandoned checkout aisles.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

@@ -1,0 +1,39 @@
+{{Infobox weapon
+| title = Box Cutter
+| internal_name = BoxCutter
+| subtitle = Fast Slash • Inflicts Bleed
+| kind = Melee (Blade)
+| mode = Semi-Auto
+| damage = 28
+| headshot_mult = 1.6× (44.8 HS)
+| fire_rate = 0.34s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.24s
+| range = 6.2 studs
+| walk_speed = +0.8
+| bleed = 4 DPS for 4.0s (+16 dmg)
+| stat_damage = 58
+| stat_rate = 90
+| stat_mobility = 96
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Box Cutter''' is a fast-swinging utility blade found among random world pickups across all maps.
+
+== Overview ==
+With a '''0.34s swing cooldown'''—the quickest melee attack in the game—the Box Cutter deals '''28 base damage''' ('''44.8 headshot damage''') plus a '''4 DPS bleed effect for 4.0 seconds''' ('''16 additional bleed damage''', totaling '''44 body / 60.8 headshot damage''' per strike). It draws in '''0.24s''' and grants a '''+0.8 walk speed bonus'''.
+
+== Handling & Mechanics ==
+* '''Bleed DoT:''' Each hit triggers a 4-second server bleed tick (<code>4 damage/sec</code>) that splashes fresh blood effects and finishes off wounded targets even if they break line of sight.
+* '''High Mobility:''' With '''96 stat mobility''' and no stamina penalty, you can weave in and out of melee range quickly.
+* '''No Block:''' Unlike [[Fists]] or the [[SamuraiBlade]], the Box Cutter cannot block incoming damage.
+
+== Tactical Tips ==
+* '''Hit-and-Run Bleed:''' On [[St. Mercy General Hospital]] or [[First National Bank]], ambush a Seeker right after shoving them with <code>[G]</code>, land two headshots (<code>44.8 × 2 + bleed</code>), and retreat before they stand up.
+* '''Track Wounded Targets:''' Bleed ticks trigger blood visuals and lower the target's HP below 55%, causing them to leave blood drips while moving.
+
+== Lore ==
+Left behind on warehouse pallets, mega-store stockrooms, and hospital supply carts, the humble retractable box cutter proved terrifyingly effective in tight corridors during Metro City's blackouts.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]

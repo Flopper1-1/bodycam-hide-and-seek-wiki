@@ -1,0 +1,40 @@
+{{Infobox weapon
+| title = Crowbar
+| internal_name = Crowbar
+| subtitle = Heavy Strike • Breaches Glass
+| kind = Melee (Blunt / Breaching)
+| mode = Semi-Auto
+| damage = 42
+| headshot_mult = 1.5× (63 HS)
+| fire_rate = 0.68s
+| mag_size = 0
+| reload_time = —
+| equip_time = 0.34s
+| range = 6.8 studs
+| walk_speed = -0.3
+| glass_mult = 3.0× (126 glass dmg)
+| knockback = 26
+| stat_damage = 88
+| stat_rate = 48
+| stat_mobility = 78
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Crowbar''' is a heavy iron breaching tool spawning in world pickup pools, prized for massive single-hit melee damage and instant reinforced glass destruction.
+
+== Overview ==
+Delivering '''42 body damage''' ('''63 headshot damage''') at a generous '''6.8-stud reach''', the Crowbar hits harder per swing than any pickup weapon. Its '''3.0× glass multiplier''' deals '''126 damage to glass''' per strike—shattering even '''65 HP reinforced bank teller and precinct intake windows''' in one blow—while applying '''26 knockback''' to enemies.
+
+== Handling & Mechanics ==
+* '''Heavy Swing Cadence:''' Swings once every '''0.68s''' and draws in '''0.34s''', slightly slowing movement by '''-0.3'''.
+* '''Breaching Utility:''' Destroys standard 15 HP glass, 65 HP reinforced glass, and wooden crates effortlessly.
+* '''No Block:''' Cannot block with <code>RMB</code>.
+
+== Tactical Tips ==
+* '''Silent-Free Window Breaching:''' When a locked door blocks your escape, swap to the Crowbar to smash open interior windows (such as Horizon Tower's Glass Meeting Pods or Bank teller partitions) in a single swing and create a new escape route.
+* '''Ambush Alpha Strike:''' Pair a <code>[G]</code> Tactical Shove with a headshot Crowbar swing (12 + 63 = 75 damage) to cripple a pursuing Seeker instantly.
+
+== Lore ==
+Standard emergency gear carried by Metro City maintenance crews and SWAT entry teams alike, red steel crowbars littered every construction floor and loading dock when the first lockdowns hit.
+
+[[Category:Weapons]]
+[[Category:Melee Weapons]]

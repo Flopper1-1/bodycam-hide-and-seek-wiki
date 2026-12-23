@@ -1,0 +1,35 @@
+{{Infobox weapon
+| title = Flashbang
+| internal_name = Flashbang
+| subtitle = Throw [LMB] • Blind & Stun Seekers
+| kind = Throwable (Tactical)
+| mode = Semi-Auto (Single Use)
+| damage = 0
+| mag_size = 1
+| equip_time = 0.26s
+| fire_rate = 0.8s (0.42s throw delay)
+| range = 60 studs (throws up to 32 studs)
+| stun_radius = 24 studs
+| stun_duration = 2.8s
+| walk_speed = +0.4
+| stat_mobility = 95
+| availability = World Pickup (PICKUP_POOL)
+}}
+The '''Flashbang''' is a single-use stun grenade found in world pickups across all maps.
+
+== Overview ==
+Thrown up to '''32 studs''' ('''0.42s''' server throw delay), the Flashbang detonates in a wide '''24-stud radius''', blanketing nearby players' bodycam screens in a blinding whiteout flash and '''stunning enemy AI bots for 2.8 seconds'''.
+
+== Mechanics ==
+* '''Player Whiteout:''' All players within <code>24 studs</code> of the blast experience a sudden whiteout flash (intensity scaled from <code>0.25</code> at edge to <code>1.0</code> point-blank) accompanied by ringing flashbang audio that fades over '''2.8 seconds'''.
+* '''AI Seeker Stun:''' Any hostile AI bot inside the 24-stud blast radius receives <code>StunnedUntil = os.clock() + 2.8</code>, halting their pursuit and gunfire for nearly 3 full seconds.
+
+== Tactical Tips ==
+* '''Breach & Escape:''' Throw a Flashbang through a doorway—or through shattered glass—right before rushing past a Seeker or Juggernaut.
+* '''Combine With Headshots:''' On [[Metro International Airport Terminal B]] or [[MegaMart Abandoned Superstore]], stunning an AI Juggernaut for 2.8s gives armed defenders free stationary headshot windows.
+
+== Lore ==
+M84-pattern distraction devices carried by Metro SWAT entry teams—often dropped around precinct armories, bank lobbies, and terminal security lanes during chaotic raids.
+
+[[Category:Weapons]]
+[[Category:Throwables]]
