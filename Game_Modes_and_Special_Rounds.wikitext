@@ -31,7 +31,7 @@
 === 1. Hide & Seek ===
 * '''Maps:''' [[First National Bank]], [[St. Mercy General Hospital]], [[Horizon Tower High Rise]].
 * '''Roster:''' '''1 Seeker''' ('''200 HP''', or '''150 HP''' during Special Rounds) vs '''10 Hiders''' ('''100 HP''').
-* '''Armament:''' Seekers choose from [[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]] (R$100 pass). Hiders start unarmed ([[Fists]] + [[Phone]]) except on Bank and High-Rise, where '''1 random Hider''' receives a [[HiderPistol]].
+* '''Armament:''' Seekers choose from [[M4A1]], [[AK47]], [[SPAS12]] (free), [[Glock19]], [[Uzi]] (R$100 pass), or [[RPG]] (R$250 pass). Hiders start unarmed ([[Fists]] + [[Phone]]) except on Bank and High-Rise, where '''1 random Hider''' receives a [[HiderPistol]]. Cautious unarmed Hiders also scavenge safe dropped guns during the round.
 * '''Win Conditions:'''
 ** '''Hiders & Police Win:''' Eliminate all Seekers, OR survive until the 6:00 timer expires.
 ** '''Seekers Win:''' Eliminate all Hiders and all active Police officers.
@@ -45,7 +45,7 @@ Four maps transform the Seeker into an armored '''Juggernaut''' boss (wearing he
 |-
 | [[MegaMart Abandoned Superstore]] || '''3,500 HP''' || [[M249]] || 10 SWAT Defenders ([[M4A1]]/[[AK47]]) || '''Simultaneous spawn''' (0s hiding); SWAT reinforcements every 1:00
 |-
-| [[ISS International Space Station]] || '''3,000 HP''' || Choice (M4A1/AK47/Glock/Uzi) || 10 Astronauts ([[LaserAR15]]) || '''No Police'''; '''Escape Pods''' unlock at '''1:00'''
+| [[ISS International Space Station]] || '''3,000 HP''' || '''[[LaserAK47]]''' || 10 Astronauts ([[LaserAR15]]) || '''No Police'''; '''Escape Pods''' unlock at '''1:00'''
 |-
 | [[Metro International Airport Terminal B]] || '''4,000 HP''' || [[SamuraiBlade]] || 10 Armed Defenders ([[HiderPistol]]) || '''Unpushable''' (immune to Push <code>[G]</code> & knockback); Police at 1:00
 |}

@@ -166,7 +166,7 @@
       <origin>2004</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="10085" sha1="3ig4r7zbf4v45dze5ghmn3kyckcqszh" xml:space="preserve">{{DISPLAYTITLE:Bodycam Hide &amp; Seek Wiki}}
+      <text bytes="10890" sha1="0zkieurnvauk20davairp8agbs30zzl" xml:space="preserve">{{DISPLAYTITLE:Bodycam Hide &amp; Seek Wiki}}
 '''Bodycam Hide &amp; Seek [EARLY ACCESS]''' is a tactical, first-person bodycam survival and CQB shooter set across the fractured districts of '''Metro City''' and its orbital research outpost. Up to '''11 participants''' (human players plus intelligent AI fill bots) clash in tense asymmetrical standoffs: a heavily armed '''Seeker''' (or armored '''Juggernaut''') hunts down hidden or armed '''Hiders''' until either side falls—or '''Metro PD SWAT''' breaches the perimeter one minute into the firefight.
 
 {{Note|'''Early Access Notice:''' Features, weapon balancing, and map layouts are in active development. All statistics on this wiki are verified directly against the current game build.}}
@@ -176,8 +176,8 @@
 ! Category !! Primary Hub !! Key Subpages
 |-
 | '''Arsenal &amp; Gear'''
-| [[Weapons|Weapons &amp; Equipment (17)]]
-| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
+| [[Weapons|Weapons &amp; Equipment (20)]]
+| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[LaserAK47]], [[SPAS12]], [[RPG]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
 |-
 | '''Locations'''
 | [[Maps|Map Rotation (8 Maps)]]
@@ -190,7 +190,7 @@
 
 == Core Gameplay Loop ==
 Every match cycles through four structured phases managed by the server:
-# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), inspect the four Seeker loadout pedestals (&lt;code&gt;M4A1&lt;/code&gt;, &lt;code&gt;AK47&lt;/code&gt;, &lt;code&gt;Glock19&lt;/code&gt;, and the &lt;code&gt;Uzi&lt;/code&gt; Game Pass), and preview the next map.
+# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), choose from the 6-slot Seeker loadout bar (&lt;code&gt;M4A1&lt;/code&gt;, &lt;code&gt;AK47&lt;/code&gt;, free &lt;code&gt;SPAS12&lt;/code&gt;, &lt;code&gt;Glock19&lt;/code&gt;, R$100 &lt;code&gt;Uzi&lt;/code&gt; Pass, and R$250 &lt;code&gt;RPG&lt;/code&gt; Pass), and preview the next map.
 # '''Hiding Phase (25s):''' Hiders spawn inside the active map to break sightlines, close doors, and scavenge up to '''15''' random world pickups (melee weapons, medical supplies, and throwables). Seekers remain in the Lobby during this warm-up—'''except''' on &lt;code&gt;simultaneousSpawn&lt;/code&gt; maps ([[MegaMart Abandoned Superstore]] and [[Oakridge Estates Neighborhood]]), where combat starts immediately.
 # '''Seeking / Combat Phase (up to 6:00 / 360s):''' Seekers deploy into the map. Unless a map disables police ([[ISS International Space Station]]), '''Metro PD SWAT''' breaches at '''1:00''' (4 officers initially) with additional '''5-officer reinforcement waves every 1:00''' thereafter, capped at '''14 live officers'''. Waiting or eliminated human Hiders are prioritized to deploy as Police officers!
 # '''Round End (11s):''' A forensic '''Metro City Newspaper''' summary broadcasts total casualties, headshots, shots fired, broken glass panes, top weapon, and primary suspect before resetting players to the Lobby.
@@ -217,7 +217,7 @@ Every match cycles through four structured phases managed by the server:
 |}
 * '''Stamina Pool:''' Base maximum stamina is '''100'''. Sprinting drains '''22/sec''', and regenerates at '''18/sec''' after a '''1.2s''' delay.
 * '''Exhaustion Threshold:''' Draining stamina to zero triggers &lt;code&gt;IsExhausted&lt;/code&gt;; you cannot sprint again until stamina recovers to '''20''' (or 50% of capped max stamina).
-* '''Rifle &amp; LMG Stamina Cap:''' Holding heavy rifles ([[M4A1]], [[AK47]], [[M249]]) cuts maximum stamina by '''50%''' (to '''50''') and enforces &lt;code&gt;noSprintShoot&lt;/code&gt;—you cannot sprint while firing or aiming down sights. The orbital [[LaserAR15]] imposes a milder '''25%''' stamina cap ('''75''' max stamina) and allows sprinting while shooting.
+* '''Rifle, Shotgun &amp; Launcher Stamina Caps:''' Holding heavy rifles/launchers ([[M4A1]], [[AK47]], [[M249]], [[RPG]]) cuts maximum stamina by '''50%''' (to '''50''') and enforces &lt;code&gt;noSprintShoot&lt;/code&gt;. The [[SPAS12]] and [[LaserAK47]] cap stamina at '''65%''' (65), while the [[LaserAR15]] imposes a milder '''25%''' cap (75 max stamina) and allows sprint-shooting.
 * '''Sprint Noise:''' Sprinting emits AI-detectable footsteps within '''38 studs''' every 0.6s.
 
 === Tactical Leaning (&lt;code&gt;Q&lt;/code&gt; / &lt;code&gt;E&lt;/code&gt;) ===
@@ -261,10 +261,15 @@ Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click ''
 ** '''Spectating:''' Hiders and non-Seekers can tap any active streamer in the roster to watch their live bodycam feed with &lt;code&gt;◄ PREV&lt;/code&gt; / &lt;code&gt;NEXT ►&lt;/code&gt; switching and reactive simulated viewer chat (reacting when enemies close within 40 studs, on headshots, or when police arrive).
 ** '''Seeker Restriction &amp; Bonus:''' Seekers '''cannot view''' other players' livestreams (preventing free wallhacks), but gain '''2X XP''' while broadcasting!
 
+=== Tactical AI Behavior ===
+* '''Seeker Armed-Target Priority:''' AI Seekers prioritize anyone carrying a firearm (&lt;code&gt;+260&lt;/code&gt; target score) over unarmed civilians.
+* '''Cautious Civilian Scavenging:''' Unarmed Hiders in Hide &amp; Seek sprint for safe dropped guns within 105 studs—but abort if wounded, recently hit, or if a Seeker is near or blocking the path.
+* '''Self-Preservation &amp; Juggernaut Standoff:''' Unarmed civilians flee on sight (fighting back only if cornered). Armed Hiders and Juggernaut defenders fight cautiously from cover—retreating when wounded, reloading, or pushed inside close-danger range (&lt;code&gt;40&lt;/code&gt; studs against [[SamuraiBlade]], [[SPAS12]], or [[RPG]]).
+
 [[Category:Game Overview]]
 [[Category:Mechanics]]
 </text>
-      <sha1>3ig4r7zbf4v45dze5ghmn3kyckcqszh</sha1>
+      <sha1>0zkieurnvauk20davairp8agbs30zzl</sha1>
     </revision>
   </page>
   <page>
@@ -282,7 +287,7 @@ Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click ''
       <origin>2005</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="8001" sha1="karjjnbzbctvjdoqri3bqrrry54livg" xml:space="preserve">{{DISPLAYTITLE:Game Modes &amp; Special Rounds}}
+      <text bytes="8107" sha1="htsyq1f6t5s0zmllfxpn9f81uvmer7l" xml:space="preserve">{{DISPLAYTITLE:Game Modes &amp; Special Rounds}}
 '''Bodycam Hide &amp; Seek''' features '''three core game modes''' dictated by the active map (or forced by Studio/Moderator overrides) and '''four Special Round mutators''' that trigger automatically every 5th round on eligible maps.
 
 == Round Structure &amp; Timings ==
@@ -315,7 +320,7 @@ Press '''&lt;code&gt;P&lt;/code&gt;''' (or equip the [[Phone]] tool and click ''
 === 1. Hide &amp; Seek ===
 * '''Maps:''' [[First National Bank]], [[St. Mercy General Hospital]], [[Horizon Tower High Rise]].
 * '''Roster:''' '''1 Seeker''' ('''200 HP''', or '''150 HP''' during Special Rounds) vs '''10 Hiders''' ('''100 HP''').
-* '''Armament:''' Seekers choose from [[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]] (R$100 pass). Hiders start unarmed ([[Fists]] + [[Phone]]) except on Bank and High-Rise, where '''1 random Hider''' receives a [[HiderPistol]].
+* '''Armament:''' Seekers choose from [[M4A1]], [[AK47]], [[SPAS12]] (free), [[Glock19]], [[Uzi]] (R$100 pass), or [[RPG]] (R$250 pass). Hiders start unarmed ([[Fists]] + [[Phone]]) except on Bank and High-Rise, where '''1 random Hider''' receives a [[HiderPistol]]. Cautious unarmed Hiders also scavenge safe dropped guns during the round.
 * '''Win Conditions:'''
 ** '''Hiders &amp; Police Win:''' Eliminate all Seekers, OR survive until the 6:00 timer expires.
 ** '''Seekers Win:''' Eliminate all Hiders and all active Police officers.
@@ -329,7 +334,7 @@ Four maps transform the Seeker into an armored '''Juggernaut''' boss (wearing he
 |-
 | [[MegaMart Abandoned Superstore]] || '''3,500 HP''' || [[M249]] || 10 SWAT Defenders ([[M4A1]]/[[AK47]]) || '''Simultaneous spawn''' (0s hiding); SWAT reinforcements every 1:00
 |-
-| [[ISS International Space Station]] || '''3,000 HP''' || Choice (M4A1/AK47/Glock/Uzi) || 10 Astronauts ([[LaserAR15]]) || '''No Police'''; '''Escape Pods''' unlock at '''1:00'''
+| [[ISS International Space Station]] || '''3,000 HP''' || '''[[LaserAK47]]''' || 10 Astronauts ([[LaserAR15]]) || '''No Police'''; '''Escape Pods''' unlock at '''1:00'''
 |-
 | [[Metro International Airport Terminal B]] || '''4,000 HP''' || [[SamuraiBlade]] || 10 Armed Defenders ([[HiderPistol]]) || '''Unpushable''' (immune to Push &lt;code&gt;[G]&lt;/code&gt; &amp; knockback); Police at 1:00
 |}
@@ -377,7 +382,7 @@ Exclusive to [[ISS International Space Station]]:
 [[Category:Game Modes]]
 [[Category:Special Rounds]]
 </text>
-      <sha1>karjjnbzbctvjdoqri3bqrrry54livg</sha1>
+      <sha1>htsyq1f6t5s0zmllfxpn9f81uvmer7l</sha1>
     </revision>
   </page>
   <page>
@@ -395,8 +400,8 @@ Exclusive to [[ISS International Space Station]]:
       <origin>2006</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="5725" sha1="7q9ohj5crqpy8egcuwh4nl8mese1lg8" xml:space="preserve">{{DISPLAYTITLE:Weapons &amp; Equipment}}
-'''Bodycam Hide &amp; Seek''' features '''17 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in &lt;code&gt;WeaponConfig.luau&lt;/code&gt;. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or loot firearms dropped by fallen players and AI bots with '''&lt;code&gt;F&lt;/code&gt;'''.
+      <text bytes="6315" sha1="dcg5ea9g8xj3yhgept0kgt0u6q1vl3d" xml:space="preserve">{{DISPLAYTITLE:Weapons &amp; Equipment}}
+'''Bodycam Hide &amp; Seek''' features '''20 distinct weapons, melee tools, medical utilities, throwables, and gadgets''' defined in &lt;code&gt;WeaponConfig.luau&lt;/code&gt;. Every player always retains [[Fists]] on their hotbar; Seekers select their primary firearm in the Lobby (unless locked by a map's Juggernaut rule), while Hiders can scavenge up to '''15 world pickups''' per round or cautiously loot firearms dropped by fallen players and AI bots with '''&lt;code&gt;F&lt;/code&gt;'''.
 
 == Master Comparison Table ==
 {| class="wikitable sortable" style="width:100%; font-size:92%;"
@@ -409,6 +414,12 @@ Exclusive to [[ISS International Space Station]]:
 | [[M249|M249 Machine Gun]] || Gun || Auto || 28 (51.8) || 0.072s (~833 RPM) || 100 || 3.4s || 320 || -3.8 || Belt-fed LMG; Superstore Juggernaut gun; 50% stamina cap
 |-
 | [[LaserAR15|Laser AR-15]] || Gun || Auto || 28 (53.2) || 0.095s (~632 RPM) || 32 || 2.0s || 340 || +0.4 || ISS orbital plasma rifle; 75% stamina cap; sprint-shoot OK
+|-
+| [[LaserAK47|Laser AK-47]] || Gun || Auto || 34 (68) || 0.105s (~571 RPM) || 40 || 2.3s || 340 || -1.8 || ISS Juggernaut exclusive; 65% stamina cap; sprint-shoot OK
+|-
+| [[SPAS12|SPAS-12]] || Gun || Semi || 19×8 (152) || 0.72s (~83 RPM) || 8 || 2.8s || 105 || -1.8 || Free Seeker shotgun; 8 pellets; 65% stamina cap; no sprint-shoot
+|-
+| [[RPG|RPG-7]] || Gun || Semi || 550 / 420 splash || 1.2s || 1 || 4.8s || 280 || -4.5 || R$250 Game Pass; 24-stud blast; breaks cover &amp; ragdolls; 50% stam cap
 |-
 | [[Glock19|Glock 19]] || Gun || Semi || 28 (56) || 0.15s (400 RPM) || 15 || 1.35s || 260 || +3.2 || Free Seeker sidearm &amp; Team War pistol; max mobility (100)
 |-
@@ -442,8 +453,8 @@ Exclusive to [[ISS International Space Station]]:
 === Firearms ===
 Firearms trace ballistic raycasts up to 7 penetration steps, punching through breakable glass (retaining '''85% damage''' per pane) and passing cleanly through friendly teammates so squads never block each other's shots. Reloads freeze mid-progress if you holster the gun (&lt;code&gt;PauseReload&lt;/code&gt;) and resume cleanly when redrawn (&lt;code&gt;ResumeReload&lt;/code&gt;)—no pocket reloading.
 
-* '''Seeker Loadout Guns:''' [[M4A1]] (default), [[AK47]], [[Glock19]], and [[Uzi]] (R$100 Game Pass).
-* '''Map-Specific &amp; Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAR15]] (ISS Hiders), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
+* '''Seeker Loadout Guns:''' [[M4A1]] (default), [[AK47]], [[SPAS12]] (free), [[Glock19]], [[Uzi]] (R$100 Game Pass), and [[RPG]] (R$250 Game Pass).
+* '''Map-Specific &amp; Juggernaut Guns:''' [[M249]] (Superstore Juggernaut), [[LaserAK47]] (ISS Juggernaut), [[LaserAR15]] (ISS Hiders), [[HiderPistol]] (armed Hiders). Police SWAT bots and deployed players spawn with either the [[M4A1]] or [[AK47]].
 
 === Melee Weapons ===
 All melee swings trace from the player's head out to their weapon range and can smash glass, break props, or knock targets back. Weapons with &lt;code&gt;canBlock = true&lt;/code&gt; ([[Fists]] and [[SamuraiBlade]]) reduce incoming damage by '''60%''' (multiplying damage by &lt;code&gt;0.4&lt;/code&gt;) while holding '''RMB'''.
@@ -468,7 +479,7 @@ Single-use tactical grenades thrown along your aim vector up to 32 studs (detona
 [[Category:Weapons]]
 [[Category:Arsenal]]
 </text>
-      <sha1>7q9ohj5crqpy8egcuwh4nl8mese1lg8</sha1>
+      <sha1>dcg5ea9g8xj3yhgept0kgt0u6q1vl3d</sha1>
     </revision>
   </page>
   <page>
@@ -720,7 +731,7 @@ Developed jointly by Horizon Corp's Orbital Division and international station e
     </revision>
   </page>
   <page>
-    <title>Glock19</title>
+    <title>LaserAK47</title>
     <ns>0</ns>
     <id>1011</id>
     <revision>
@@ -732,6 +743,176 @@ Developed jointly by Horizon Corp's Orbital Division and international station e
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
       <origin>2011</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2166" sha1="n6cbywvgylahqf6rncn0agw3kn6f9wj" xml:space="preserve">{{Infobox weapon
+| title = Laser AK-47
+| subtitle = ISS Juggernaut • Crimson Plasma Rifle
+| internal_name = LaserAK47
+| kind = Gun (Plasma Rifle)
+| mode = Full-Automatic
+| damage = 34
+| headshot_mult = 2.0× (68)
+| fire_rate = 0.105s (~571 RPM)
+| mag_size = 40
+| reload_time = 2.3s
+| equip_time = 0.78s
+| range = 340 studs
+| hip_spread = 1.7°
+| ads_spread = 0.4°
+| walk_speed = -1.8
+| stamina_cap = 65% (65 max)
+| availability = ISS Juggernaut Exclusive
+}}
+The '''Laser AK-47''' is the locked signature rifle of the '''3,000 HP Juggernaut''' on [[ISS International Space Station]]. Built as a crimson-plasma counterpart to the defenders' [[LaserAR15]], it combines heavy Kalashnikov stopping power with zero-gravity plasma agility.
+
+== Performance &amp; Handling ==
+* '''Heavy Plasma Output:''' Matches the ballistic [[AK47]]'s '''34 body / 68 headshot''' damage while holding '''40 rounds''' in its glowing banana energy cell—10 more rounds than standard rifles.
+* '''Sprint-Shoot Capable:''' Unlike ballistic rifles, &lt;code&gt;noSprintShoot&lt;/code&gt; is '''false''', allowing the Juggernaut to keep sprinting and pressuring defenders across all three North Escape Pods after 1:00.
+* '''Lighter Stamina Penalty:''' Caps max stamina at '''65%''' (65) with only a '''-1.8''' speed penalty, keeping pace with armed ISS astronauts.
+* '''Visuals &amp; Optics:''' Fires thick crimson-orange neon beams with a custom plasma report and a mounted red-reticle holo optic.
+
+== Tactical Tips ==
+* Sweep long orbital tunnel sightlines with sustained bursts—your 40-round cell lets you suppress entire corridors before reloading.
+* Push defenders away from &lt;code&gt;Pod_1&lt;/code&gt;, &lt;code&gt;Pod_2&lt;/code&gt;, and &lt;code&gt;Pod_3&lt;/code&gt; before the 1:00 beacon activation; high mobility while firing lets you cut off retreating Laser AR-15 users.
+
+== Lore ==
+Forged from salvaged docking-ring capacitor coils and a smuggled Kalashnikov receiver, the crimson Laser AK-47 was brought aboard during the unauthorized midnight boarding of Horizon's orbital station—specifically tuned to punch through pressurized crew bulkheads.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+[[Category:Juggernaut Exclusive]]
+</text>
+      <sha1>n6cbywvgylahqf6rncn0agw3kn6f9wj</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>SPAS12</title>
+    <ns>0</ns>
+    <id>1012</id>
+    <revision>
+      <id>2012</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2012</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2138" sha1="1mjlrru0ehq1d1cshskhnagl4jxfu1i" xml:space="preserve">{{Infobox weapon
+| title = SPAS-12
+| subtitle = 12-Gauge Pump • 8 Pellets
+| internal_name = SPAS12
+| kind = Gun (Shotgun)
+| mode = Semi-Automatic (Pump)
+| damage = 19 × 8 pellets (152 point-blank)
+| headshot_mult = 1.6× (30.4 / pellet)
+| fire_rate = 0.72s (~83 RPM)
+| mag_size = 8 shells
+| reload_time = 2.8s
+| equip_time = 0.62s
+| range = 105 studs
+| hip_spread = 1.4° (+5.2° pellet)
+| ads_spread = 0.7° (+5.2° pellet)
+| walk_speed = -1.8
+| stamina_cap = 65% (65 max)
+| availability = Free Seeker Loadout ([3]) &amp; AI Bots
+}}
+The '''SPAS-12''' is a free 12-gauge combat pump shotgun available in slot '''[3]''' of the Seeker loadout menu and issued randomly to AI Seeker bots. Designed for brutal doorway breaches and tight interior ambushes, a single trigger pull fires '''8 pellets''' simultaneously.
+
+== Performance &amp; Handling ==
+* '''Devastating Close-Range Burst:''' Landing all 8 pellets deals '''152 body damage''' (or '''243.2''' headshot damage)—enough to drop a 100 HP Hider or Police officer in one close-range blast.
+* '''Hard Range Dropoff:''' With a &lt;code&gt;5.2°&lt;/code&gt; pellet cone and &lt;code&gt;105-stud&lt;/code&gt; max range, accuracy drops sharply past 30–35 studs.
+* '''No Sprint-Shoot &amp; 65% Stamina Cap:''' Carries a &lt;code&gt;-1.8&lt;/code&gt; walk-speed penalty and blocks firing while sprinting, though its stamina cap is lighter than heavy rifles (65% vs 50%).
+* '''Single-Fire Audio:''' Server fires 8 ballistic pellet raycasts per pull while triggering one booming shotgun report.
+
+== Tactical Tips ==
+* Hold tight corridors, stair landings, and vault doors rather than wide-open streets.
+* Pair with [[G]] Tactical Push when multiple defenders stack a doorway—shatter glass and finish targets during their 1.65s ragdoll.
+* Against a SPAS-12 Seeker, Hider bots recognize the weapon as a close-range threat and try to stay past '''40 studs'''.
+
+== Lore ==
+Confiscated from a private breach-contract cache outside Metro City's port authority, the dual-mode SPAS-12 quickly became a favorite among urban intruders clearing St. Mercy's hallways and First National's teller cages.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+</text>
+      <sha1>1mjlrru0ehq1d1cshskhnagl4jxfu1i</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>RPG</title>
+    <ns>0</ns>
+    <id>1013</id>
+    <revision>
+      <id>2013</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2013</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2612" sha1="3d0o0fjy1pvuky7094b3vidgiu9tszt" xml:space="preserve">{{Infobox weapon
+| title = RPG-7
+| subtitle = 1-Shot High-Explosive Rocket • R$250 Pass
+| internal_name = RPG
+| kind = Gun (Explosive Launcher)
+| mode = Single-Shot
+| damage = 550 direct / 420 splash
+| headshot_mult = 1.25× (687.5 direct)
+| fire_rate = 1.2s
+| mag_size = 1 rocket
+| reload_time = 4.8s
+| equip_time = 1.25s
+| range = 280 studs
+| hip_spread = 1.4°
+| ads_spread = 0.35°
+| walk_speed = -4.5
+| stamina_cap = 50% (50 max)
+| availability = R$250 Game Pass (Slot [6])
+}}
+The '''RPG-7''' is a heavy single-shot rocket launcher unlocked via the '''R$250 RPG-7 Game Pass''' (slot '''[6]''' in the Seeker loadout menu). It is the slowest and heaviest weapon in the game, offset by catastrophic explosive damage and cover destruction.
+
+== Performance &amp; Handling ==
+* '''High-Explosive Payload:''' Direct impacts deal '''550 damage''' (up to '''687.5''' on a direct headshot); enemies inside the '''24-stud blast radius''' take up to '''420 splash damage''' with distance falloff (minimum 28% at the outer edge).
+* '''Environmental Breach:''' Every detonation invokes &lt;code&gt;MapInteractions.ExplodeAt&lt;/code&gt;, instantly shattering all breakable glass and destroying destructible crates, computers, and vending machines within the blast radius.
+* '''Blast Knockback &amp; Visuals:''' Launches and ragdolls surviving non-&lt;code&gt;Unpushable&lt;/code&gt; targets for '''1.75s''', emits an expanding 34-stud fireball with smoke plumes, and shakes nearby bodycams.
+* '''Self-Splash Protection:''' Firing dangerously close deals reduced self-damage (capped at '''95 damage''') if you stand within &lt;code&gt;45%&lt;/code&gt; of the blast radius.
+* '''Extreme Weight:''' Imposes a '''-4.5''' walk-speed penalty, '''50% stamina cap''', '''noSprintShoot''', '''1.25s''' equip time, and a punishing '''4.8s reload''' as a fresh PG-7V warhead is slid into the tube.
+
+== Tactical Tips ==
+* Aim at floors, doorframes, or walls right beside grouped defenders rather than risking a clean miss.
+* Never duel unarmed or pistol players in tight corners while reloading—use '''[G]''' push or duck behind cover during the 4.8s reload window.
+* Note that in Studio playtests, clicking '''BUY • R$ 250''' grants the RPG-7 immediately as a free test purchase (&lt;code&gt;RPG_GAMEPASS_ID = 0&lt;/code&gt; until configured on Creator Hub).
+
+== Lore ==
+Nobody in Metro PD has confirmed how an anti-armor tube crossed the quarantine barricade. Forensic reports from Horizon Tower mention scorched atrium beams and shattered glass across entire floors before the emergency sirens even peaked.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+[[Category:Game Pass Items]]
+</text>
+      <sha1>3d0o0fjy1pvuky7094b3vidgiu9tszt</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Glock19</title>
+    <ns>0</ns>
+    <id>1014</id>
+    <revision>
+      <id>2014</id>
+      <timestamp>2026-12-23T05:30:00Z</timestamp>
+      <contributor>
+        <username>WikiExporter</username>
+        <id>1</id>
+      </contributor>
+      <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
+      <origin>2014</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2438" sha1="0ebfsj4pd210ftzjs2kihv7w7jf1ro8" xml:space="preserve">{{Infobox weapon
@@ -784,16 +965,16 @@ Metro City's ubiquitous 9mm sidearm—issued to off-duty officers, private secur
   <page>
     <title>Uzi</title>
     <ns>0</ns>
-    <id>1012</id>
+    <id>1015</id>
     <revision>
-      <id>2012</id>
+      <id>2015</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2012</origin>
+      <origin>2015</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2354" sha1="88zmwtjtl390geg0bh0ec8s33hwek1h" xml:space="preserve">{{Infobox weapon
@@ -846,16 +1027,16 @@ Compact enough to conceal under a tactical windbreaker, black-market Uzis surfac
   <page>
     <title>HiderPistol</title>
     <ns>0</ns>
-    <id>1013</id>
+    <id>1016</id>
     <revision>
-      <id>2013</id>
+      <id>2016</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2013</origin>
+      <origin>2016</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2320" sha1="9zojg897xtpl2zvw5wmsqjs00q1jmua" xml:space="preserve">{{Infobox weapon
@@ -907,16 +1088,16 @@ Issued to off-duty Metro bank guards, Horizon Tower penthouse security, Precinct
   <page>
     <title>Fists</title>
     <ns>0</ns>
-    <id>1014</id>
+    <id>1017</id>
     <revision>
-      <id>2014</id>
+      <id>2017</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2014</origin>
+      <origin>2017</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2331" sha1="rbsnqkgib70j3sfmsbu7t5edt8ylzs5" xml:space="preserve">{{Infobox weapon
@@ -966,16 +1147,16 @@ When alarms trip and magazines run dry across Metro City, bare knuckles and shee
   <page>
     <title>BoxCutter</title>
     <ns>0</ns>
-    <id>1015</id>
+    <id>1018</id>
     <revision>
-      <id>2015</id>
+      <id>2018</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2015</origin>
+      <origin>2018</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2051" sha1="foa0q54smv8lcj5creo8mzq0s6l46bh" xml:space="preserve">{{Infobox weapon
@@ -1024,16 +1205,16 @@ Left behind on warehouse pallets, mega-store stockrooms, and hospital supply car
   <page>
     <title>Crowbar</title>
     <ns>0</ns>
-    <id>1016</id>
+    <id>1019</id>
     <revision>
-      <id>2016</id>
+      <id>2019</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2016</origin>
+      <origin>2019</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2036" sha1="p3ut1j9la75pokh1kk7c31my7eoi6a3" xml:space="preserve">{{Infobox weapon
@@ -1083,16 +1264,16 @@ Standard emergency gear carried by Metro City maintenance crews and SWAT entry t
   <page>
     <title>Baton</title>
     <ns>0</ns>
-    <id>1017</id>
+    <id>1020</id>
     <revision>
-      <id>2017</id>
+      <id>2020</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2017</origin>
+      <origin>2020</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1823" sha1="t9jpmuijcxnes21hbtkukh87lyw4nhp" xml:space="preserve">{{Infobox weapon
@@ -1141,16 +1322,16 @@ Collapsible polymer-core batons issued to Metro PD patrol units and private secu
   <page>
     <title>SamuraiBlade</title>
     <ns>0</ns>
-    <id>1018</id>
+    <id>1021</id>
     <revision>
-      <id>2018</id>
+      <id>2021</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2018</origin>
+      <origin>2021</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2815" sha1="4bvploo7qm62p47k1zcod478tzj3bnj" xml:space="preserve">{{Infobox weapon
@@ -1202,16 +1383,16 @@ Confiscated from a diplomatic VIP crate at Terminal B's international customs ba
   <page>
     <title>Bandage</title>
     <ns>0</ns>
-    <id>1019</id>
+    <id>1022</id>
     <revision>
-      <id>2019</id>
+      <id>2022</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2019</origin>
+      <origin>2022</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1727" sha1="rrh1ebcnwp4hiveme4wruj2zvyk8fip" xml:space="preserve">{{Infobox weapon
@@ -1254,16 +1435,16 @@ Standard trauma gauze packed inside Metro EMS first-aid kits, hospital supply ca
   <page>
     <title>Adrenaline</title>
     <ns>0</ns>
-    <id>1020</id>
+    <id>1023</id>
     <revision>
-      <id>2020</id>
+      <id>2023</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2020</origin>
+      <origin>2023</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1989" sha1="lkv4wvstzknmcr6fqgknaly58llfbas" xml:space="preserve">{{Infobox weapon
@@ -1308,16 +1489,16 @@ Field-grade epinephrine auto-injectors stocked inside St. Mercy General trauma c
   <page>
     <title>SmokeCanister</title>
     <ns>0</ns>
-    <id>1021</id>
+    <id>1024</id>
     <revision>
-      <id>2021</id>
+      <id>2024</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2021</origin>
+      <origin>2024</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1919" sha1="srggycbnkc930bycb4fndi0wfsgfsxd" xml:space="preserve">{{Infobox weapon
@@ -1362,16 +1543,16 @@ Standard HC-type screening smoke canisters recovered from Metro PD crowd-control
   <page>
     <title>Flashbang</title>
     <ns>0</ns>
-    <id>1022</id>
+    <id>1025</id>
     <revision>
-      <id>2022</id>
+      <id>2025</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2022</origin>
+      <origin>2025</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="1867" sha1="trvj9zdhnm5u789l8nfwls4oe63vdo1" xml:space="preserve">{{Infobox weapon
@@ -1416,16 +1597,16 @@ M84-pattern distraction devices carried by Metro SWAT entry teams—often droppe
   <page>
     <title>Phone</title>
     <ns>0</ns>
-    <id>1023</id>
+    <id>1026</id>
     <revision>
-      <id>2023</id>
+      <id>2026</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2023</origin>
+      <origin>2026</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="2489" sha1="h59rhyq7svnhksxlzlybzk1x7udxh82" xml:space="preserve">{{Infobox weapon
@@ -1469,19 +1650,19 @@ When Metro City's cellular towers throttled under emergency traffic, only short-
   <page>
     <title>Maps</title>
     <ns>0</ns>
-    <id>1024</id>
+    <id>1027</id>
     <revision>
-      <id>2024</id>
+      <id>2027</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2024</origin>
+      <origin>2027</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="3688" sha1="613fxcks1q8zqzdfdu0gjs3cx7fjnph" xml:space="preserve">{{DISPLAYTITLE:Maps &amp; Rotation}}
+      <text bytes="3694" sha1="giwz1sisltb0j5odxcta79r6izsu5qh" xml:space="preserve">{{DISPLAYTITLE:Maps &amp; Rotation}}
 '''Bodycam Hide &amp; Seek''' cycles through '''8 distinct maps''' spanning Metro City's financial district, emergency infrastructure, suburbs, and low Earth orbit.
 
 == Loop Pool Rotation System ==
@@ -1507,7 +1688,7 @@ Rather than pure random repeats, &lt;code&gt;RoundManager&lt;/code&gt; maintains
 |-
 | [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''Simultaneous''' (0s) || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
 |-
-| [[ISS International Space Station]] || Juggernaut || '''3,000''' || None (Choice) || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
+| [[ISS International Space Station]] || Juggernaut || '''3,000''' || '''[[LaserAK47]]''' || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
 |-
 | [[Metro International Airport Terminal B]] || Juggernaut || '''4,000''' (Unpushable) || '''[[SamuraiBlade]]''' || '''All''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || '''Daytime''' (16:30)
 |}
@@ -1521,22 +1702,22 @@ Rather than pure random repeats, &lt;code&gt;RoundManager&lt;/code&gt; maintains
 [[Category:Maps]]
 [[Category:Locations]]
 </text>
-      <sha1>613fxcks1q8zqzdfdu0gjs3cx7fjnph</sha1>
+      <sha1>giwz1sisltb0j5odxcta79r6izsu5qh</sha1>
     </revision>
   </page>
   <page>
     <title>First National Bank</title>
     <ns>0</ns>
-    <id>1025</id>
+    <id>1028</id>
     <revision>
-      <id>2025</id>
+      <id>2028</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2025</origin>
+      <origin>2028</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="5079" sha1="4nev4s3ghyr61q9a3n9kkaniauxu2rm" xml:space="preserve">{{Infobox map
@@ -1593,16 +1774,16 @@ Built across a 174×118-stud marble floorplan with a 24-stud vaulted ceiling and
   <page>
     <title>Metro PD Precinct 09</title>
     <ns>0</ns>
-    <id>1026</id>
+    <id>1029</id>
     <revision>
-      <id>2026</id>
+      <id>2029</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2026</origin>
+      <origin>2029</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4241" sha1="e20lmhhixa3esi9ez0f612xquowskou" xml:space="preserve">{{Infobox map
@@ -1658,16 +1839,16 @@ A sprawling 178×122-stud single-story brick stationhouse flanked by an open pat
   <page>
     <title>St. Mercy General Hospital</title>
     <ns>0</ns>
-    <id>1027</id>
+    <id>1030</id>
     <revision>
-      <id>2027</id>
+      <id>2030</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2027</origin>
+      <origin>2030</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4471" sha1="3bejkthwqkhtb9687485ress2illq1d" xml:space="preserve">{{Infobox map
@@ -1722,16 +1903,16 @@ A 186×126-stud clinical complex organized around a bright cross-shaped main cor
   <page>
     <title>Horizon Tower High Rise</title>
     <ns>0</ns>
-    <id>1028</id>
+    <id>1031</id>
     <revision>
-      <id>2028</id>
+      <id>2031</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2028</origin>
+      <origin>2031</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4300" sha1="pptvv8q23dwzddo5ucaky2dj1u4qpb1" xml:space="preserve">{{Infobox map
@@ -1785,16 +1966,16 @@ A bright, multi-level 178×116-stud penthouse overlooking a 360-degree procedura
   <page>
     <title>MegaMart Abandoned Superstore</title>
     <ns>0</ns>
-    <id>1029</id>
+    <id>1032</id>
     <revision>
-      <id>2029</id>
+      <id>2032</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2029</origin>
+      <origin>2032</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4483" sha1="idro6m8i7jymlfv6t7w8n0b6jxys8d4" xml:space="preserve">{{Infobox map
@@ -1850,16 +2031,16 @@ A massive 190×122-stud abandoned warehouse-retail store with an elevated steel 
   <page>
     <title>Oakridge Estates Neighborhood</title>
     <ns>0</ns>
-    <id>1030</id>
+    <id>1033</id>
     <revision>
-      <id>2030</id>
+      <id>2033</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2030</origin>
+      <origin>2033</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="4126" sha1="d8qrctpjd740w1u6o13jlxg6lm7x5o4" xml:space="preserve">{{Infobox map
@@ -1914,24 +2095,24 @@ A symmetrical suburban neighborhood split down the middle by an asphalt resident
   <page>
     <title>ISS International Space Station</title>
     <ns>0</ns>
-    <id>1031</id>
+    <id>1034</id>
     <revision>
-      <id>2031</id>
+      <id>2034</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2031</origin>
+      <origin>2034</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="5146" sha1="tpv1vbprdmfbo5ky8402e02hopvijxd" xml:space="preserve">{{Infobox map
+      <text bytes="5127" sha1="02r46nglh64lf8irbp2y9ueecl64mko" xml:space="preserve">{{Infobox map
 | title = ISS — International Space Station
 | internal_name = ISS
 | game_mode = Juggernaut (Orbital Escape)
 | seeker_hp = 3,000
-| forced_weapon = None (Choice)
+| forced_weapon = [[LaserAK47|Laser AK-47]]
 | armed_hiders = All (Laser AR-15)
 | hiding_phase = 25s
 | police_arrival = No Police • 1:00 Escape Pods
@@ -1945,7 +2126,7 @@ After Horizon Corp's terrestrial servers were seized during the 88F penthouse ra
 
 == Mode &amp; Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (&lt;code&gt;isISS = true&lt;/code&gt;, &lt;code&gt;noPolice = true&lt;/code&gt;).
-* '''Juggernaut:''' 1 Seeker with '''3,000 HP''' and free choice of Seeker weapon ([[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]]).
+* '''Juggernaut:''' 1 Seeker with '''3,000 HP''' locked to the crimson [[LaserAK47|Laser AK-47]] (40-round plasma cell, sprint-shoot enabled).
 * '''Hiders (ISS Defenders):''' All 10 Hiders spawn with '''100 HP''' and an orbital [[LaserAR15]].
 * '''No Police / 1:00 Escape Pods:''' Police never spawn. Instead, at '''1:00''' (&lt;code&gt;ISS_ESCAPE_POD_TIME = 60&lt;/code&gt;), the three '''Escape Pod Airlocks''' in the North Escape Tunnel activate (beacons turn green, &lt;code&gt;[F]&lt;/code&gt; prompt enables). Any single living Hider entering/triggering a pod immediately wins the round ('''HIDERS ESCAPED ORBIT!''') and earns '''+150 XP'''.
 
@@ -1966,28 +2147,28 @@ A single-level (Y = 0.4), claustrophobic network of pressurized modular orbital 
 * '''Split Across West, Center, and East Pods:''' Because &lt;code&gt;Pod_1&lt;/code&gt;, &lt;code&gt;Pod_2&lt;/code&gt;, and &lt;code&gt;Pod_3&lt;/code&gt; span X = -78 to +78, the Juggernaut cannot guard all three simultaneously.
 
 === For the Juggernaut (3,000 HP) ===
-* '''Mobility Matters After 1:00:''' Choosing the [[Glock19]] (&lt;code&gt;+3.2&lt;/code&gt; speed) or [[Uzi]] (&lt;code&gt;+2.2&lt;/code&gt; speed) lets you patrol the North Escape Tunnel fast enough to contest all three pods, whereas an [[M4A1]]/[[AK47]] caps your stamina at 50%.
+* '''Exploit Laser AK-47 Sprint-Shooting:''' Your locked [[LaserAK47]] keeps '''65% stamina''' and lets you sprint while firing 40-round plasma bursts—ideal for contesting all three North Escape Pods after 1:00.
 * '''Hold the North Bulkhead Chokes:''' Before 1:00, push defenders out of the Columbus, Destiny, and Kibo northern doors so nobody is camping right next to the pods when beacons turn green.
 
 [[Category:Maps]]
 [[Category:Juggernaut Maps]]
 </text>
-      <sha1>tpv1vbprdmfbo5ky8402e02hopvijxd</sha1>
+      <sha1>02r46nglh64lf8irbp2y9ueecl64mko</sha1>
     </revision>
   </page>
   <page>
     <title>Metro International Airport Terminal B</title>
     <ns>0</ns>
-    <id>1032</id>
+    <id>1035</id>
     <revision>
-      <id>2032</id>
+      <id>2035</id>
       <timestamp>2026-12-23T05:30:00Z</timestamp>
       <contributor>
         <username>WikiExporter</username>
         <id>1</id>
       </contributor>
       <comment>Initial import from Bodycam Hide &amp; Seek codebase</comment>
-      <origin>2032</origin>
+      <origin>2035</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
       <text bytes="5093" sha1="oimoxw8zzcbbsea4ldv7mlxn0a7ygps" xml:space="preserve">{{Infobox map

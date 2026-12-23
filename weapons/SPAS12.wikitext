@@ -1,0 +1,37 @@
+{{Infobox weapon
+| title = SPAS-12
+| subtitle = 12-Gauge Pump • 8 Pellets
+| internal_name = SPAS12
+| kind = Gun (Shotgun)
+| mode = Semi-Automatic (Pump)
+| damage = 19 × 8 pellets (152 point-blank)
+| headshot_mult = 1.6× (30.4 / pellet)
+| fire_rate = 0.72s (~83 RPM)
+| mag_size = 8 shells
+| reload_time = 2.8s
+| equip_time = 0.62s
+| range = 105 studs
+| hip_spread = 1.4° (+5.2° pellet)
+| ads_spread = 0.7° (+5.2° pellet)
+| walk_speed = -1.8
+| stamina_cap = 65% (65 max)
+| availability = Free Seeker Loadout ([3]) & AI Bots
+}}
+The '''SPAS-12''' is a free 12-gauge combat pump shotgun available in slot '''[3]''' of the Seeker loadout menu and issued randomly to AI Seeker bots. Designed for brutal doorway breaches and tight interior ambushes, a single trigger pull fires '''8 pellets''' simultaneously.
+
+== Performance & Handling ==
+* '''Devastating Close-Range Burst:''' Landing all 8 pellets deals '''152 body damage''' (or '''243.2''' headshot damage)—enough to drop a 100 HP Hider or Police officer in one close-range blast.
+* '''Hard Range Dropoff:''' With a <code>5.2°</code> pellet cone and <code>105-stud</code> max range, accuracy drops sharply past 30–35 studs.
+* '''No Sprint-Shoot & 65% Stamina Cap:''' Carries a <code>-1.8</code> walk-speed penalty and blocks firing while sprinting, though its stamina cap is lighter than heavy rifles (65% vs 50%).
+* '''Single-Fire Audio:''' Server fires 8 ballistic pellet raycasts per pull while triggering one booming shotgun report.
+
+== Tactical Tips ==
+* Hold tight corridors, stair landings, and vault doors rather than wide-open streets.
+* Pair with [[G]] Tactical Push when multiple defenders stack a doorway—shatter glass and finish targets during their 1.65s ragdoll.
+* Against a SPAS-12 Seeker, Hider bots recognize the weapon as a close-range threat and try to stay past '''40 studs'''.
+
+== Lore ==
+Confiscated from a private breach-contract cache outside Metro City's port authority, the dual-mode SPAS-12 quickly became a favorite among urban intruders clearing St. Mercy's hallways and First National's teller cages.
+
+[[Category:Weapons]]
+[[Category:Firearms]]

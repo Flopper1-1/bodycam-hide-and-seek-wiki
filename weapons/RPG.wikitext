@@ -1,0 +1,39 @@
+{{Infobox weapon
+| title = RPG-7
+| subtitle = 1-Shot High-Explosive Rocket • R$250 Pass
+| internal_name = RPG
+| kind = Gun (Explosive Launcher)
+| mode = Single-Shot
+| damage = 550 direct / 420 splash
+| headshot_mult = 1.25× (687.5 direct)
+| fire_rate = 1.2s
+| mag_size = 1 rocket
+| reload_time = 4.8s
+| equip_time = 1.25s
+| range = 280 studs
+| hip_spread = 1.4°
+| ads_spread = 0.35°
+| walk_speed = -4.5
+| stamina_cap = 50% (50 max)
+| availability = R$250 Game Pass (Slot [6])
+}}
+The '''RPG-7''' is a heavy single-shot rocket launcher unlocked via the '''R$250 RPG-7 Game Pass''' (slot '''[6]''' in the Seeker loadout menu). It is the slowest and heaviest weapon in the game, offset by catastrophic explosive damage and cover destruction.
+
+== Performance & Handling ==
+* '''High-Explosive Payload:''' Direct impacts deal '''550 damage''' (up to '''687.5''' on a direct headshot); enemies inside the '''24-stud blast radius''' take up to '''420 splash damage''' with distance falloff (minimum 28% at the outer edge).
+* '''Environmental Breach:''' Every detonation invokes <code>MapInteractions.ExplodeAt</code>, instantly shattering all breakable glass and destroying destructible crates, computers, and vending machines within the blast radius.
+* '''Blast Knockback & Visuals:''' Launches and ragdolls surviving non-<code>Unpushable</code> targets for '''1.75s''', emits an expanding 34-stud fireball with smoke plumes, and shakes nearby bodycams.
+* '''Self-Splash Protection:''' Firing dangerously close deals reduced self-damage (capped at '''95 damage''') if you stand within <code>45%</code> of the blast radius.
+* '''Extreme Weight:''' Imposes a '''-4.5''' walk-speed penalty, '''50% stamina cap''', '''noSprintShoot''', '''1.25s''' equip time, and a punishing '''4.8s reload''' as a fresh PG-7V warhead is slid into the tube.
+
+== Tactical Tips ==
+* Aim at floors, doorframes, or walls right beside grouped defenders rather than risking a clean miss.
+* Never duel unarmed or pistol players in tight corners while reloading—use '''[G]''' push or duck behind cover during the 4.8s reload window.
+* Note that in Studio playtests, clicking '''BUY • R$ 250''' grants the RPG-7 immediately as a free test purchase (<code>RPG_GAMEPASS_ID = 0</code> until configured on Creator Hub).
+
+== Lore ==
+Nobody in Metro PD has confirmed how an anti-armor tube crossed the quarantine barricade. Forensic reports from Horizon Tower mention scorched atrium beams and shattered glass across entire floors before the emergency sirens even peaked.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+[[Category:Game Pass Items]]

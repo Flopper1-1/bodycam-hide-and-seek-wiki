@@ -8,8 +8,8 @@
 ! Category !! Primary Hub !! Key Subpages
 |-
 | '''Arsenal & Gear'''
-| [[Weapons|Weapons & Equipment (17)]]
-| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
+| [[Weapons|Weapons & Equipment (20)]]
+| Firearms ([[M4A1]], [[AK47]], [[M249]], [[LaserAR15]], [[LaserAK47]], [[SPAS12]], [[RPG]], [[Glock19]], [[Uzi]], [[HiderPistol]]) • Melee ([[Fists]], [[BoxCutter]], [[Crowbar]], [[Baton]], [[SamuraiBlade]]) • Utility ([[Bandage]], [[Adrenaline]], [[SmokeCanister]], [[Flashbang]], [[Phone]])
 |-
 | '''Locations'''
 | [[Maps|Map Rotation (8 Maps)]]
@@ -22,7 +22,7 @@
 
 == Core Gameplay Loop ==
 Every match cycles through four structured phases managed by the server:
-# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), inspect the four Seeker loadout pedestals (<code>M4A1</code>, <code>AK47</code>, <code>Glock19</code>, and the <code>Uzi</code> Game Pass), and preview the next map.
+# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), choose from the 6-slot Seeker loadout bar (<code>M4A1</code>, <code>AK47</code>, free <code>SPAS12</code>, <code>Glock19</code>, R$100 <code>Uzi</code> Pass, and R$250 <code>RPG</code> Pass), and preview the next map.
 # '''Hiding Phase (25s):''' Hiders spawn inside the active map to break sightlines, close doors, and scavenge up to '''15''' random world pickups (melee weapons, medical supplies, and throwables). Seekers remain in the Lobby during this warm-up—'''except''' on <code>simultaneousSpawn</code> maps ([[MegaMart Abandoned Superstore]] and [[Oakridge Estates Neighborhood]]), where combat starts immediately.
 # '''Seeking / Combat Phase (up to 6:00 / 360s):''' Seekers deploy into the map. Unless a map disables police ([[ISS International Space Station]]), '''Metro PD SWAT''' breaches at '''1:00''' (4 officers initially) with additional '''5-officer reinforcement waves every 1:00''' thereafter, capped at '''14 live officers'''. Waiting or eliminated human Hiders are prioritized to deploy as Police officers!
 # '''Round End (11s):''' A forensic '''Metro City Newspaper''' summary broadcasts total casualties, headshots, shots fired, broken glass panes, top weapon, and primary suspect before resetting players to the Lobby.
@@ -49,7 +49,7 @@ Every match cycles through four structured phases managed by the server:
 |}
 * '''Stamina Pool:''' Base maximum stamina is '''100'''. Sprinting drains '''22/sec''', and regenerates at '''18/sec''' after a '''1.2s''' delay.
 * '''Exhaustion Threshold:''' Draining stamina to zero triggers <code>IsExhausted</code>; you cannot sprint again until stamina recovers to '''20''' (or 50% of capped max stamina).
-* '''Rifle & LMG Stamina Cap:''' Holding heavy rifles ([[M4A1]], [[AK47]], [[M249]]) cuts maximum stamina by '''50%''' (to '''50''') and enforces <code>noSprintShoot</code>—you cannot sprint while firing or aiming down sights. The orbital [[LaserAR15]] imposes a milder '''25%''' stamina cap ('''75''' max stamina) and allows sprinting while shooting.
+* '''Rifle, Shotgun & Launcher Stamina Caps:''' Holding heavy rifles/launchers ([[M4A1]], [[AK47]], [[M249]], [[RPG]]) cuts maximum stamina by '''50%''' (to '''50''') and enforces <code>noSprintShoot</code>. The [[SPAS12]] and [[LaserAK47]] cap stamina at '''65%''' (65), while the [[LaserAR15]] imposes a milder '''25%''' cap (75 max stamina) and allows sprint-shooting.
 * '''Sprint Noise:''' Sprinting emits AI-detectable footsteps within '''38 studs''' every 0.6s.
 
 === Tactical Leaning (<code>Q</code> / <code>E</code>) ===
@@ -92,6 +92,11 @@ Press '''<code>P</code>''' (or equip the [[Phone]] tool and click '''LMB''') to 
 ** '''Broadcasting:''' Any living player can tap '''● GO LIVE''' to broadcast their POV. Up to 2 Hider bots and 1 Seeker bot automatically go live during Livestream rounds.
 ** '''Spectating:''' Hiders and non-Seekers can tap any active streamer in the roster to watch their live bodycam feed with <code>◄ PREV</code> / <code>NEXT ►</code> switching and reactive simulated viewer chat (reacting when enemies close within 40 studs, on headshots, or when police arrive).
 ** '''Seeker Restriction & Bonus:''' Seekers '''cannot view''' other players' livestreams (preventing free wallhacks), but gain '''2X XP''' while broadcasting!
+
+=== Tactical AI Behavior ===
+* '''Seeker Armed-Target Priority:''' AI Seekers prioritize anyone carrying a firearm (<code>+260</code> target score) over unarmed civilians.
+* '''Cautious Civilian Scavenging:''' Unarmed Hiders in Hide & Seek sprint for safe dropped guns within 105 studs—but abort if wounded, recently hit, or if a Seeker is near or blocking the path.
+* '''Self-Preservation & Juggernaut Standoff:''' Unarmed civilians flee on sight (fighting back only if cornered). Armed Hiders and Juggernaut defenders fight cautiously from cover—retreating when wounded, reloading, or pushed inside close-danger range (<code>40</code> studs against [[SamuraiBlade]], [[SPAS12]], or [[RPG]]).
 
 [[Category:Game Overview]]
 [[Category:Mechanics]]

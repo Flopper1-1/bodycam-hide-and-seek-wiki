@@ -1,0 +1,37 @@
+{{Infobox weapon
+| title = Laser AK-47
+| subtitle = ISS Juggernaut • Crimson Plasma Rifle
+| internal_name = LaserAK47
+| kind = Gun (Plasma Rifle)
+| mode = Full-Automatic
+| damage = 34
+| headshot_mult = 2.0× (68)
+| fire_rate = 0.105s (~571 RPM)
+| mag_size = 40
+| reload_time = 2.3s
+| equip_time = 0.78s
+| range = 340 studs
+| hip_spread = 1.7°
+| ads_spread = 0.4°
+| walk_speed = -1.8
+| stamina_cap = 65% (65 max)
+| availability = ISS Juggernaut Exclusive
+}}
+The '''Laser AK-47''' is the locked signature rifle of the '''3,000 HP Juggernaut''' on [[ISS International Space Station]]. Built as a crimson-plasma counterpart to the defenders' [[LaserAR15]], it combines heavy Kalashnikov stopping power with zero-gravity plasma agility.
+
+== Performance & Handling ==
+* '''Heavy Plasma Output:''' Matches the ballistic [[AK47]]'s '''34 body / 68 headshot''' damage while holding '''40 rounds''' in its glowing banana energy cell—10 more rounds than standard rifles.
+* '''Sprint-Shoot Capable:''' Unlike ballistic rifles, <code>noSprintShoot</code> is '''false''', allowing the Juggernaut to keep sprinting and pressuring defenders across all three North Escape Pods after 1:00.
+* '''Lighter Stamina Penalty:''' Caps max stamina at '''65%''' (65) with only a '''-1.8''' speed penalty, keeping pace with armed ISS astronauts.
+* '''Visuals & Optics:''' Fires thick crimson-orange neon beams with a custom plasma report and a mounted red-reticle holo optic.
+
+== Tactical Tips ==
+* Sweep long orbital tunnel sightlines with sustained bursts—your 40-round cell lets you suppress entire corridors before reloading.
+* Push defenders away from <code>Pod_1</code>, <code>Pod_2</code>, and <code>Pod_3</code> before the 1:00 beacon activation; high mobility while firing lets you cut off retreating Laser AR-15 users.
+
+== Lore ==
+Forged from salvaged docking-ring capacitor coils and a smuggled Kalashnikov receiver, the crimson Laser AK-47 was brought aboard during the unauthorized midnight boarding of Horizon's orbital station—specifically tuned to punch through pressurized crew bulkheads.
+
+[[Category:Weapons]]
+[[Category:Firearms]]
+[[Category:Juggernaut Exclusive]]

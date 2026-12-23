@@ -3,7 +3,7 @@
 | internal_name = ISS
 | game_mode = Juggernaut (Orbital Escape)
 | seeker_hp = 3,000
-| forced_weapon = None (Choice)
+| forced_weapon = [[LaserAK47|Laser AK-47]]
 | armed_hiders = All (Laser AR-15)
 | hiding_phase = 25s
 | police_arrival = No Police • 1:00 Escape Pods
@@ -17,7 +17,7 @@ After Horizon Corp's terrestrial servers were seized during the 88F penthouse ra
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (<code>isISS = true</code>, <code>noPolice = true</code>).
-* '''Juggernaut:''' 1 Seeker with '''3,000 HP''' and free choice of Seeker weapon ([[M4A1]], [[AK47]], [[Glock19]], or [[Uzi]]).
+* '''Juggernaut:''' 1 Seeker with '''3,000 HP''' locked to the crimson [[LaserAK47|Laser AK-47]] (40-round plasma cell, sprint-shoot enabled).
 * '''Hiders (ISS Defenders):''' All 10 Hiders spawn with '''100 HP''' and an orbital [[LaserAR15]].
 * '''No Police / 1:00 Escape Pods:''' Police never spawn. Instead, at '''1:00''' (<code>ISS_ESCAPE_POD_TIME = 60</code>), the three '''Escape Pod Airlocks''' in the North Escape Tunnel activate (beacons turn green, <code>[F]</code> prompt enables). Any single living Hider entering/triggering a pod immediately wins the round ('''HIDERS ESCAPED ORBIT!''') and earns '''+150 XP'''.
 
@@ -38,7 +38,7 @@ A single-level (Y = 0.4), claustrophobic network of pressurized modular orbital 
 * '''Split Across West, Center, and East Pods:''' Because <code>Pod_1</code>, <code>Pod_2</code>, and <code>Pod_3</code> span X = -78 to +78, the Juggernaut cannot guard all three simultaneously.
 
 === For the Juggernaut (3,000 HP) ===
-* '''Mobility Matters After 1:00:''' Choosing the [[Glock19]] (<code>+3.2</code> speed) or [[Uzi]] (<code>+2.2</code> speed) lets you patrol the North Escape Tunnel fast enough to contest all three pods, whereas an [[M4A1]]/[[AK47]] caps your stamina at 50%.
+* '''Exploit Laser AK-47 Sprint-Shooting:''' Your locked [[LaserAK47]] keeps '''65% stamina''' and lets you sprint while firing 40-round plasma bursts—ideal for contesting all three North Escape Pods after 1:00.
 * '''Hold the North Bulkhead Chokes:''' Before 1:00, push defenders out of the Columbus, Destiny, and Kibo northern doors so nobody is camping right next to the pods when beacons turn green.
 
 [[Category:Maps]]

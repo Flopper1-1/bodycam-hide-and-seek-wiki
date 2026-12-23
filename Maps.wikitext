@@ -24,7 +24,7 @@ Rather than pure random repeats, <code>RoundManager</code> maintains a shuffled 
 |-
 | [[Oakridge Estates Neighborhood]] || Team War || — (6v6) || [[Glock19]] (All) || 6 Red vs 6 Blue || '''Simultaneous''' (0s) || '''Police Wipe Both''' at 1:00 || '''Daytime''' Dusk (18:12)
 |-
-| [[ISS International Space Station]] || Juggernaut || '''3,000''' || None (Choice) || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
+| [[ISS International Space Station]] || Juggernaut || '''3,000''' || '''[[LaserAK47]]''' || '''All''' ([[LaserAR15]]) || 25s Hiding Delay || '''No Police''' • '''1:00 Escape Pods''' || Orbit Midnight (00:00)
 |-
 | [[Metro International Airport Terminal B]] || Juggernaut || '''4,000''' (Unpushable) || '''[[SamuraiBlade]]''' || '''All''' ([[HiderPistol]]) || 25s Hiding Delay || Police at 1:00 (+1:00 waves) || '''Daytime''' (16:30)
 |}
