@@ -9,7 +9,7 @@
 |-
 | '''Lore & Storyline'''
 | [[Lore|Metro City Lore & Master Timeline]]
-| Case #409 Crisis • Factions (Metro PD, Horizon Corp, Red/Blue Syndicates) • 43-Hour Chronology • Expanded Incident Timelines & Motives on all 9 maps
+| Perpetrators & Mastermind (Victor "Viper" Kestrel & squad) • Factions • Minute-by-Minute Chronology (Dec 21–23, 2026) • Expanded timelines on all 9 maps
 |-
 | '''Arsenal & Gear'''
 | [[Weapons|Weapons & Equipment (21)]]
@@ -26,7 +26,7 @@
 
 == Core Gameplay Loop ==
 Every match cycles through four structured phases managed by the server:
-# '''Intermission (12s):''' Players wait in the '''Tactical Waiting Lobby''' (elevated at Y = 140), choose from the 6-slot Seeker loadout bar (<code>M4A1</code>, <code>AK47</code>, free <code>SPAS12</code>, <code>Glock19</code>, R$100 <code>Uzi</code> Pass, and R$250 <code>RPG</code> Pass), and preview the next map.
+# '''Intermission (12s):''' Players wait in the underground '''Tactical Waiting Lobby''' (beneath the active map at Y = -68), choose from the 6-slot Seeker loadout bar (<code>M4A1</code>, <code>AK47</code>, free <code>SPAS12</code>, <code>Glock19</code>, R$100 <code>Uzi</code> Pass, and R$250 <code>RPG</code> Pass), and preview the next map.
 # '''Hiding Phase (25s):''' Hiders spawn inside the active map to break sightlines, close doors, and scavenge up to '''15''' random world pickups (melee weapons, medical supplies, and throwables). Seekers remain in the Lobby during this warm-up—'''except''' on <code>simultaneousSpawn</code> maps ([[MegaMart Abandoned Superstore]] and [[Oakridge Estates Neighborhood]]), where combat starts immediately.
 # '''Seeking / Combat Phase (up to 6:00 / 360s):''' Seekers deploy into the map. Unless a map disables police ([[ISS International Space Station]]), '''Metro PD SWAT''' breaches at '''1:00''' (4 officers initially) with additional '''5-officer reinforcement waves every 1:00''' thereafter, capped at '''14 live officers'''. Waiting or eliminated human Hiders are prioritized to deploy as Police officers!
 # '''Round End (11s):''' A forensic '''Metro City Newspaper''' summary broadcasts total casualties, headshots, shots fired, broken glass panes, top weapon, and primary suspect before resetting players to the Lobby.
@@ -102,6 +102,8 @@ Press '''<code>P</code>''' (or equip the [[Phone]] tool and click '''LMB''') to 
 * '''Juggernaut-Only & Team War Damage Numbers:''' Floating damage numbers are '''disabled for the Juggernaut''', '''enabled for defenders fighting the Juggernaut''', and '''enabled for everyone in Team War'''. Every Juggernaut also displays an overhead health bar (<code>JuggHealthTag</code>) above their head showing live remaining HP.
 * '''Lobby-Only Global Chat:''' Global chat (<code>RBXGeneral</code>) is restricted to players currently on the '''Lobby''' team so dead/active match participants cannot leak hiding spots or call out positions during rounds.
 * '''Per-Map Seeking Soundtracks:''' Supports custom Suno-generated seeking-phase themes for [[Metro PD Precinct 09]], [[ISS International Space Station]], and [[Metro International Airport Terminal B]] via <code>SoundConfig.MapSeekingMusic</code>.
+* '''Shot Racking, Leaning Sync & Pointer Removal:''' [[SPAS12]] and [[M1Garand]] feature per-shot pump/operating-rod racking animations (with red shotgun shell ejection on the SPAS-12). First-person viewmodels render strictly after the bodycam lean transform so weapons align smoothly when leaning (<code>Q</code>/<code>E</code>), and the default cursor pointer is hidden during combat so only the crosshair renders.
+* '''Keyboard-Friendly Phone & Natural Ragdolls:''' Play '''Flappy Bird''' (<code>Space</code> / <code>↑</code> / <code>LMB</code>) and navigate '''Live Stream''' (<code>1</code>/<code>2</code>, <code>↑</code>/<code>↓</code>, <code>Enter</code>, <code>L</code>, <code>Bksp</code>) without unlocking your mouse, with jump suppressed while playing Flappy Bird. Ragdolls use anatomically weighted limbs, relaxed joint limits with <code>MaxFrictionTorque</code>, and all-pairs intra-body collision filtering.
 * '''Pre-Round & Team War Countdowns:''' An audible beep plays during the final '''5 seconds''' of Intermission and during the '''3-second frozen prep phase''' of Team War, followed by a start chime when combat begins.
 * '''Exterior Snowfall & Accumulation:''' All 8 Earth maps feature exterior-only snowfall outside building roofs, with ground snow blankets and snowdrifts piling up progressively outside over ~120 seconds (never inside space on [[ISS International Space Station]]).
 

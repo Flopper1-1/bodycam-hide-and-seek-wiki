@@ -13,18 +13,22 @@
 '''Oakridge Estates — Neighborhood''' switches the formula entirely to '''Team War''': a symmetrical '''6v6''' suburban pistol firefight between '''Red Team''' and '''Blue Team'''—until '''Metro PD SWAT''' arrives at the '''1:00''' mark to wipe out '''both''' factions.
 
 == Connected Lore: Metro City Incident #06 ==
-As evening fell over Metro City at '''18:12''' on Day 2, armed street syndicates—'''Red Squad''' on the west block and '''Blue Squad''' on the east block—turned the quiet cul-de-sac of '''Oakridge Estates''' into an open warzone over intercepted contraband. With automatic rifles locked down across the city following the [[Warehouse Shipping Depot|Harbor Freight waterfront clash]], both factions fought block-to-block with 9mm [[Glock19]]s under a strict deadline: finish the turf war in 60 seconds, or face Metro SWAT rolling up the street to eliminate everyone on both sides.
+As evening fell over Metro City at '''18:12''' on '''December 22, 2026''', rival street syndicates—'''Dante Moretti'''’s Red Syndicate on the west curb and '''Elena Reyes'''’s Blue Syndicate on the east curb—turned the quiet cul-de-sac of '''Oakridge Estates''' into an open warzone over intercepted Horizon contraband. Carrying their unfinished feud inland ninety minutes after the [[Warehouse Shipping Depot|Harbor Freight waterfront clash]], both six-fighter squads traded 9mm [[Glock19]] fire across Houses 1–4 under a brutal 60-second deadline before Metro SWAT rolled up the south cross-street to eliminate everyone on both sides.
 
 ''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
 
-=== Background & Motive ===
-Oakridge Estates was supposed to be neutral residential ground—four suburban houses flanking a brick-median avenue where both syndicates hid courier drops after fleeing the docks. When a disputed shipment from Horizon Corp's collapsing pipeline surfaced between the Red-held colonial houses (West) and Blue-held modern residences (East), neither crew trusted a truce. Six Red gunmen and six Blue gunmen locked onto the central street at dusk with uniform [[Glock19]] sidearms, racing to wipe out their rivals before Metro PD's zero-tolerance War Protocol sealed the south cross-street.
+=== Perpetrators & Factions ===
+* '''Red Syndicate — Led by Dante Moretti (West Curb: Houses 1 & 2):''' Opportunistic waterfront smuggler who retreated from Harbor Freight with surviving Red gunmen, barricading the NW 2-story colonial residence (House 1) and SW 1-story brick ranch (House 2). Determined to claim the remaining Horizon courier drop hidden inside Oakridge's cul-de-sac.
+* '''Blue Syndicate — Led by Elena Reyes (East Curb: Houses 3 & 4):''' Cold, methodical rival broker whose Blue crew fortified the NE 2-story modern home (House 3) and SE 1-story slate ranch (House 4) directly across the street. Refusing any truce during the 3-second standoff, Reyes ordered her squad to push the side driveways and bay windows for quick pistol headshots.
+* '''Loadout & Rules:''' 6 Red Team vs 6 Blue Team (100 HP each), uniformly equipped with high-mobility 9mm [[Glock19]] pistols (28 body / 56 headshot damage, 15-round mag, <code>+3.2</code> speed bonus, sprint-shoot enabled) plus [[Fists]].
+* '''Fate:''' Neither syndicate respected Metro PD's curfew—resulting in either a rapid sub-60-second street wipeout or a devastating 1:00 crossfire when SWAT cruisers sealed the neighborhood and swept both crews off the block.
 
-=== Incident Timeline ===
-* '''18:11:57 — 3-Second Standoff Freeze (Prep Countdown):''' Six Red fighters stage at Houses 1 and 2 while six Blue fighters stage across the street at Houses 3 and 4, weapons raised under the <code>3 → 2 → 1 → GO!</code> standoff countdown.
-* '''18:12:00 — Cul-de-Sac Pistol War (Simultaneous Combat):''' Both crews exchange rapid 9mm fire across the brick <code>OAKRIDGE ESTATES</code> sign, hedged median planter, and living-room bay windows, flanking through side driveways and second-story lofts.
-* '''18:13:00 — Metro SWAT Zero-Tolerance Wipeout (1:00 Escalation):''' Twin patrol cruisers on the south cross-street flash red and blue as Metro SWAT officers armed with [[M4A1]]s and [[AK47]]s breach the neighborhood with orders to neutralize '''both''' Red and Blue teams.
-* '''Aftermath:''' Whether one syndicate cleared the block before sirens wailed or SWAT placed Oakridge Estates under total lockdown, the shootout left Metro PD free to pivot north toward [[MegaMart Abandoned Superstore]] later that night.
+=== Incident Timeline (December 22, 2026) ===
+* '''18:11:57 — 3-Second Cul-de-Sac Standoff (Frozen Prep):''' Six Red fighters under Moretti stage inside Houses 1 and 2 while six Blue fighters under Reyes stage across the asphalt street inside Houses 3 and 4, pistols raised through the <code>3 → 2 → 1 → GO!</code> countdown.
+* '''18:12:00 — Dusk Pistol War (Combat Begins):''' Both syndicates sprint through front doors and jumpable living-room bay windows, trading rapid 56-damage [[Glock19]] headshots across the brick <code>OAKRIDGE ESTATES</code> sign, hedged central median planter, and streetlamps.
+* '''18:12:25 — Loft & Driveway Flanks:''' Fighters climb the wooden stairs of House 1 and the steel stairs of House 3 to fire down from second-story lofts (<code>Y = 12.6</code>), while flankers cut through side yards to pinch opposing porch entries.
+* '''18:13:00 — Metro SWAT Zero-Tolerance Wipeout (<code>+1:00</code> Escalation):''' Twin patrol cruisers on the south cross-street erupt in red and blue beacons as Metro SWAT officers armed with full-auto [[M4A1]]s and [[AK47]]s breach both sides of the cul-de-sac under unrestricted orders to eliminate '''both''' Red and Blue teams.
+* '''18:14:00 – 18:18:00 — Lockdown & Aftermath:''' Surviving syndicate members fall back inside the two-story lofts to scavenge rifles from downed SWAT officers before Metro PD enforces total street lockdown—clearing the board for SWAT's raid on [[MegaMart Abandoned Superstore]] two hours later.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (<code>simultaneousSpawn = true</code>, no Special Round mutators).

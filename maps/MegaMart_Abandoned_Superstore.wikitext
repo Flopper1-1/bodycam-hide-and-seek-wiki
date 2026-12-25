@@ -13,18 +13,22 @@
 '''MegaMart — Abandoned Superstore''' is an all-out '''Juggernaut Raid''' with '''zero hiding delay''': a '''3,500 HP Juggernaut''' armed with a belt-fed [[M249]] machine gun spawns simultaneously at the front parking lot against '''10 heavily armed SWAT Defenders''' wielding [[M4A1]]s and [[AK47]]s inside the store.
 
 == Connected Lore: Metro City Incident #05 ==
-Following the [[Horizon Tower High Rise]] sweep on Day 2, intelligence traced Horizon Corp's stolen heavy weapons cache to the shuttered '''MegaMart Superstore''' on Metro City's industrial outskirts. At '''20:30''', an armored SWAT strike team secured the interior aisles—only for a heavily plated '''3,500 HP Juggernaut''' carrying a belt-fed [[M249]] to breach straight out of the rain-slicked parking lot before the outer cordon could lock down.
+Following the [[Horizon Tower High Rise]] sweep on '''December 22, 2026''', intelligence traced Horizon Corp's stolen heavy weapons stockpile to the shuttered '''MegaMart Superstore''' on Metro City's industrial outskirts. At '''20:30''', an armored 10-officer SWAT strike team moved inside to inventory the aisles—only for former black-ops heavy weapons specialist '''Nikolai "Anvil" Volkov''' to breach straight out of the rain-slicked parking lot in a 3,500 HP assault rig carrying a belt-fed [[M249]] before the outer cordon could lock down.
 
 ''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
 
-=== Background & Motive ===
-Behind the boarded windows and rusted orange <code>MEGAMART // ABANDONED SUPERSTORE</code> fascia, Horizon Corp's logistics front had repurposed the North Warehouse Stockroom and three loading docks as an off-book munitions depot. Ten Metro PD SWAT riflemen equipped with [[M4A1]]s and [[AK47]]s entered the store to inventory and lock down the floor—never expecting Horizon's heavy armored contingency unit to arrive simultaneously to destroy the evidence and wipe out the task force. With zero hiding grace period (<code>simultaneousSpawn = true</code>), the superstore turned into an immediate pitched battle between heavy machine-gun suppression and coordinated police crossfire.
+=== The Perpetrator ===
+* '''Name & Callsign:''' '''Nikolai "Anvil" Volkov''' — former black-ops heavy weapons specialist contracted as warden of Horizon Corp's off-book arms depot.
+* '''Motive:''' Stationed behind MegaMart's boarded windows and rusted orange <code>MEGAMART // ABANDONED SUPERSTORE</code> fascia, Volkov oversaw the North Warehouse Stockroom and three loading docks where Horizon stored unregistered belt-fed firearms. When Metro PD SWAT stormed in at 20:30 to seize the cache, Volkov opted for total suppression—marching directly into ten riflemen with zero hiding grace period (<code>simultaneousSpawn = true</code>) to wipe the task force before reinforcements could box him in.
+* '''Loadout:''' '''3,500 HP Juggernaut''' heavy assault plating, weapon locked to a 100-round belt-fed [[M249]] (28 body / 51.8 headshot damage at 0.072s fire rate, 3.4s reload) plus [[Fists]].
+* '''Fate:''' Caught between elevated riflemen firing from the North Steel Catwalk and fresh SWAT waves storming the south parking lot, Volkov's heavy gunfight gutted the store's aisles before forensic crews recovered the North Stockroom manifests linking Harbor Freight and Oakridge to Horizon's pipeline.
 
-=== Incident Timeline ===
-* '''20:30:00 — Simultaneous Parking-Lot Breach (0s Hiding Phase):''' The 3,500 HP Juggernaut steps out of the snow-dusted parking lot past the armored SWAT truck and patrol cruiser, opening up with 100-round [[M249]] belts across the twin double-glass entrances and six Checkout Lanes.
-* '''20:30:10 — Aisle & Catwalk Engagement:''' SWAT defenders scatter behind the four steel Warehouse Shelf Aisles, hold the Pharmacy and Electronics wings, and climb the <code>X = ±52</code> diamond-plate stairs to fire down from the Manager's Overlook catwalk.
-* '''20:31:00 — Perimeter Reinforcement Waves (1:00 Escalation):''' Additional SWAT squads arrive every 60 seconds along the south lot up to the 14-officer cap, sandwiching the Juggernaut between street reinforcements and catwalk riflemen.
-* '''Aftermath:''' Even as the superstore's aisles lay shattered by belt-fed gunfire, decrypted cargo manifests recovered from the North Stockroom revealed that two earlier street skirmishes—at [[Warehouse Shipping Depot|Harbor Freight]] and [[Oakridge Estates Neighborhood]]—had already spilled Horizon's remaining crates onto the black market, while an automated orbital ping had already fired skyward.
+=== Incident Timeline (December 22, 2026) ===
+* '''20:30:00 — Simultaneous Parking-Lot Breach (0s Hiding Phase):''' With zero hiding grace period and police beacons already flashing outside, Volkov marches straight out of the snow-dusted south parking lot past the armored SWAT truck and patrol cruiser, opening up with 100-round [[M249]] belts across the twin double-glass entrances (<code>X = ±32</code>) and six Checkout Lanes.
+* '''20:30:15 — Aisle & Catwalk Clash:''' Ten SWAT defenders armed with [[M4A1]]s and [[AK47]]s split behind the four steel Warehouse Shelf Aisles (<code>X = -44, -15, +15, +44</code>), dig into the West Pharmacy and East Electronics wings, and sprint up the <code>X = ±52</code> diamond-plate stairs to rain 52–68 damage headshots down from the Manager's Overlook catwalk (<code>Y = 12.6</code>).
+* '''20:30:40 — Belt Reload Counter-Push:''' Forced into a slow 3.4-second [[M249]] reload behind central shelving, Volkov drops back toward the North Stockroom docks as SWAT teams shatter Checkout POS monitors and pinch his flanks.
+* '''20:31:00 — Perimeter Reinforcement Waves (<code>+1:00</code> Escalation):''' Five-officer SWAT reinforcement waves arrive along the south parking lot every 60 seconds up to the 14-officer cap, sandwiching Volkov between street-side riflemen and catwalk defenders.
+* '''20:32:00 – 20:36:00 — Aftermath:''' Once gunfire subsides across the shattered aisles, investigators unlock the North Warehouse Stockroom manifests—confirming that the earlier [[Warehouse Shipping Depot|Harbor Freight]] and [[Oakridge Estates Neighborhood]] shootouts were fought over spilled Horizon crates, just hours before Horizon's orbital dead-man's switch triggers at midnight.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#2._Juggernaut|Juggernaut]] (<code>isSwatRaid = true</code>, <code>simultaneousSpawn = true</code>).
@@ -51,7 +55,7 @@ A massive 190×122-stud abandoned warehouse-retail store with an elevated steel 
 
 === For SWAT Defenders ===
 * '''Focus Fire & Hold High Ground:''' Spread across the North Catwalk and the West/East wing doorways so the Juggernaut cannot suppress everyone with one burst. Aim for the head (52–68 dmg) to burn through 3,500 HP before the 1:00 reinforcement wave.
-* '''Shatter Checkout & Aisle Cover:''' Don't bunch up behind one checkout lane—the M249's 833 RPM shreds single clusters rapidly.
+* '''Shatter Checkout & Aisle Cover:''' Don't bunch up behind one checkout lane—the M249's ~833 RPM shreds single clusters rapidly.
 
 [[Category:Maps]]
 [[Category:Juggernaut Maps]]

@@ -13,22 +13,26 @@
 '''Horizon Tower — 88F Penthouse & Skydeck''' elevates the hunt 88 stories above Metro City in broad '''daylight (14:12)''', featuring a full 360-degree glass skyline, an open-air rooftop helipad with a perched SWAT helicopter, and a two-story luxury penthouse wrapped around a solid central elevator core.
 
 == Connected Lore: Metro City Incident #04 ==
-The following afternoon ('''14:12'''), the Metro City crisis reached the corporate crown jewel of '''Horizon Corp'''—the 88th-floor penthouse of Horizon Tower. Suspected of financing the black-market arms shipments behind the [[First National Bank]] and [[Metro PD Precinct 09]] raids, Horizon executives sealed the elevator shafts just as a lone operative infiltrated the Skydeck. With <code>METRO AIR-1</code> touching down on the rooftop helipad, one concealed bodyguard armed with a [[HiderPistol|Service Pistol]] stood between the executive staff and elimination.
+The following afternoon ('''December 22, 2026 at 14:12'''), the Metro City crisis hit the corporate crown jewel of '''Horizon Corp'''—the 88th-floor penthouse of Horizon Tower. Suspected of financing the black-market arms pipeline behind Day 1's raids, Horizon executives sealed the Central Elevator Core and summoned <code>METRO AIR-1</code> just as '''Victor "Viper" Kestrel''' and '''Reese "Specter" Halvorsen'''’s '''Null-Cell''' team stormed the sunlit Skydeck. One concealed executive bodyguard carrying a [[HiderPistol|Service Pistol]] stood between the boardroom staff and annihilation.
 
 ''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
 
-=== Background & Motive ===
-Once '''Case #409''' investigators and rival underworld brokers decoded the ledgers pulled from First National Bank, every shell wire led to '''Horizon Tower's 88th-floor Penthouse & Skydeck'''. Horizon's board of directors locked the Central Elevator Core (<code>FLOOR 88 • SKYDECK</code>) and requested an emergency airlift aboard <code>METRO AIR-1</code> while shredding terrestrial server drives inside the Architecture Studio and Glass Meeting Pods. Whether sent by a rival syndicate to silence Horizon's leadership or by rogue Double-Trouble contractors hired to clean house, an armed Seeker breached the sunlit terrace in broad daylight—forcing nine executives and one [[HiderPistol]]-armed private bodyguard into a deadly cat-and-mouse chase around the Grand Piano Lounge and upper Billiards Sky-Loft.
+=== The Perpetrator ===
+* '''Name & Callsign:''' '''Victor "Viper" Kestrel''' & '''Reese "Specter" Halvorsen''' (leading '''Null-Cell''' breachers; paired on '''Double Trouble''' rotations).
+* '''Motive:''' Returning to the 88th floor where he once served as Horizon Corp's Tactical Security Director, Kestrel targeted Horizon's board of directors and the terrestrial server drives inside the Architecture Studio and Glass Meeting Pods to finish gutting the conglomerate's command chain. Halvorsen simultaneously rigged Double-Trouble squad comms with a betrayal kill-switch so any surviving Null-Cell operative would eliminate their partner once the executives fell.
+* '''Loadout:''' 200 HP solo (or 150 HP pairs during Double Trouble), deploying with [[M4A1]], [[AK47]], [[SPAS12]], [[Glock19]], [[Uzi]], or [[RPG]] across open daylight sightlines.
+* '''Fate:''' Kestrel's cloned <code>AXON BODY 4</code> signal vanished from the Skydeck wreckage moments before SWAT secured the Architecture Studio servers—leaving Double-Trouble contractors turning on one another under fire from <code>METRO AIR-1</code>.
 
-=== Incident Timeline ===
-* '''14:11:35 — Elevator Lockout (25s Hiding Phase):''' Marble elevator doors lock shut around the solid central shaft. Executives scramble behind the Infinity Pool loungers, duck inside Glass Meeting Pods A and B, or climb the twin staircases to the North Sky-Loft and Home Theater.
-* '''14:12:00 — Skydeck Daylight Breach (Seeking Begins):''' Stepping off the outer terrace near the helipad, the Seeker pushes past the Pergola Sky-Bar and twin double-glass entrances under blinding 14:12 sunlight.
-* '''14:13:00 — METRO AIR-1 SWAT Deployment (1:00 Escalation):''' Police SWAT reinforces the rooftop helipad with <code>METRO AIR-1</code> spinning overhead, deploying four-officer and five-officer waves onto the 88F terrace to secure Horizon's remaining servers.
-* '''Aftermath:''' Seizing the Architecture Studio servers exposed two critical secrets: Horizon's shuttered heavy-ordnance warehouse at [[MegaMart Abandoned Superstore]], and an automated dead-man's uplink that immediately alerted Horizon's Orbital Division aboard the [[ISS International Space Station]].
+=== Incident Timeline (December 22, 2026) ===
+* '''14:11:35 — 88F Elevator Lockout (25s Hiding Phase):''' Marble elevator doors lock shut around the solid Central Elevator Core (<code>FLOOR 88 • SKYDECK</code>). Nine Horizon executives and one [[HiderPistol]]-armed bodyguard scatter behind the West Infinity Pool loungers, duck inside Glass Meeting Pods A and B, hide behind the Master Bedroom king bed, or climb the twin <code>X = -38 / +44</code> staircases to the upper Billiards Sky-Loft (<code>Y = 12.6</code>).
+* '''14:12:00 — Skydeck Daylight Breach (Seeking Begins):''' Emerging across the south rooftop terrace under blinding 14:12 sunlight, Kestrel and Halvorsen's Null-Cell breachers sweep past the Pergola Sky-Bar and shatter the twin double-glass entrances and curtain-wall windows into the penthouse interior.
+* '''14:12:25 — Penthouse Gunfight & Betrayal Protocol:''' The lone [[HiderPistol]] bodyguard duels the breachers around the Grand Piano Cocktail Lounge and upper Home Theater atrium railings, shattering glass balustrades to reposition. Whenever paired Double-Trouble operators eliminate the final witness, Halvorsen's kill-switch triggers an immediate Seeker-vs-Seeker duel on the open Skydeck.
+* '''14:13:00 — <code>METRO AIR-1</code> SWAT Deployment (<code>+1:00</code> Escalation):''' The <code>METRO AIR-1</code> SWAT helicopter touches down on the south rooftop helipad, deploying four-officer SWAT squads—followed by five-officer waves every minute—straight across the Skydeck.
+* '''14:14:00 – 14:18:00 — Server Seizure & Aftermath:''' SWAT locks down the Architecture Studio's remaining server racks, uncovering two critical leads: Horizon's hidden heavy-ordnance stash at [[MegaMart Abandoned Superstore]], and an automated dead-man's uplink already racing skyward to the [[ISS International Space Station]].
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#1._Hide_.26_Seek|Hide & Seek]] (eligible for 5th-round Special Rounds).
-* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble).
+* '''Seeker:''' 1 Seeker (200 HP; or 2 Seekers at 150 HP during Double Trouble) choosing [[M4A1]], [[AK47]], [[SPAS12]], [[Glock19]], [[Uzi]], or [[RPG]].
 * '''Hiders:''' 10 Hiders (100 HP); '''1 random Hider''' receives a [[HiderPistol|Service Pistol]].
 * '''Police:''' Metro SWAT deploys onto the open-air 88F Skydeck and helipad at '''1:00''' (+1:00 waves).
 

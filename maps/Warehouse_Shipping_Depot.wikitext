@@ -10,37 +10,58 @@
 | time_of_day = Daytime Overcast (16:48)
 | bounds = X: -110..110, Z: -78..112
 }}
-'''Harbor Freight — Shipping Warehouse''' is the second '''Team War''' battleground, pitting '''6 Red Team''' against '''6 Blue Team''' across symmetrical steel shipping containers and an elevated crane catwalk—all armed with classic [[M1Garand|M1 Garand]] battle rifles. Just like [[Oakridge Estates Neighborhood]], '''Metro PD SWAT''' breaches at '''1:00''' to eliminate '''both''' teams.
+'''Harbor Freight — Shipping Warehouse''' is the second '''Team War''' battleground, pitting '''6 Blue Team''' (West) against '''6 Red Team''' (East) across a two-story maze of indestructible blue shipping containers, a 4-sided perimeter catwalk, a protruding South Overlook Room, and a connected City Loading Bay—all armed with classic [[M1Garand|M1 Garand]] battle rifles. Just like [[Oakridge Estates Neighborhood]], '''Metro PD SWAT''' breaches at '''1:00''' to eliminate '''both''' teams.
 
 == Connected Lore: Metro City Incident #06B ==
-Roughly ninety minutes before the [[Oakridge Estates Neighborhood]] shootout spiraled out of control (Day 2, '''16:48'''), rival crews broke into '''Harbor Freight's waterfront warehouse''' to intercept a bonded customs shipment of surplus WWII ordnance. Trapped beneath a hanging gantry crane as an early-winter snowstorm blanketed the loading yard outside, both factions cracked open the crates of [[M1Garand|M1 Garands]] and dug in behind opposite rows of shipping containers.
+Ninety minutes before the [[Oakridge Estates Neighborhood]] cul-de-sac shootout erupted ('''December 22, 2026 at 16:48'''), rival waterfront crews broke into '''Harbor Freight's shipping warehouse''' to seize an unguarded customs consignment of surplus WWII [[M1Garand]] rifles. Trapped under an overcast winter freeze as snow piled along the southern City Road, '''Elena Reyes'''’s Blue Syndicate dug in on the west floor while '''Dante Moretti'''’s Red Syndicate held the east floor—turning the container bay and overhead perimeter catwalk into a lethal 6v6 firing range before SWAT breached through <code>Door A</code> and the Overlook balcony.
 
 ''See also: [[Lore|Full Metro City Lore & Master Timeline]]''
 
-=== Background & Motive ===
-When [[Horizon Tower High Rise]] fell at 14:12, customs brokers panicked and froze every Horizon-linked manifest sitting at Metro City's waterfront depot (<code>HARBOR FREIGHT • SHIPPING WAREHOUSE</code>). Word hit the street within hours: unclaimed military-surplus crates packed with .30-06 [[M1Garand]] rifles were sitting unguarded under the Central Crane Hall. Six operatives of the '''Red Syndicate''' seized the west container bay while six '''Blue Syndicate''' gunmen occupied the east bay—each side determined to claim the freight before Metro SWAT surrounded the docks.
+=== Perpetrators & Factions ===
+* '''Blue Syndicate — Led by Elena Reyes (West Floor • Spawn <code>B</code>):''' Moving swiftly after Horizon Corp's 88F penthouse collapsed at 14:12, Reyes seized the western side of Harbor Freight (<code>B</code> Spawn), rushing her six riflemen up the West green stairs onto the Floor 2 catwalk and around the tilted SW container to lock down the central diagonal lane.
+* '''Red Syndicate — Led by Dante Moretti (East Floor • Spawn <code>R</code>):''' Moretti's six Red Syndicate gunmen claimed the eastern floor (<code>R</code> Spawn) beside <code>Door A</code>, pushing up the East green stairs to contest the South Overlook Room and rain .30-06 fire across the open central hall.
+* '''Loadout & Rules:''' 6 Blue vs 6 Red (100 HP each), locked to 8-round semi-auto [[M1Garand]] rifles (46 body / 98.9 headshot damage, 2.1s reload, 0.18 ADS spread) plus [[Fists]].
+* '''Fate:''' Caught between rival en-bloc rifle volleys and Metro PD SWAT storming up from the City Road at 16:49, surviving members of both syndicates fled inland through the winter storm—clashing again ninety minutes later at [[Oakridge Estates Neighborhood]].
 
-=== Incident Timeline ===
-* '''16:47:57 — Container Bay Standoff (3s Frozen Prep):''' Snowdrifts pile outside the south loading doors as Red (West) and Blue (East) fighters lock sights across the yellow forklifts and central wooden crates during the <code>3 → 2 → 1 → GO!</code> freeze.
-* '''16:48:00 — Gantry Hall Firefight (Combat Begins):''' Distinctive eight-round clips and metallic en-bloc pings echo off the corrugated containers as both teams race up the <code>X = ±52</code> staircases to contest the U-shaped North Steel Catwalk.
-* '''16:49:00 — Waterfront SWAT Encirclement (1:00 Escalation):''' Police cruisers and an armored truck at the south yard deploy Metro PD SWAT squads wielding [[M4A1]]s and [[AK47]]s straight through the bay doors, hunting both Red and Blue survivors without distinction.
-* '''Aftermath:''' Surviving syndicate members who slipped past the snowy waterfront fence carried the blood feud inland ninety minutes later at [[Oakridge Estates Neighborhood]], escalating the evening's street war.
+=== Incident Timeline (December 22, 2026) ===
+* '''16:47:57 — 3-Second Warehouse Standoff (Frozen Prep):''' Beneath overcast skies (<code>16:48</code>), Elena Reyes's six Blue fighters stage at West Spawn (<code>B</code>) while Dante Moretti's six Red fighters stage at East Spawn (<code>R</code>), rifles shouldered across the seven blue shipping containers during the <code>3 → 2 → 1 → GO!</code> freeze.
+* '''16:48:00 — Diagonal Corridor & Catwalk Firefight:''' As the freeze lifts, metallic 8-round en-bloc pings echo off the corrugated walls. Squads weave between the angled central diagonal corridor containers and the SW tilted container on Floor 1 while flankers sprint northward up the West and East green stairs onto the 4-sided Floor 2 perimeter catwalk.
+* '''16:48:28 — South Overlook Room & Crate Breach:''' Riflemen splinter the destructible wooden crates lining the Floor 2 catwalk and force the swinging door into the protruding South Overlook Room, using its tilted blue indestructible cover obstacle to duel rivals across the open hall.
+* '''16:49:00 — City Road & Loading Bay SWAT Breach (<code>+1:00</code> Escalation):''' Metro PD units spawn on the west end of the full-width asphalt Road beside the parked Metro PD Police Car on the east. SWAT squads breach simultaneously through two entry axes: smashing through the two yellow sliding doors of the City Loading Bay Annex (exiting <code>Door A</code> on the SE south wall) and climbing the green exterior staircase to vault the Overlook Room's breakable south window—with strict orders to wipe out '''both''' Blue and Red teams.
+* '''16:50:00 – 16:54:00 — Aftermath:''' Survivors who escaped the waterfront encirclement slipped away toward Oakridge Estates, carrying their blood feud straight into Incident #06 at 18:12.
 
 == Mode & Match Rules ==
 * '''Game Mode:''' [[Game_Modes_and_Special_Rounds#3._Team_War|Team War]] (<code>isTeamWar = true</code>, <code>teamWarWeapon = "M1Garand"</code>).
 * '''3-Second Frozen Prep Countdown:''' Right after both squads spawn, everyone is frozen in place (<code>MovementFrozen = true</code>) for a 3-second audible countdown ('''3 → 2 → 1 → GO!''') so both teams start symmetrically before shots fly.
-* '''Police Wipeout at 1:00:''' Every minute starting at 1:00, Metro PD SWAT breaches through the south bay doors armed with [[M4A1]]/[[AK47]] rifles to eliminate '''both Red and Blue'''.
-* '''Exterior Snowfall:''' Heavy snow falls across the exterior loading yard and progressively piles up into snowdrifts outside the south doors and loading strips.
+* '''Police Wipeout at 1:00:''' Every minute starting at 1:00, Metro PD SWAT breaches from the southern City Road and Loading Bay armed with [[M4A1]]/[[AK47]] rifles to eliminate '''both Red and Blue'''.
 
 == Architecture & Key Landmarks ==
-* '''Symmetrical Shipping Bays (West Red / East Blue):''' Floor bays painted red (West) and blue (East), lined with heavy corrugated steel containers (<code>ContainerRedW</code>/<code>2</code>, <code>ContainerBlueE</code>/<code>2</code>) and yellow forklifts (<code>ForkliftW</code>/<code>E</code>).
-* '''Central Crane Hall:''' Open poured-concrete floor crowned by a bright yellow overhead '''Gantry Crane Beam''' (<code>GantryBeam</code>) and central wooden crate stacks for mid-range M1 Garand peeks.
-* '''North Freight Offices & Steel Catwalk:''' Height-12.2 office bulkhead with jumpable interior windows and double doors leading under the elevated U-shaped steel '''North Catwalk''' (Y = 12.6), accessible via two unobstructed staircases at '''X = ±52.0'''.
+The Harbor Freight facility is structured across three interconnected layers—a container-packed ground floor, a full 4-sided upper catwalk with a protruding South Overlook Room, and a City Loading Bay & Road exterior:
+
+=== Floor 1 — Main Container Hall ===
+* '''Blue Spawn (<code>B</code>, West) & Red Spawn (<code>R</code>, East):''' Symmetrical starting zones positioned at opposite ends of the warehouse floor, separated by heavy steel cover.
+* '''7 Indestructible Blue Shipping Containers:''' Seven solid blue shipping containers break up ground-floor sightlines—highlighted by the '''angled central diagonal corridor containers''' cutting across mid-map and a '''SW tilted container''' creating tight off-angle peeks near Blue Spawn.
+* '''West & East Green Staircases:''' Twin green industrial staircases built along the West and East walls, both '''climbing northward''' onto the Floor 2 perimeter catwalk.
+* '''<code>Door A</code> (SE South Wall):''' An interactive '''yellow sliding door''' on the southeast south wall opening directly from Floor 1 into the exterior City Loading Bay Annex.
+
+=== Floor 2 — 4-Sided Perimeter Catwalk & Overlook Room ===
+* '''Full 4-Sided Perimeter Catwalk:''' An elevated catwalk wrapping completely around all four walls above the open central hall, lined with '''destructible wooden crates (boxes)''' that provide temporary cover before splintering under M1 Garand fire.
+* '''Protruding South Overlook Room:''' An enclosed upper room jutting southward off the South catwalk, entered via a '''swinging door'''. Inside sits a '''tilted blue indestructible cover obstacle''', '''destructible boxes''' lined along the south wall, and a '''jumpable south window''' overlooking the City sidewalk and exterior stairs.
+
+=== City & Road Exterior (South) ===
+* '''Loading Bay Annex (Outside <code>Door A</code>):''' An enclosed loading annex directly outside <code>Door A</code> housing a '''massive horizontal blue shipping container''' and '''corner destructible boxes''', exiting southward through a '''second yellow sliding door''' onto the City sidewalk.
+* '''Raised Exterior Balcony & Green Stairs:''' Directly outside the Overlook Room's breakable south window, a '''green exterior staircase climbs eastward''' up to a raised exterior balcony—allowing flanking routes between the sidewalk and Floor 2.
+* '''Full-Width Asphalt Road:''' Runs along the southern perimeter with '''Police Spawn on the West''' and a '''parked Metro PD Police Car on the East'''.
 
 == Tactical Strategies ==
-* '''Count Shots & Push the Ping:''' With 8-round clips, track rival volleys and push during their <code>2.1s</code> reload.
-* '''Contest the Catwalk Early:''' As soon as the 3-second prep freeze drops, sprint up the <code>±52</code> stairs to control the high-ground glass balustrades overlooking both container bays.
-* '''Watch the South Bay Doors at 1:00:''' Once SWAT sirens trigger, rotate north behind the freight office wall so Red and Blue don't get caught in a crossfire from the south loading yard.
+
+=== Pre-1:00 (Blue West vs Red East M1 Garand Duel) ===
+* '''Count Shots & Push the Ping:''' Every [[M1Garand]] holds 8 rounds (46 body / 98.9 headshot damage) with a '''2.1s reload'''. Listen for the metallic en-bloc clip ping and immediately push through the central diagonal container corridor while your opponent is reloading.
+* '''Control the 4-Sided Catwalk Early:''' As soon as the 3-second freeze ends, send two teammates up your side's northward green stairs to lock down the Floor 2 perimeter walkways—just watch out for destructible wooden crates getting shot away beneath your crouch.
+* '''Anchor the South Overlook Room:''' The protruding South Overlook Room's tilted blue container gives you indestructible hard cover overlooking the South catwalk door, while its breakable south window lets you drop onto the exterior balcony to escape crossfire.
+
+=== Post-1:00 (Police Wipeout Survival) ===
+* '''Guard Two Breach Axes at 1:00:''' When Metro PD SWAT spawns on the West asphalt Road, officers push both through the City Loading Bay's twin yellow sliding doors (<code>Door A</code>) and up the eastward green exterior staircase to vault the Overlook Room window. Keep crossfire on <code>Door A</code> and the Overlook swinging door so neither SWAT nor the rival team flanks behind you!
 
 [[Category:Maps]]
 [[Category:Team War Maps]]
